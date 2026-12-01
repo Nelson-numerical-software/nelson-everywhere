@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "buildId": "4effc0c46308",
-  "entryPoint": "index.html?runtime=wasm&build=4effc0c46308",
+  "buildId": "5ac8e2fe4659",
+  "entryPoint": "index.html?runtime=wasm&build=5ac8e2fe4659",
   "capabilityManifest": "capabilities.json",
   "delivery": {
     "formatVersion": 1,
@@ -13,7 +13,7 @@
           "nelson-portable.mjs",
           "nelson-portable.wasm"
         ],
-        "bytes": 46807216
+        "bytes": 47221251
       },
       {
         "id": "resources",
@@ -21,7 +21,7 @@
         "files": [
           "nelson-portable.data"
         ],
-        "bytes": 7863854
+        "bytes": 7870949
       },
       {
         "id": "shell",
@@ -30,15 +30,10 @@
           ".nojekyll",
           "app.css",
           "app.js",
-          "app2.css",
-          "app3.css",
-          "assets/figureCanvasWorker-BgYkuI5o.js",
+          "assets/figureCanvasWorker-Bg7Uvv-g.js",
           "capabilities.json",
-          "chunks/figureWebGpuRenderer-BK8T6tNn.js",
           "chunks/module-RjUF93sV.js",
-          "chunks/monacoSetup-DFY461ZU.js",
           "chunks/native-48B9X9Wg.js",
-          "chunks/NotebookPanel-CKeOD_sP.js",
           "fflate.min.js",
           "index.html",
           "manifest.webmanifest",
@@ -55,7 +50,7 @@
           "nflow-fmu-runtime.mjs",
           "nflow-worker.mjs"
         ],
-        "bytes": 9772496
+        "bytes": 4389660
       }
     ],
     "onDemand": [
@@ -308,6 +303,16 @@
           "examples/files/spreadsheet/examples/spreadsheet_roundtrip.m",
           "examples/files/statistics/examples/correlation_analysis.m",
           "examples/files/statistics/examples/descriptive_statistics.m",
+          "examples/files/statistics/examples/handwriting_recognition/build_handwriting_model.m",
+          "examples/files/statistics/examples/handwriting_recognition/demo_handwriting_recognition.m",
+          "examples/files/statistics/examples/handwriting_recognition/handwriting_model.mat",
+          "examples/files/statistics/examples/handwriting_recognition/hw_augment.m",
+          "examples/files/statistics/examples/handwriting_recognition/hw_features.m",
+          "examples/files/statistics/examples/handwriting_recognition/hw_glyph_skeletons.m",
+          "examples/files/statistics/examples/handwriting_recognition/hw_rasterize.m",
+          "examples/files/statistics/examples/handwriting_recognition/hw_recognize.m",
+          "examples/files/statistics/examples/handwriting_recognition/voice/pack_voice_clips.m",
+          "examples/files/statistics/examples/handwriting_recognition/voice_clips.mat",
           "examples/files/statistics/examples/index.json",
           "examples/files/statistics/examples/kmeans_clustering.m",
           "examples/files/statistics/examples/weibull_sampling.m",
@@ -335,16 +340,18 @@
           "examples/gallery-shared.css",
           "examples/index.html"
         ],
-        "bytes": 8498099
+        "bytes": 12311346
       },
       {
         "id": "module-editor",
         "mode": "on-demand",
         "trigger": "module:editor",
         "files": [
-          "packs/editor/EditorPanel-CJBo_jlS.js"
+          "packs/editor/EditorPanel-qDSNj4Yo.js",
+          "packs/editor/monacoSetup-C4fE-_Ad.js",
+          "packs/editor/monacoSetup-DV2I0Fna.css"
         ],
-        "bytes": 33826
+        "bytes": 3794688
       },
       {
         "id": "module-examples",
@@ -376,32 +383,42 @@
         "bytes": 67414
       },
       {
+        "id": "module-notebook",
+        "mode": "on-demand",
+        "trigger": "module:notebook",
+        "files": [
+          "packs/notebook/NotebookPanel-ClnUChp2.js",
+          "packs/notebook/NotebookPanel-DMgJyCNA.css"
+        ],
+        "bytes": 1719385
+      },
+      {
         "id": "nflow",
         "mode": "on-demand",
         "trigger": "nflow",
         "files": [
-          "nflow/app/app-C0ZvXARf.js",
+          "nflow/app/app-Brk6ZixG.js",
           "nflow/app/assets/app-BQIUHp7X.css",
           "nflow/app/assets/js-component-bindgen-component.core-C73M4s7Z.wasm",
           "nflow/app/assets/js-component-bindgen-component.core2-B2FPOw2f.wasm",
           "nflow/app/chunks/__vite-browser-external-BIHI7g3E.js",
-          "nflow/app/chunks/app-Bdhjs2O7.js",
-          "nflow/app/chunks/canvas-navigation-tools-Bxj29RIm.js",
-          "nflow/app/chunks/console-host-Dz2jIo3f.js",
-          "nflow/app/chunks/dashboard-68c4i5fZ.js",
-          "nflow/app/chunks/dup-drag-CSreYNZz.js",
-          "nflow/app/chunks/fmu-import-BxvA-J7N.js",
-          "nflow/app/chunks/history-DM6NWmh_.js",
+          "nflow/app/chunks/app-Dp2ioRxH.js",
+          "nflow/app/chunks/canvas-navigation-tools-BpnZ5y8w.js",
+          "nflow/app/chunks/console-host-BfKW9hu7.js",
+          "nflow/app/chunks/dashboard-DjMXjNOY.js",
+          "nflow/app/chunks/dup-drag-HBudv5-6.js",
+          "nflow/app/chunks/fmu-import-BzXoe0hY.js",
+          "nflow/app/chunks/history-DhZunS78.js",
           "nflow/app/chunks/icon-cache-CMXxnaYB.js",
           "nflow/app/chunks/js-component-bindgen-component-ZFdHVDys.js",
-          "nflow/app/chunks/minimap-0cBTsEgd.js",
-          "nflow/app/chunks/modelica-settings-DZ4k38tb.js",
+          "nflow/app/chunks/minimap-CAmyU_dh.js",
+          "nflow/app/chunks/modelica-settings-Qu3gQPBu.js",
           "nflow/app/chunks/native-rpc-DFIEhQsD.js",
-          "nflow/app/chunks/quick-connect-BrbgFhnx.js",
-          "nflow/app/chunks/quick-insert-BEUDeMQG.js",
-          "nflow/app/chunks/render-CiZMJ8OE.js",
-          "nflow/app/chunks/simulation-toolbar-visibility-oE6OWTi6.js",
-          "nflow/app/chunks/subsystem-handlers-CAbLPGnc.js",
+          "nflow/app/chunks/quick-connect-BBLKbonx.js",
+          "nflow/app/chunks/quick-insert-CeSXK9TR.js",
+          "nflow/app/chunks/render-BBDOAt1H.js",
+          "nflow/app/chunks/simulation-toolbar-visibility-v1glV0Li.js",
+          "nflow/app/chunks/subsystem-handlers-DxsTm4_4.js",
           "nflow/app/floating-toolbar.8c235c0bb48b.js",
           "nflow/app/floating-toolbar.js",
           "nflow/app/head-init.84ac660ea83e.js",
@@ -1240,7 +1257,7 @@
           "nflow/styles/themes.css",
           "nflow/styles/ui-extras.css"
         ],
-        "bytes": 10763006
+        "bytes": 10763695
       },
       {
         "id": "nmm",
@@ -1543,7 +1560,7 @@
           "runtime-resources/bundles/xml-tests.nlpack",
           "runtime-resources/index.json"
         ],
-        "bytes": 137658638
+        "bytes": 141863179
       }
     ]
   },
@@ -1560,33 +1577,18 @@
     },
     {
       "file": "app.js",
-      "bytes": 1736688,
-      "sha256": "7d87ca3ce614ed31da51be39ca7acb347484ef49f67c65dac628edc297df9822"
+      "bytes": 1844198,
+      "sha256": "a866fac1001661dd0e666e20dcbdcd743ba8213be64d984d5d21ce485f9de591"
     },
     {
-      "file": "app2.css",
-      "bytes": 716196,
-      "sha256": "3c836f33051e4f47203affa3305ba3531dc8acd4ba6ba59a8f562f9fee46f91c"
-    },
-    {
-      "file": "app3.css",
-      "bytes": 237629,
-      "sha256": "630124aedc5d040b94ba93e272efdff2be734cc255d46fc483901561510c19d9"
-    },
-    {
-      "file": "assets/figureCanvasWorker-BgYkuI5o.js",
-      "bytes": 9089,
-      "sha256": "951ff952ab0f2a10a6d1fbfb99b20e1281374f4f5b102526639bb5f7c0392995"
+      "file": "assets/figureCanvasWorker-Bg7Uvv-g.js",
+      "bytes": 9553,
+      "sha256": "351fc619c13be0d71f88918bd5be9231ee7d413846c05a74b752427f130e440f"
     },
     {
       "file": "capabilities.json",
-      "bytes": 2857,
-      "sha256": "66a034241b94caec7429ccc9ea9bc395d3d33dcce476068f7b51f8c4e6c30a37"
-    },
-    {
-      "file": "chunks/figureWebGpuRenderer-BK8T6tNn.js",
-      "bytes": 10579,
-      "sha256": "dbe6e2215a2c893f6d2e02c8944205f3ca03fc398960d934da9ec69e112cd1ab"
+      "bytes": 2842,
+      "sha256": "4e78ec1f30ddc568b59b085d9702a9b10da6c152ce5f8cf7cbd269ae04922998"
     },
     {
       "file": "chunks/module-RjUF93sV.js",
@@ -1594,24 +1596,14 @@
       "sha256": "1af61063d9e00f475b4f95b3336f9d4f265d577798175859334c216f3559b795"
     },
     {
-      "file": "chunks/monacoSetup-DFY461ZU.js",
-      "bytes": 3523257,
-      "sha256": "83aab372fc8a757d4a7591d6617cf8448b9631ba9c2be6ac9df0336b73133e46"
-    },
-    {
       "file": "chunks/native-48B9X9Wg.js",
       "bytes": 432754,
       "sha256": "6a1ff4041e386697784dd6dd372c118ac9f7ce9daef11a122abdba4f6f45c883"
     },
     {
-      "file": "chunks/NotebookPanel-CKeOD_sP.js",
-      "bytes": 1003134,
-      "sha256": "c29ee8cb0875c9a2c3f605a7629a788b5bc8691c0f1e1bd3fc8ef22f1102f71c"
-    },
-    {
       "file": "examples/catalog.json",
-      "bytes": 69762,
-      "sha256": "0b73599ee6df7f3509db3bbe0b46f8167bfb70c02685e52d737b51c502229501"
+      "bytes": 70244,
+      "sha256": "cfe448746e21ca8134a30ffc9a4078cf7bc1432f9951a5fa8b5f1681ba5410eb"
     },
     {
       "file": "examples/example-gallery.d.ts",
@@ -1631,7 +1623,7 @@
     {
       "file": "examples/examples.js",
       "bytes": 6118,
-      "sha256": "45cc5824470c621e53e6c27a2b802d934dfff2bf2bfead40a5774a2ee2c666fa"
+      "sha256": "b2a72395b437264068bfb950cee2e1bba389bf4c80deb5869d6cf0c38f269ac1"
     },
     {
       "file": "examples/files/ai/examples/ai_curve_designer.m",
@@ -1730,8 +1722,8 @@
     },
     {
       "file": "examples/files/audio/examples/synth_piano/synth_piano.m",
-      "bytes": 36475,
-      "sha256": "c57df55544119601b68693fe107505b4646b11d162482178bc435e89b52d155d"
+      "bytes": 36438,
+      "sha256": "23b96c40d49a3df5c4e9094073cd8e84aeee9835e7681da5efa3b1480f3026da"
     },
     {
       "file": "examples/files/categorical/examples/categorical_summary.m",
@@ -1985,8 +1977,8 @@
     },
     {
       "file": "examples/files/graphics/examples/essential_plot_types.m",
-      "bytes": 4393,
-      "sha256": "37e4e90219f2806f89b67838103893a1bc0201286e612aae312f1dddf1adbab9"
+      "bytes": 4389,
+      "sha256": "28fc52645b25482337ef98ca90b72389305eea5cf2e0d467a1ca3ce73d3d41af"
     },
     {
       "file": "examples/files/graphics/examples/fluid_simulation_2d.m",
@@ -2020,8 +2012,8 @@
     },
     {
       "file": "examples/files/graphics/examples/index.json",
-      "bytes": 21646,
-      "sha256": "680742f210fa02ec70510d3fd4370c104fa3390ded24de7eb287bc67fba26621"
+      "bytes": 21638,
+      "sha256": "07d3503bfad42cb931693f1a58a2cc6962607af74c9755091aa18e2719c63da9"
     },
     {
       "file": "examples/files/graphics/examples/mandelbrot_fractal.m",
@@ -2250,8 +2242,8 @@
     },
     {
       "file": "examples/files/graphics/examples/retro_raycaster.m",
-      "bytes": 26901,
-      "sha256": "170b68b6f6d28511c25892d24c2632d1cbeef546eddfcc03910f903b3baec0a4"
+      "bytes": 26897,
+      "sha256": "56cadeec6b5eccf2280881b4e3872eaaf9d19653248ad4778bf781135aa8435e"
     },
     {
       "file": "examples/files/graphics/examples/stanford-bunny/stanford_bunny.m",
@@ -2345,13 +2337,13 @@
     },
     {
       "file": "examples/files/graphics/examples/uihtml_unit_converter.m",
-      "bytes": 3634,
-      "sha256": "d2b0f9096e19403431cac8f8e935f43ef3070aa39449bb7477ead5b4adf0d1e4"
+      "bytes": 3622,
+      "sha256": "4521cda16b230d69fcba703c31b5fd76936dfe4cd0a0c9df239dca0ace2d777e"
     },
     {
       "file": "examples/files/graphics/examples/uihtml_wave_packet.m",
-      "bytes": 17536,
-      "sha256": "8d995a2d61a6c5e4b4d9a1398e9adf9cc21e66b3586f8cc96e1379d96f1a24e4"
+      "bytes": 17524,
+      "sha256": "0175da725169324eba574f3b7065dac805649bd3a3a726be5534c8defe46c85f"
     },
     {
       "file": "examples/files/graphics/examples/utah-teapot/teapot.nh5",
@@ -2365,8 +2357,8 @@
     },
     {
       "file": "examples/files/graphics/examples/ventilator/ventilator_gui.m",
-      "bytes": 27740,
-      "sha256": "7384df66f51ec299d14bfd3d65f00cbad429fdbee9a2508965eb797e247e7591"
+      "bytes": 28855,
+      "sha256": "4c1e32be3c37b3c4721567e4375d858520a1737d63c1dc226a90e8c587e4843d"
     },
     {
       "file": "examples/files/graphics/examples/vibrating_membrane.m",
@@ -2540,8 +2532,8 @@
     },
     {
       "file": "examples/files/notebook/examples/index.json",
-      "bytes": 1460,
-      "sha256": "b1075b82afdacaa5d37c9a6a93cf7633021dacb895030afcd8c4d05e329ccf27"
+      "bytes": 1452,
+      "sha256": "6cc00c7297304f4a973bcac51bd4536ca90aa619193187ba8165c810e8d4d9b7"
     },
     {
       "file": "examples/files/notebook/examples/interactive_signals.nlx",
@@ -2829,9 +2821,59 @@
       "sha256": "74f3f9e83a0c4a7adb49201fcc373da58474df6e9bae087cbd09f571385892fb"
     },
     {
+      "file": "examples/files/statistics/examples/handwriting_recognition/build_handwriting_model.m",
+      "bytes": 2644,
+      "sha256": "afbf12c35902738d60dcec818d41a7657655ca5a5b2e07783c582cccf1ce019c"
+    },
+    {
+      "file": "examples/files/statistics/examples/handwriting_recognition/demo_handwriting_recognition.m",
+      "bytes": 15466,
+      "sha256": "273636e8e92be0327ca2070e1a5ca3cab22ca6ed7958d274f67237fd8a5bf6f7"
+    },
+    {
+      "file": "examples/files/statistics/examples/handwriting_recognition/handwriting_model.mat",
+      "bytes": 3076081,
+      "sha256": "482ec754962269a272e9a54afb1c7f7c4df3076292f6676a9b51d7462a32b322"
+    },
+    {
+      "file": "examples/files/statistics/examples/handwriting_recognition/hw_augment.m",
+      "bytes": 1177,
+      "sha256": "b1500361d3cb86907b2c664175b0bfee1964e7da6165eb6184e7163c45d7f643"
+    },
+    {
+      "file": "examples/files/statistics/examples/handwriting_recognition/hw_features.m",
+      "bytes": 3425,
+      "sha256": "fdce704c510bfe79bc61cf62f8f9761a508e0a5fd20f8867ee3e267fd67d2420"
+    },
+    {
+      "file": "examples/files/statistics/examples/handwriting_recognition/hw_glyph_skeletons.m",
+      "bytes": 6526,
+      "sha256": "a0ee4244f9e1d9ad40e9ef0248b3e966efd8c9a29788c7f3a02a460e8eef910d"
+    },
+    {
+      "file": "examples/files/statistics/examples/handwriting_recognition/hw_rasterize.m",
+      "bytes": 2529,
+      "sha256": "0422c8687090a4e9e9f7c628ae75218f13f7981e18b20b62ad4a43c3087bcceb"
+    },
+    {
+      "file": "examples/files/statistics/examples/handwriting_recognition/hw_recognize.m",
+      "bytes": 2274,
+      "sha256": "b0f8fa2d94aa71d5a76d29f748a7ae6029b87c3e257360bf3102463dcd96f103"
+    },
+    {
+      "file": "examples/files/statistics/examples/handwriting_recognition/voice/pack_voice_clips.m",
+      "bytes": 1555,
+      "sha256": "d73e5a0b3bc75651d9c93acb6d58a4b19cb886b6cd88cac19fb004d6da7694b8"
+    },
+    {
+      "file": "examples/files/statistics/examples/handwriting_recognition/voice_clips.mat",
+      "bytes": 699430,
+      "sha256": "d4c226f79965447c1d89d7b6f084177b7b4290b6cb6309b4812b8203b7162a2c"
+    },
+    {
       "file": "examples/files/statistics/examples/index.json",
-      "bytes": 2144,
-      "sha256": "b868ce4d1b60ba230235fbeed625b033c37ee2111188aa82c70a1137d25f6357"
+      "bytes": 2772,
+      "sha256": "5496ab9c7a186659cb1027c46644a7869ab38dd1376e9fef507b0d4145e5fa88"
     },
     {
       "file": "examples/files/statistics/examples/kmeans_clustering.m",
@@ -2956,7 +2998,7 @@
     {
       "file": "examples/index.html",
       "bytes": 528,
-      "sha256": "4c89e4f601aac76f7faaf52b2c1581b0286e9994db5a254c2e9aac9453a10780"
+      "sha256": "863cbdadffacbefa3bde2cdbd19eb11b5a6c28db4dc0f3d7c24889d4dca6ba71"
     },
     {
       "file": "fflate.min.js",
@@ -2966,7 +3008,7 @@
     {
       "file": "index.html",
       "bytes": 1785,
-      "sha256": "d866404fee5aca2cadf045fe4fe03c9b63d3675fb6646f2e1de0dfc92becbe4b"
+      "sha256": "e653fc2a43d0f43e5408483ac78d24de87b21ea45304bc00909d9a01aed46b15"
     },
     {
       "file": "manifest.webmanifest",
@@ -2990,18 +3032,18 @@
     },
     {
       "file": "nelson-portable.data",
-      "bytes": 7863854,
-      "sha256": "c0a4d3bbe999a2b1e47c712a7d29b59964bbf6ff5835ed960005e611a60f47c0"
+      "bytes": 7870949,
+      "sha256": "c750d1c4a6b536797330bb3ed257fcb7a710517473d2476220ebbfd2d3b18798"
     },
     {
       "file": "nelson-portable.mjs",
-      "bytes": 673997,
-      "sha256": "30349eaf63644076bba1a981a251243562133bed2a3c417610661f88b4492222"
+      "bytes": 673822,
+      "sha256": "a24d47f295749c382536d432036a2fd1051ad3147708b5d61d7c7599e2ba848c"
     },
     {
       "file": "nelson-portable.wasm",
-      "bytes": 46133219,
-      "sha256": "2f68cc59c3a314675652738227e3ddf4faa349c940e4e2d2d67be0a935527735"
+      "bytes": 46547429,
+      "sha256": "e63de88b664768cade8d4d3672a47c597c466b8d6e26b578e8904f3f60ad1149"
     },
     {
       "file": "nelson-pwa-icon.png",
@@ -3016,7 +3058,7 @@
     {
       "file": "nelson-shared-worker.mjs",
       "bytes": 558,
-      "sha256": "cd39aa4f1851dcfb7a3d4a973700a704cfcef678bb8e911f3bc46411e441ab6d"
+      "sha256": "587f9afc48b91eba0cf3fdf44c8d112e46c06820f1c1ec0fd073d8b74987e652"
     },
     {
       "file": "nelson-web-request.mjs",
@@ -3031,7 +3073,7 @@
     {
       "file": "nelson-worker.mjs",
       "bytes": 47312,
-      "sha256": "f63d185b8792be26a78b520206e62bcc1b5ed36034160f9f4efee15f5325de74"
+      "sha256": "98427fd9a129f17a9609986efe06a636e275019d3f5abda222637e559e6500b8"
     },
     {
       "file": "nelson-workspace-store.mjs",
@@ -3039,9 +3081,9 @@
       "sha256": "2d2741130038745946b17cbb365d80a075608a851b7830ffd0a812358b3f0365"
     },
     {
-      "file": "nflow/app/app-C0ZvXARf.js",
+      "file": "nflow/app/app-Brk6ZixG.js",
       "bytes": 45376,
-      "sha256": "a28a929e68260aff3126b32b3986748318fa7c5e4ee6a72c3a92db668102a61d"
+      "sha256": "89be3f95385a19ca882407184a9cbf67e9c6794d056afda5cc44228bb77ed05b"
     },
     {
       "file": "nflow/app/assets/app-BQIUHp7X.css",
@@ -3064,59 +3106,59 @@
       "sha256": "82507b0bb9ac4affaeb17c40968d830cbd6d14a2ffa04d8994faf1a78e58e1b5"
     },
     {
-      "file": "nflow/app/chunks/app-Bdhjs2O7.js",
+      "file": "nflow/app/chunks/app-Dp2ioRxH.js",
       "bytes": 581145,
-      "sha256": "653de93891420ab7a33c1c0cfcf2df851781dbf6525b4cef5f73a52809fbd5d1"
+      "sha256": "6ef48fbc7d620670fba084d2398cbd84d0819498c97dd7401603e7b5f198ef95"
     },
     {
-      "file": "nflow/app/chunks/canvas-navigation-tools-Bxj29RIm.js",
+      "file": "nflow/app/chunks/canvas-navigation-tools-BpnZ5y8w.js",
       "bytes": 703,
-      "sha256": "eb0cb3a88d04cb2dac19660dcd1220058ace97c8e96073ab64a831839699109d"
+      "sha256": "c278157603a9c64d102ceab77e4afaa5520efe1a2a2a53e04f1ad22ed27de277"
     },
     {
-      "file": "nflow/app/chunks/console-host-Dz2jIo3f.js",
+      "file": "nflow/app/chunks/console-host-BfKW9hu7.js",
       "bytes": 13450,
-      "sha256": "d0b1e21f42d3dd02417fa36d8fe2031011ac565ae04cc5f4e8b5dbab7362e521"
+      "sha256": "8ba4d641962c6e23ba3d10e5706aefe82e95edb2c3acee92ac639164cd34e540"
     },
     {
-      "file": "nflow/app/chunks/dashboard-68c4i5fZ.js",
+      "file": "nflow/app/chunks/dashboard-DjMXjNOY.js",
       "bytes": 21973,
-      "sha256": "9ae77386e51126d979f3a83a553b78e2ba6c6998932133f649a2e2e0aa31df27"
+      "sha256": "203f90a17c9ffe9b63500ffae07af786628abf5225b754627bd11aa2aa7f6c10"
     },
     {
-      "file": "nflow/app/chunks/dup-drag-CSreYNZz.js",
+      "file": "nflow/app/chunks/dup-drag-HBudv5-6.js",
       "bytes": 1661,
-      "sha256": "e95f832552c561a8bf8b3a0e99a4240795a957b54883640c2e33b456c7a3ac99"
+      "sha256": "5480f4869767799618916425b26204609f0c9a9f17105c69181cbd8efc78d5af"
     },
     {
-      "file": "nflow/app/chunks/fmu-import-BxvA-J7N.js",
+      "file": "nflow/app/chunks/fmu-import-BzXoe0hY.js",
       "bytes": 4033,
-      "sha256": "a0d5c82b46c89574a4954edac80877e3a419da5e2a61cb0444b89168baf9cfed"
+      "sha256": "f371c5309c540f8f8836d49a4674680850746426777a0c8fa1cefe729850f920"
     },
     {
-      "file": "nflow/app/chunks/history-DM6NWmh_.js",
+      "file": "nflow/app/chunks/history-DhZunS78.js",
       "bytes": 9154,
-      "sha256": "35da7159753f000ea805c98e8d5933ed1ddadd2697937efae05dd3a8353ce6c8"
+      "sha256": "f5067b704e185df37b240c2b1575f8f78dc88d4e4343f1b7492ebe2064523c98"
     },
     {
       "file": "nflow/app/chunks/icon-cache-CMXxnaYB.js",
       "bytes": 5494,
-      "sha256": "bd46c56b7287068df34236a753dced4ef1f6d18e5ea2e16d6662fe2ea01297ac"
+      "sha256": "df8735f18354e67f140d0e67a5eb253befe66f18a0e42dde7047b032ff56470d"
     },
     {
       "file": "nflow/app/chunks/js-component-bindgen-component-ZFdHVDys.js",
       "bytes": 256081,
-      "sha256": "af467b8f7db08529315afe4c1a9345e6180fb99387a0875637999e5b9e36d3e8"
+      "sha256": "9f6441a83d26675ac4c453a77397c6d0b25c2434be574b63490c2ff8948bd50c"
     },
     {
-      "file": "nflow/app/chunks/minimap-0cBTsEgd.js",
+      "file": "nflow/app/chunks/minimap-CAmyU_dh.js",
       "bytes": 2621,
-      "sha256": "e736a1e54988e7765e2ee08e4a315ae5366d6aaf8f6693e1dd271801174b58a1"
+      "sha256": "6e88b9558fcf5b2195e4b5d22bb9f1d069763660b467953b7febb077bfa4f54c"
     },
     {
-      "file": "nflow/app/chunks/modelica-settings-DZ4k38tb.js",
+      "file": "nflow/app/chunks/modelica-settings-Qu3gQPBu.js",
       "bytes": 2533,
-      "sha256": "2a8638ee459309ef44f53f008c388a1288d7526d78451266f11dc41205cb4ccf"
+      "sha256": "89407f5a50f88b41d591c0ecf56b775dbdf86bda31fdf3647a3f4ae7bc03d2e9"
     },
     {
       "file": "nflow/app/chunks/native-rpc-DFIEhQsD.js",
@@ -3124,29 +3166,29 @@
       "sha256": "3b8f2dd44086fccc6ffbcaa0bf4dd327a82891596d14fdd48101371b2bcbec16"
     },
     {
-      "file": "nflow/app/chunks/quick-connect-BrbgFhnx.js",
+      "file": "nflow/app/chunks/quick-connect-BBLKbonx.js",
       "bytes": 1717,
-      "sha256": "8dda04732169cd3909b3a4d650e5e529514a53be7d744da0ec4fd89f51369ea2"
+      "sha256": "2b7bd419acd6c45191b6f3829d7355513722baf33d3b45eb20845aab48ddaf54"
     },
     {
-      "file": "nflow/app/chunks/quick-insert-BEUDeMQG.js",
+      "file": "nflow/app/chunks/quick-insert-CeSXK9TR.js",
       "bytes": 72191,
-      "sha256": "0c1d483e9b5e7d66a826cd3741ad8860fdd06dc45958e7285d402fbe8a434e9a"
+      "sha256": "e14f5f25ad28bd83c55bf2fc717a542c18cc565608023fab27e20aab584f7bb0"
     },
     {
-      "file": "nflow/app/chunks/render-CiZMJ8OE.js",
-      "bytes": 191167,
-      "sha256": "d6079d0becd2b4f96c8fe1359ccf544dadf6efed09757bb705b620fc6f7aaf40"
+      "file": "nflow/app/chunks/render-BBDOAt1H.js",
+      "bytes": 191853,
+      "sha256": "e1a48a011aeb6c452a5efd45eb5851e16dc372cbd9bef5d2dea9ffc66ebbd9d1"
     },
     {
-      "file": "nflow/app/chunks/simulation-toolbar-visibility-oE6OWTi6.js",
+      "file": "nflow/app/chunks/simulation-toolbar-visibility-v1glV0Li.js",
       "bytes": 688,
-      "sha256": "9273d37253e076ca609fc719c3de1087083a2aa302d36ccd62b03392e0490f0a"
+      "sha256": "3b8fb45d9a290d4019b36db55b9bf298967c1ee074b5a2ddefb7f0fb31a49f51"
     },
     {
-      "file": "nflow/app/chunks/subsystem-handlers-CAbLPGnc.js",
+      "file": "nflow/app/chunks/subsystem-handlers-DxsTm4_4.js",
       "bytes": 6528,
-      "sha256": "0f2affaa671d316acb77fe833ad2a2b63c767ff75847feb13b19d1ceef316a4b"
+      "sha256": "153ba36955d985a2c31ceb38f50b02e74817a84cedba172fe294566c630e71d5"
     },
     {
       "file": "nflow/app/floating-toolbar.8c235c0bb48b.js",
@@ -3171,7 +3213,7 @@
     {
       "file": "nflow/app/library-loader.js",
       "bytes": 47412,
-      "sha256": "f51f73ada55d6a8f8f356714b45a0930cf2cda2ad66eb08d6dc6bcce01af7fc3"
+      "sha256": "64851beecdb0664069fbbe30bdfab834415d064350e2825b70db3a3f402d341a"
     },
     {
       "file": "nflow/app/wheel-prevent.49be18887a13.js",
@@ -4211,7 +4253,7 @@
     {
       "file": "nflow/index.html",
       "bytes": 2978,
-      "sha256": "6526fd1d0ea380112da8e2e46351465b80554168e33a5654db53afa7bfb7e7be"
+      "sha256": "b919327c2e8f1e980aa148539b60f48006352d7c40d32065273124d805e47faa"
     },
     {
       "file": "nflow/libraries/_builtin-icons.sprite.svg",
@@ -7320,8 +7362,8 @@
     },
     {
       "file": "nflow/styles/style.css",
-      "bytes": 96535,
-      "sha256": "d9d83e592a3e002204859d89536b3d57079912dae4b47041de83ec8e683cbbcc"
+      "bytes": 96538,
+      "sha256": "e94a2c3e2dbb4a5b819431cf067328f9f58ead9be83bba6d5c5a068e08664df6"
     },
     {
       "file": "nflow/styles/themes.css",
@@ -7361,7 +7403,7 @@
     {
       "file": "nmm/index.html",
       "bytes": 578,
-      "sha256": "c5f77fa043b3fb13bfff92e77c4eaf3b83778b2ab1075aa0e0f9409c016b481e"
+      "sha256": "8d9ace240ebfa0b1b61336fc4b2b2166750f2678172b8ec50af319f45ee08ec4"
     },
     {
       "file": "nmm/locale/nmm-ui-en_US.json",
@@ -7374,9 +7416,19 @@
       "sha256": "bc8a1d656b8984556682f8a285f9fa8ca0a723fad3be5f4f1d453609b41c9a0f"
     },
     {
-      "file": "packs/editor/EditorPanel-CJBo_jlS.js",
-      "bytes": 33826,
-      "sha256": "6f708c3aef1e35d4edcbd9f14a9ede8f19b12bbae247795a7c733a5a3b8407ee"
+      "file": "packs/editor/EditorPanel-qDSNj4Yo.js",
+      "bytes": 33799,
+      "sha256": "4f2bb98770254766fd22ebf3c0b80fc827e3040797fe1536e18c1b2c4d5088f7"
+    },
+    {
+      "file": "packs/editor/monacoSetup-C4fE-_Ad.js",
+      "bytes": 3523260,
+      "sha256": "9a1f77dc371b24ec2b1b1d45ce4165b4941c292e44a69bc534b18832929f4a8e"
+    },
+    {
+      "file": "packs/editor/monacoSetup-DV2I0Fna.css",
+      "bytes": 237629,
+      "sha256": "630124aedc5d040b94ba93e272efdff2be734cc255d46fc483901561510c19d9"
     },
     {
       "file": "packs/examples/ExamplesPanel-BblPti1m.css",
@@ -7386,22 +7438,32 @@
     {
       "file": "packs/examples/ExamplesPanel-CxX38UIL.js",
       "bytes": 9758,
-      "sha256": "544bdee7a0b6eb5688e8663d399f0f022f99c1e5420f492c7187816ccf8dcda0"
+      "sha256": "1035e8806bf84f89456ad3fa067530cec63880953c2fd5681ab4d8a78f40b9ca"
     },
     {
       "file": "packs/mock/mockEngine-CWppp1Ie.js",
       "bytes": 41164,
-      "sha256": "155ecf66d16e0078713116b361ee14c75fe4dfe81fc0775f5f33f6b52787dbc3"
+      "sha256": "0396d2e13a5c964a9186a7dcccb0be46fca661f9088be54ff8ae3f2b14fbf639"
     },
     {
       "file": "packs/nmm/PackageManagerPanel-9MbHZysj.js",
       "bytes": 48054,
-      "sha256": "2477b61c71f2a359591c1cf900fdfcd6bfd093f0c0ada31d46b555d52c24b7bb"
+      "sha256": "d43116f71a2dcffbd7c7e7016a6d0573ea5860881b3edb37a5241d298a2f09a8"
     },
     {
       "file": "packs/nmm/PackageManagerPanel-D_8kqlRb.css",
       "bytes": 19360,
       "sha256": "41e37f423fa2c6e745ba194ba10aa227f7e0b40285a740a71b1ce873ba9b54cb"
+    },
+    {
+      "file": "packs/notebook/NotebookPanel-ClnUChp2.js",
+      "bytes": 1003189,
+      "sha256": "5495e3375448384a78e206c1e07a3d6ca653c134e3ccb3846874335fc4d3e395"
+    },
+    {
+      "file": "packs/notebook/NotebookPanel-DMgJyCNA.css",
+      "bytes": 716196,
+      "sha256": "3c836f33051e4f47203affa3305ba3531dc8acd4ba6ba59a8f562f9fee46f91c"
     },
     {
       "file": "runtime-resources/bundles/ai-examples.nlpack",
@@ -7410,8 +7472,8 @@
     },
     {
       "file": "runtime-resources/bundles/ai-tests.nlpack",
-      "bytes": 168887,
-      "sha256": "51d7e5aba520131e6c71881f82a30f0262ce2e42c58a177a7840c44497e4b5d6"
+      "bytes": 169223,
+      "sha256": "26c066a3e40dd971069bae998199fd979d424d4b92b4a22abd57532638022a9b"
     },
     {
       "file": "runtime-resources/bundles/assert_functions-tests.nlpack",
@@ -7420,13 +7482,13 @@
     },
     {
       "file": "runtime-resources/bundles/audio-examples.nlpack",
-      "bytes": 1117618,
-      "sha256": "20059294b3b0ff90f4dbedaa7ffa18c24723b9bb8e86d39787933c5db05f8ce3"
+      "bytes": 1117581,
+      "sha256": "ad6a191c6426ae6e62be0c9e7418fd0824b718e4dbb84f78dd23f4760e968410"
     },
     {
       "file": "runtime-resources/bundles/audio-tests.nlpack",
-      "bytes": 5206011,
-      "sha256": "04f2aa841e30b6e45bfe042001e2eae91249b9e1292cab66dd1e4d9300e9bfad"
+      "bytes": 5206587,
+      "sha256": "e0489aedeb4895c7e690b2241062d30ce44b9da43488c687877a8321686daff9"
     },
     {
       "file": "runtime-resources/bundles/categorical-examples.nlpack",
@@ -7525,8 +7587,8 @@
     },
     {
       "file": "runtime-resources/bundles/elementary_functions-tests.nlpack",
-      "bytes": 504311,
-      "sha256": "aabbed47344272d07bdce8f06eac67e893d2574dc5c9969be6da52f6f27fe558"
+      "bytes": 505312,
+      "sha256": "792235923f74ba52f9713a04e7978edb5e4dc3da5c9fd4025258e0890ef19055"
     },
     {
       "file": "runtime-resources/bundles/elementary_mathematics-examples.nlpack",
@@ -7540,8 +7602,8 @@
     },
     {
       "file": "runtime-resources/bundles/engine-tests.nlpack",
-      "bytes": 82561,
-      "sha256": "4a55dc9ece242dd78abb03ac3fc75ee810ed7dd0ef73c90fd5b9b6e731b5ae33"
+      "bytes": 80886,
+      "sha256": "1460c2f4a00e1b0c474ed0822da9cbae8696346c32d021897f579f7d90941460"
     },
     {
       "file": "runtime-resources/bundles/error_manager-tests.nlpack",
@@ -7620,13 +7682,13 @@
     },
     {
       "file": "runtime-resources/bundles/graphics-examples.nlpack",
-      "bytes": 6538396,
-      "sha256": "81be5e229156c07219bf66fa3975edc2ef4f70cb12a9c69b600174bd42d512d3"
+      "bytes": 6539471,
+      "sha256": "f6c044a260e9c420280ba89834a7cdc8a759d73bf63900ac24b70919fdef5c47"
     },
     {
       "file": "runtime-resources/bundles/graphics-tests.nlpack",
-      "bytes": 7696494,
-      "sha256": "bcaa9d8d65749b0a9532248f10f01919b109d66ef214bc628c187d9e6ed20fed"
+      "bytes": 7999048,
+      "sha256": "703cbf446bf6c816306cf03ff46fa200ddf5ef6bbf23d4f6c90ba2b3d4e08fab"
     },
     {
       "file": "runtime-resources/bundles/handle-tests.nlpack",
@@ -7640,778 +7702,778 @@
     },
     {
       "file": "runtime-resources/bundles/hdf5-tests.nlpack",
-      "bytes": 752597,
-      "sha256": "2c3a807eb6d05bfb08e66b7178d8d5ad7223e2eaa3334d913fc857e65fed5c36"
+      "bytes": 752767,
+      "sha256": "d69b0295e80159f2dfc4b401bfc3c7aa84dbf604cff6079f19d10b0a868dad9a"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.ai.help.en_US.nhz.nlpack",
       "bytes": 64760,
-      "sha256": "21dffd7027fa3cfe14b592fb9c1fb68410863a65c30ebc199db42220ce26b795"
+      "sha256": "bba82a7faf977a19f025d5b60e1757fe724336f0f4a00907a262aecd82602cdf"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.ai.help.fr_FR.nhz.nlpack",
       "bytes": 66359,
-      "sha256": "8d5cf67ad474e405d74858f7a83f7c00a45791779f1891430d6edab0b02f7556"
+      "sha256": "1f9d7438d3ae9d0cda92a3c66f8eae6ac234a86fb84c1b189719834fcfcbddf0"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.assert_functions.help.en_US.nhz.nlpack",
       "bytes": 147151,
-      "sha256": "ddd6d9ac7d24bf4874ca07ca904841796a7e5a801463e0385cad2f14e2633c99"
+      "sha256": "e287aac2abca05927dd363baad22584d15d33d02bd5655dac2e3b6eba3d90a56"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.assert_functions.help.fr_FR.nhz.nlpack",
       "bytes": 151427,
-      "sha256": "77678d1bdc49f468dd078be71eb009c44a8c23d82538c44b4846da185e8fe9cf"
+      "sha256": "58644d6b1aa77410782e17b13488a945cd5569b097e436d9e6d85f595b3aff18"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.audio.help.en_US.nhz.nlpack",
       "bytes": 99220,
-      "sha256": "ea1abbf36eafdb127129552d4d653ffb26d5e6ddabc8e044de0c61e993c9b852"
+      "sha256": "202de2fdac051964ddbd14d2718ef2aa33fd41b79a8d30a6fa54c23f3d987dae"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.audio.help.fr_FR.nhz.nlpack",
       "bytes": 101604,
-      "sha256": "8013d32d129e509e5b6c0a1f6d37c2189c009be078c0c64f01827936e29d260d"
+      "sha256": "36a69f3a191c511ced769f267dd8b577aacf28bb2ee85e287050467ba24ac7e9"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.categorical.help.en_US.nhz.nlpack",
       "bytes": 61486,
-      "sha256": "2b466fa4ea4e78c8188d4f9f05e96588c4ea31bdacdb4ff79ef81a37aa6fd135"
+      "sha256": "b94e57d93b5537b947431d9649c4658c521cb746972e69fe92ca2767f824ae4a"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.categorical.help.fr_FR.nhz.nlpack",
       "bytes": 62664,
-      "sha256": "6b59e34bc199b458d778d9053cd1d1395ed07d7618209cc5bada00ff892c817b"
+      "sha256": "f3d218eea8e425713b785fbdb9bd064f178069706d1502274cbe8ade64eea578"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.characters_encoding.help.en_US.nhz.nlpack",
       "bytes": 35202,
-      "sha256": "0a58be9e43b844d9b7778d9655c0e6a68e45821e80670211145c93117868db19"
+      "sha256": "e4d7bc1a1d8db43059e99a31f34a8188710341d8fb03c5f53334d3629e54b2e4"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.characters_encoding.help.fr_FR.nhz.nlpack",
       "bytes": 35372,
-      "sha256": "1deea35b804d3497803fe44d8a482e06e4561c9f2797da3efef4ce33d8c91814"
+      "sha256": "e17de052bc919b66913f3fece1bd63c62ca1a98157f325e4aaa0d7f7a7cf6d3a"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.console.help.en_US.nhz.nlpack",
       "bytes": 36412,
-      "sha256": "e33e2540a28bae2233ea8252154b977e6b9c33e2fa16cc25b52af8fb8559bf26"
+      "sha256": "e4aac3822f5479f70ccdad188dc6ada140c1f89f56f2aa015bc2784aec65fefd"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.console.help.fr_FR.nhz.nlpack",
       "bytes": 36614,
-      "sha256": "6b20cfd48b3954ace7402be99762836c09379e9424ee5db7bf87226d8aa96e1f"
+      "sha256": "28ea2409bbe38d81fed735cb5e5630aead1dd8aa1685f3250a5710220e516f0f"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.constructors_functions.help.en_US.nhz.nlpack",
       "bytes": 50707,
-      "sha256": "a01313aca4dfa176550c8acf51f106c2559a99f224d47aad4d357fee96c42536"
+      "sha256": "43d807fc0ffc8398802cabc83956ec5c639932c1337d0aac02cc136234558254"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.constructors_functions.help.fr_FR.nhz.nlpack",
       "bytes": 51357,
-      "sha256": "c4f39670bb49659588ea03b2f97201a856fdec24029a9f4625ce3eec074956a1"
+      "sha256": "a70bda47949be328c3d51edc99822b37bc9c85ca21a47a377900a8d0788a10d8"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.control_system.help.en_US.nhz.nlpack",
       "bytes": 286131,
-      "sha256": "7468e40fbecee9e34deab360c53d7b7aac543b7c47c8cc00620a8295b43d1f7c"
+      "sha256": "4a4b17d6844b8a5014858ccc74902edf66aa82dd169396eee104e1634d8a6b27"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.control_system.help.fr_FR.nhz.nlpack",
       "bytes": 289371,
-      "sha256": "bc70890b0691502f439a1853a2cd385098cbf9ef80fc077d21ebb9d2c6e28286"
+      "sha256": "e1bd34bddadae5f6be5ebfca34b7c9eee82d77ba45035127438064bd6b8a66a6"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.core.help.en_US.nhz.nlpack",
       "bytes": 126615,
-      "sha256": "00e08de231b49143e40c16f68b9151acd42b8c894ecf16dd264d73ceb86322cf"
+      "sha256": "a6991649f0bf048663c7b5cf1431c569cca3bfda0a61c0b2b70cf12ee36f8646"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.core.help.fr_FR.nhz.nlpack",
       "bytes": 128545,
-      "sha256": "6d15f828792f6fa5cb5dea1f5e48362e7a62d5cfe7a2ea39d71bf9813b430bb8"
+      "sha256": "8063c99dac0cc2b5df87e931cf097da12c2a5ed0f161a5fdb93a55ab03453fb7"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.data_analysis.help.en_US.nhz.nlpack",
       "bytes": 150563,
-      "sha256": "086b1c743f614030f3db1c8870c4f60772d6efa686162a9e9a679975ef7fe4b7"
+      "sha256": "3559b97fac375717938810e4ca287ad2111861b1ed647fd3a5a0aff4e0c93183"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.data_analysis.help.fr_FR.nhz.nlpack",
       "bytes": 154620,
-      "sha256": "032676314157fffd2b66a54cb1794b29c0bfef8144cc9e5ce6e76ebee584938e"
+      "sha256": "9ab6a8da169cbdeae4b3b9f1a854d178164fdf27f1e61664d32f8271d1d00d8b"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.data_structures.help.en_US.nhz.nlpack",
       "bytes": 73950,
-      "sha256": "5997e86612f4c6b8293bfbc8a9f36ef146f0072f5463914e7958da8f34196b2b"
+      "sha256": "9454ee078e784b56b48d35e52da45c7a646ba1bc9fd621e92717f76ae48777f7"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.data_structures.help.fr_FR.nhz.nlpack",
       "bytes": 75442,
-      "sha256": "c756e9bb3c229ed4b194a6a63eae94de86acd8b9d243f9f3c7e64fc25b9a9840"
+      "sha256": "d117bb96bb68bd2941410eace14fde5d2964a3e0d89dfcc78c3308ee72f5f039"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.debugger.help.en_US.nhz.nlpack",
-      "bytes": 50368,
-      "sha256": "2102077415c883457427ade5035380b235cd584825bf68f1fd4a5075a49f58a3"
+      "bytes": 53017,
+      "sha256": "1117a0a00b98a376afbdf687e578408259c377d1d46e3353b403af9ab8c8c312"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.debugger.help.fr_FR.nhz.nlpack",
-      "bytes": 51609,
-      "sha256": "df306f56c10f009e45b6489c2299bb1be804727ec3cfe5e232d1e765ba690358"
+      "bytes": 54396,
+      "sha256": "f72478f4168b153e78d1c8b7492e12f2de2b91384d96003e03131fca0cbe2778"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.dictionary.help.en_US.nhz.nlpack",
       "bytes": 69459,
-      "sha256": "07e3251f144d7c83fb6411dd2953ce0a47e3f5f05b984f0c75077c758eea4523"
+      "sha256": "3cefa6b16ad36a82661900171efbc1d043168a874ebddbbfe1334f4f65a1372d"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.dictionary.help.fr_FR.nhz.nlpack",
       "bytes": 70990,
-      "sha256": "e713cbb870a3cdaa5691e7e62d0ddead49b1e52a2b132f0f3b7e409487f1af56"
+      "sha256": "a7890b0dcc5e43a44c54ad94d5b78bf16dff1154e19ba6585b299eac6c3a7328"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.display_format.help.en_US.nhz.nlpack",
       "bytes": 41121,
-      "sha256": "86ea1db34345b0a6ed0f34eb2810e59d170271c4d08c91248ae6e234325e3418"
+      "sha256": "3e78434866125c2524bea40641f22dd1ce1aa1fc4be007660581f01f98609e2d"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.display_format.help.fr_FR.nhz.nlpack",
       "bytes": 41702,
-      "sha256": "c70f25a25b676a1aaf8093996ab0ae4605416a42626db5b1103bdc26aca411ec"
+      "sha256": "6f2ad67c300be7a4f3be27c0f95178837222b17212cad4c37fd5dd5cb3c96131"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.double.help.en_US.nhz.nlpack",
       "bytes": 36343,
-      "sha256": "52a75031f5f3c0c6f3ba88a5098f0d61720a3785c88a8444bada6ab2fba578dd"
+      "sha256": "e96f6a894c959044578dd375a3fe3de7307c13f205d2e9bea8ad05b355442139"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.double.help.fr_FR.nhz.nlpack",
       "bytes": 36462,
-      "sha256": "3344de6cbfc73ccb151e937e30fb4236405f6098c47c4509f9132cfd557cd587"
+      "sha256": "46f1c00a82aca55ac8a3402a09eb669a54d6772f84a105d455c5267e85fe545d"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.elementary_functions.help.en_US.nhz.nlpack",
       "bytes": 280807,
-      "sha256": "b46fe0e53e8a9a21023297acd29550b81f5fa4081f4ad804e31463d16ef68e6f"
+      "sha256": "5949220f4ec2ecef9760534413ba5b29864c58485d2824d26312b27331ed760c"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.elementary_functions.help.fr_FR.nhz.nlpack",
       "bytes": 288035,
-      "sha256": "15cf529b9569300d9e790e5ae6088c7fadebce05ad0e8aada32f7a97bd98f7f0"
+      "sha256": "689ff2a6a4da4e8862994cfe32e29eb72673ed6d38f404bb3712445d67204b59"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.engine.help.en_US.nhz.nlpack",
-      "bytes": 49603,
-      "sha256": "ae4e4fd557dff765dab6961a02b3a01e0d497eacc77e033d60c361068bbf92f0"
+      "bytes": 49466,
+      "sha256": "2540751dc8125ae9eebd72571dabec50657231688fc646c1340c4048a5d8114e"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.engine.help.fr_FR.nhz.nlpack",
-      "bytes": 50455,
-      "sha256": "35c272afb8c8d5165f16b6e80ea446477df8f196e04e937fc003e27815e44a99"
+      "bytes": 50326,
+      "sha256": "1634d45025ca71fd29b4460791b1acad7d0009f7eeae96d634923e8b1764abf5"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.error_manager.help.en_US.nhz.nlpack",
       "bytes": 64481,
-      "sha256": "0cd10241860534f811ceaea943a361ee6f4eb1aa2c3e53978139789b8aeed702"
+      "sha256": "7275e243ab8ca302fb3980631fe720ac43237c6fd9e9b22bf3bb0561652f71f8"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.error_manager.help.fr_FR.nhz.nlpack",
       "bytes": 65811,
-      "sha256": "78bce8b909244ab5e2b13fd6776cd37c9d123309c643f362ed7756ee60933a21"
+      "sha256": "a61fe85eab96322b9aee1f736a1d03844ee58ecfba411c66eac10f7004d22c0a"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.f2c.help.en_US.nhz.nlpack",
       "bytes": 30513,
-      "sha256": "5ce176d36b347d1fc4b73db140b969d57b50382d3d561e87e96f1b5c9605d9db"
+      "sha256": "61784e2c3910ba163d008393f50ff4a26075d6bacde199ab60f9f71b1cf8e6d8"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.f2c.help.fr_FR.nhz.nlpack",
       "bytes": 30678,
-      "sha256": "f943e905b463adcb014f32ff554d3748e0ab12650a800cd39070d9a88218ebc8"
+      "sha256": "2f9ba1520827d27b84f394ac34e43ff47da00bd30d3148c90b4a555f21b0eff0"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.fftw.help.en_US.nhz.nlpack",
       "bytes": 49855,
-      "sha256": "290b41bc3c942baba594c8c37b60eb9f37befb76c8390874e35f493f80ea0118"
+      "sha256": "0397863b79e11dc78c308dbf758ed47446b28d5cc88a17de753e449efb09ecfb"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.fftw.help.fr_FR.nhz.nlpack",
       "bytes": 50581,
-      "sha256": "ba6d4164312f59e3968d72fa652ec8e6aec960f72958d6532382d178d4adf5f2"
+      "sha256": "167a488cf34fbfe982e95247816ce66ad9a8e8929714f88bffb124303ae43c0b"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.file_archiver.help.en_US.nhz.nlpack",
       "bytes": 70206,
-      "sha256": "8835fcd0a58601d4c564d9bad9b02bec0153223062cc5c3e72b46b5dabf18101"
+      "sha256": "ab30d46b85c0d74372d4cae6c6adaa01049dcee5f9de7145e78cdc37ec83b2f3"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.file_archiver.help.fr_FR.nhz.nlpack",
       "bytes": 72381,
-      "sha256": "929e5d122a6b7a0451048d387b87c9e27d87a098b19173673232b95510d54765"
+      "sha256": "076484cd6d69d7e837460ce9359c5f9af287789757c6efc8c677e88f6b7d4d1a"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.files_folders_functions.help.en_US.nhz.nlpack",
       "bytes": 72849,
-      "sha256": "d0fb76a57a2093530095232811408547f152e71dcadfb0ce08c4eede849c2b5f"
+      "sha256": "62ef04269200bd72423a47e2fbb6230c27545bae56bc3a41d2142cb2b1f7176d"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.files_folders_functions.help.fr_FR.nhz.nlpack",
       "bytes": 74110,
-      "sha256": "65301601d7186d7aa61e17c0e02e74ec6af1479f054cc6f35dc3be59d619e527"
+      "sha256": "b559c6216804fe8effc3c2ee26ccea8be33b2f35061d507e827b7e095eaa6d48"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.function_handle.help.en_US.nhz.nlpack",
       "bytes": 37375,
-      "sha256": "ca1aa9400bbbd266915fd23bbd02193bf0c86977fe7fcb42c37406beada880fe"
+      "sha256": "28caa2b6a07775930aa37884bece464034c1c1d56aea9a9ac1a0905eb95439f2"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.function_handle.help.fr_FR.nhz.nlpack",
       "bytes": 37671,
-      "sha256": "7aa42500b06cec747649f13118cd126d40d6895ad74810988cdb6ed170f4ce8f"
+      "sha256": "c2fcf6cd9cdbc7d5573cd7cb81a3077dd82ff299bb1fb4b78ef239605b2ef114"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.functions_manager.help.en_US.nhz.nlpack",
       "bytes": 65997,
-      "sha256": "902550f7c5a640cbef7609593bc5b147621d787172b342e8324a17b4a7fc858d"
+      "sha256": "497143e700c1bd52b176ac171cea43c9ff9851346ff0c2d0706103d601d9db7e"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.functions_manager.help.fr_FR.nhz.nlpack",
       "bytes": 67280,
-      "sha256": "2f15e0cd6c05c8ba187ff6dd051d34eb6c3f77d368e370fea8be6b77a3b042c2"
+      "sha256": "4f8f486a56242217c8339aff84601372e019333b28a156556a8a6a0172cac93b"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.geometry.help.en_US.nhz.nlpack",
       "bytes": 93989,
-      "sha256": "25f719875a473e9b34b8c350a71e13523a6e2f68fcd53e56a000643ddfce7763"
+      "sha256": "b1f034cac6998dc21ffb7df6b4b5b908fe880590d47ac112a4e2e7895b13b185"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.geometry.help.fr_FR.nhz.nlpack",
       "bytes": 95472,
-      "sha256": "7ec68ad5cdd7dc302c0618029e010ddd04580ac9b9279678c975c6f7ca6d9c0b"
+      "sha256": "466073212a843b6dfc9f6142926408061a3216cdb03828359987d9038b81e89f"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics_io.help.en_US.nhz.nlpack",
-      "bytes": 397356,
-      "sha256": "59146b52fb431e3f307587617a4b48faccbbd27ba3136e7a8e28ae1454b16cc4"
+      "bytes": 397614,
+      "sha256": "f3379ec0d1086e92ede70985d10b3f4f5525c174c179b04049c1b06f66d9e7a9"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics_io.help.fr_FR.nhz.nlpack",
-      "bytes": 398113,
-      "sha256": "00726616cb8afba72381c6aadffb1512054043c3405c3e4dfdfb99dac747d197"
+      "bytes": 398419,
+      "sha256": "ed1e6abe694a2cf90e0b2af685dac615712d60e5fb855980c1508b1b549fd547"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics.help.en_US.nhz.nlpack",
-      "bytes": 26268362,
-      "sha256": "b3487795282bacfae695ab883702f6f2feb9c9ad5aa1767077a9f8a8b4b1f60d"
+      "bytes": 26311985,
+      "sha256": "21e8decc685a9d76867afdfc9f160f0ef2d383c0e8471cb66645354b56d255b6"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics.help.fr_FR.nhz.nlpack",
-      "bytes": 26302017,
-      "sha256": "cca5cbd20786c928600958ec3b43ab2833396ac5fc25077682d3ef1e9a1ee10e"
+      "bytes": 26346361,
+      "sha256": "7979d9d1b8063e089ff597651517f6110c7e920388aa2ee9c4dd1d743bd3a85f"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.handle.help.en_US.nhz.nlpack",
-      "bytes": 105892,
-      "sha256": "4689c74836cdfe132152424dc052fcc6b17dfd9c33ab84c623c5fd801f17370f"
+      "bytes": 105855,
+      "sha256": "b36ef830b2312f83533b2a078d2c0de6ff2ba607bfca07a2161bab8e4f3765c5"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.handle.help.fr_FR.nhz.nlpack",
-      "bytes": 109292,
-      "sha256": "0008c3ba8ab9ca2a091c71e6d29a7671dff0f6861defd4ec564188e0c537ea67"
+      "bytes": 109250,
+      "sha256": "e020bcf1941ea88c242094e490afbba7503b07950d4b369cbbbee1d3c61631e3"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.hdf5.help.en_US.nhz.nlpack",
       "bytes": 56471,
-      "sha256": "9bf824f6fe923fc98e972b2969df1152c24f8d97a23e1d31f9017a6568702e21"
+      "sha256": "846c71fa9b75b1d453d8c1d4905e26910fac113a4dc5515aaffe23103cd96c1c"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.hdf5.help.fr_FR.nhz.nlpack",
       "bytes": 57570,
-      "sha256": "716aaf1c13e89264992c5f90bab74c4b745aade1c5296d488b8785376eaec262"
+      "sha256": "2737ca1beb873e6fef65ba79641edd060930ba9aea147c072e53a4c824ad2b43"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.help_tools.help.en_US.nhz.nlpack",
-      "bytes": 106763,
-      "sha256": "6f43f7b5ca540ce1961c3928a088725200b2610c812a27e9e761956fd452c076"
+      "bytes": 106928,
+      "sha256": "d5a4f1e32337a4bb8e125ee404fca47a936483b18eba465a7243973589c23225"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.help_tools.help.fr_FR.nhz.nlpack",
-      "bytes": 109065,
-      "sha256": "8c4f9f90da1f0ab5159744d0a6efb7dce3b0e21046767f8cae5fa7ccb25db8fc"
+      "bytes": 109252,
+      "sha256": "026ceb198e70f81e5539dfdb3e8a14f44a7ba28a8866f88b199f83e76dcc3dd6"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.history_manager.help.en_US.nhz.nlpack",
       "bytes": 31322,
-      "sha256": "09a56156e69fded04ef8a27610cd602552429ba263be687e4e87bf59e466e660"
+      "sha256": "9cb209a8aabbf75ac7230223873b0e9d53c9e0c9bd21057b501facb8b4e85baa"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.history_manager.help.fr_FR.nhz.nlpack",
       "bytes": 31650,
-      "sha256": "793c6e652c42b24d0cfd3ffa42999b93f5d2499a5901bb0702cd15caf2987038"
+      "sha256": "20cac8d4eaaa3756f1151317bfeaf34c50defe6b698a182f1392a750f70adb89"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.i18n.help.en_US.nhz.nlpack",
       "bytes": 35775,
-      "sha256": "16628a4df2eb5af4bdaa5209c6a9110f437212e12b98aa1e8ffb46fdc44c74f8"
+      "sha256": "9a9454c1a6c61142332e9180ad7ca332c4e0e69de18f90910d72ee1319097a2d"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.i18n.help.fr_FR.nhz.nlpack",
       "bytes": 36203,
-      "sha256": "642fdb2e5b1f2c5debbe563a39fcea6db3414294d8b210eec30d296a5236fe1e"
+      "sha256": "223956aa9cd0c5ad5d90ec06fa41e9bd8b01143e17009a405214b13e2f90d8bf"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.image_processing.help.en_US.nhz.nlpack",
       "bytes": 2427242,
-      "sha256": "2ce8550b91d986ef711bac54d292e7eebbc3e52b8a17230285e5a3c4618539b7"
+      "sha256": "d5bbe49958f92c8256f4eb031555c5e23472600b0f058571540080f1248c764b"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.image_processing.help.fr_FR.nhz.nlpack",
       "bytes": 2429660,
-      "sha256": "5fe2e8de8ef277204d3c37db5ca4e030192be1f1278eb399ef556114e56587b6"
+      "sha256": "5a4d773b6c64107728eead8c72854f4b37f7e5b5a078b3e6d5a0866e8a8a6424"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.integer.help.en_US.nhz.nlpack",
       "bytes": 48993,
-      "sha256": "ce5b6378c77b3b659cade79bde6af1421519afc23a9cbaf9ff542775f6bf5bfb"
+      "sha256": "87d1bee205b1b45c660097ff8c469d2ddd9ff2450ec22297c22cdc23282f2583"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.integer.help.fr_FR.nhz.nlpack",
       "bytes": 49772,
-      "sha256": "00eaf13799217096a051450d347ea5b27bfa39f236cd8f17036bdb67809eb9bf"
+      "sha256": "b61806413ad63c76e2ae161fc0958cd0afa7137fec166b54724de84f5c15926d"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.interpreter.help.en_US.nhz.nlpack",
       "bytes": 108792,
-      "sha256": "d503589d1e1d89b074ad3a6fd4843b85d7d61d105b9686012b22ef4a4ad995bc"
+      "sha256": "94be9a4dfdc7804e0064cd01d83be1e5013240b7af031e226ca7f7092f87e6be"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.interpreter.help.fr_FR.nhz.nlpack",
       "bytes": 112933,
-      "sha256": "afb40f5ed3dea53aba50777365c244b3b66f77c2a71aaf905490952bfc5f0125"
+      "sha256": "03799bb8c2a79823f492c838e91120e57746026f75686fdcae83f80135362c47"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.json.help.en_US.nhz.nlpack",
       "bytes": 35127,
-      "sha256": "9e150f05364831ec0d6f041b1683f3188980bce3037ebe3c71c185b03c3e1d09"
+      "sha256": "9e99ee9d8b1494142a84b0207d60be49877e55ad16db791c016908f9f5b76545"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.json.help.fr_FR.nhz.nlpack",
       "bytes": 35390,
-      "sha256": "76ad2d6bd370a39227b4e89241c8689dc13e925db21a91d2a80d7f4187ace7cc"
+      "sha256": "cd17df8f0bd61a80959b871216e214392546ac0d3ff48252ff358c93247c91c0"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.linear_algebra.help.en_US.nhz.nlpack",
       "bytes": 181936,
-      "sha256": "814fc05a34312850e13b3beb8d4236c06319c5d3de7dbd74775fb259c38b9b30"
+      "sha256": "143cdcf5c35dc1d413078ae41879164e7017a3b4b226f1ffc7b74cc48d4b7135"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.linear_algebra.help.fr_FR.nhz.nlpack",
       "bytes": 187670,
-      "sha256": "4509e4744b3b9f822fb11d2520a1251b8af30109d91484f76b3f2c3508d2e710"
+      "sha256": "a92eabbe8fa5996053402b2c5f48575b27aa4349edc5e29589ec71ab862d5619"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.localization.help.en_US.nhz.nlpack",
       "bytes": 35690,
-      "sha256": "11c22b50d2654927e0df712a7c0128e225ebf4b62bff3cdff21e398493afd588"
+      "sha256": "a3ad4f23f5df659cce31bd740d95ace9181d87953aa21f7d94c740f8c518f18a"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.localization.help.fr_FR.nhz.nlpack",
       "bytes": 36053,
-      "sha256": "c666d4b6d90d42b43693d037210b55af4538baf91158628e40035f030180e089"
+      "sha256": "5ae3a28149a6ccfb208f47f9f468f292dbe893b85d1349178e82fa4756134dd8"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.logical.help.en_US.nhz.nlpack",
       "bytes": 36259,
-      "sha256": "5b528e529edf77842001cecc586cd98c070c810df6f91b1bddd749a3d002b1a8"
+      "sha256": "0642199b4520ffb31fa1a1b56cbbcfeedb39597906e500ab5efc96a731ec166e"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.logical.help.fr_FR.nhz.nlpack",
       "bytes": 36547,
-      "sha256": "3e8f0555ded6d226c364c6cd964c76d3d3aa821f673d8868793301d61964a22b"
+      "sha256": "6fbc6e63f6b23dadaef53608d103d4dfa74c936ce112041dcf165cc7cc33ce6d"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.main.help.en_US.nhz.nlpack",
-      "bytes": 930149,
-      "sha256": "a0701e62f35cfbdc2dafefb11199a13dfd1998cbd097100539b056d4dbf0faa8"
+      "bytes": 930989,
+      "sha256": "8c2b4934362a1438c6e46fae33483da3fe7ef111523c0013c956968e37176280"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz.nlpack",
-      "bytes": 961994,
-      "sha256": "ef4077764ef51859f12dc39f0a39e8917276bc2d2d90a1556388bdf1a337f173"
+      "bytes": 962895,
+      "sha256": "884bfea21bfaa3a88bea0d33ff2c6711391a674886cdc70242fc591629084dee"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.matio.help.en_US.nhz.nlpack",
       "bytes": 42679,
-      "sha256": "835d58c1935eee1ed35330251473b994793434d1ed0e12a373805bc47d503ee1"
+      "sha256": "a558ea9b45e8ee26e781b67bb8d68a269c4c107172414a91b8a0fa734c4f179a"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.matio.help.fr_FR.nhz.nlpack",
       "bytes": 43448,
-      "sha256": "759605320ea491b25575675cb5106afd5c897c99d8fb2869fd36245e555b50d5"
+      "sha256": "7b4e3fda8b387c93ad0bba7bfa5653e5d17d48beb127be965306055f1730adaa"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.memory_manager.help.en_US.nhz.nlpack",
       "bytes": 56777,
-      "sha256": "8814db506d6b198a47511faa52b145f061cd022437a93f9f9368109d293bdbfc"
+      "sha256": "a0d4c84221310083d7a8a4dcd289c24698474ff22c38592f91eadce834210689"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.memory_manager.help.fr_FR.nhz.nlpack",
       "bytes": 57784,
-      "sha256": "6787f954527a0873b1ac2095964d08f577507e54e20f8ad5a6b600ec47c1a0b2"
+      "sha256": "74eaab7c4f74085b26a04df43816befc4f94060d6435a77294a474a6e0a1649c"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.modules_manager.help.en_US.nhz.nlpack",
       "bytes": 93429,
-      "sha256": "028a4481f31c782eaa2f0a71669d4c64e6cdea7ec434d1146e3c440b7d7b5dfd"
+      "sha256": "100937dd8d292e1dad39e73c20c96c6905cc513c89af3b5690b2c5484e84bd25"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.modules_manager.help.fr_FR.nhz.nlpack",
       "bytes": 96549,
-      "sha256": "133c68dddbddeea09b85dc5c9afdfbf4d90e4fb75043f451f42a195c65f8464a"
+      "sha256": "08e483ce6bf789602d27d6b3364b31996298356db9935f1087f10b429b29078b"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.netcdf.help.en_US.nhz.nlpack",
       "bytes": 160189,
-      "sha256": "578d0a259f40bd2a2154e2c602a6cc9063f4a5a5c71597f49ad01c79d902e994"
+      "sha256": "855e20720aa6f0c1b7805b3f9091d4352579992b9edd85bbc4baf02760f2f925"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.netcdf.help.fr_FR.nhz.nlpack",
       "bytes": 165290,
-      "sha256": "e9da94fa0ad9a18f9cf57a764be8d024c9a7d9c28dfbc9ce20caebbbeeb9ac0f"
+      "sha256": "0af8eae5d7a5051d94181a3c66fb121a354176e62f4a881cf8854b371df086a5"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_blocks.help.en_US.nhz.nlpack",
       "bytes": 1480881,
-      "sha256": "07a3c76564023331eb08006b7ba68823d6c0b43788e9e430e1ed3af0858aef52"
+      "sha256": "e194f991163018e96a08a73e22edb6db6b5b366e7b9eb76ed4410d8b422b3afb"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_blocks.help.fr_FR.nhz.nlpack",
       "bytes": 1516505,
-      "sha256": "48cf16d3c0fbcb4233db9d4c6b1b5d29c3cf13a586b6a327c824c4b91035af3a"
+      "sha256": "d3d4f52ba5c8a9ead0086743d361e88ae3278b9e58da3b5403484ec92fe24512"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_engine.help.en_US.nhz.nlpack",
       "bytes": 107609,
-      "sha256": "a2abd75684ff8a4e31bdf7869c7e3f88ef7a405133f69f0fbe53b8594ea6d728"
+      "sha256": "e8b7b15e26e65118bc96ad42bcd910834079c62ffe386b02eb8de3752d54311e"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_engine.help.fr_FR.nhz.nlpack",
       "bytes": 110948,
-      "sha256": "b3619977a747c509df9efb33780dbb76a2fd8668b3f0b94d62b697ad51b92979"
+      "sha256": "8949f48fa69132794332457b3cedc9934052a057c2bae44903c17916890c106d"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_fmi.help.en_US.nhz.nlpack",
       "bytes": 51472,
-      "sha256": "7b16cbdf1532cb6847e22ea9c686f5841711a418f35e3e57875fec95a7f91adf"
+      "sha256": "8d27b4531c03c3e82b4b3d068dcf80133428ceef1bdf2d7228bd6c08f15f5f5b"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_fmi.help.fr_FR.nhz.nlpack",
       "bytes": 53021,
-      "sha256": "2840e0600a4ebedd1b0b0c0f0091a031e97dc8cd27687b5a9aef9f81c1b7f57d"
+      "sha256": "99dfcd64be3e113eb4f438a0ed92e77246a3c4845aa73bec412eca4e5df583e3"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.notebook.help.en_US.nhz.nlpack",
-      "bytes": 188261,
-      "sha256": "24558d5e4c116d53180223f307586eeeaa3ad06ef018eaaf4d30337be0001552"
+      "bytes": 188210,
+      "sha256": "da59f183f1640ed2cb20c881fcec32674c4a0f4a0804cf45f4b3361343600d7d"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.notebook.help.fr_FR.nhz.nlpack",
-      "bytes": 189246,
-      "sha256": "5d904425df2d3ca644bd6f878e69610a18d2275f730eb65eecd8226a88701de9"
+      "bytes": 189189,
+      "sha256": "8edfd56d8a9fe8005927c38d08a3f35017a84f976b1dd83f3498bb75ad3e553f"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.ode_solvers.help.en_US.nhz.nlpack",
       "bytes": 165851,
-      "sha256": "7e1c4bc805b55f98ca5e2995c72fdd0fec44eb37a6d9eda75126e04f1c22ce15"
+      "sha256": "de460e2650cecdba6ec995bd4f1879f75663d6125612f74d134a8ead0d735cbf"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.ode_solvers.help.fr_FR.nhz.nlpack",
       "bytes": 171374,
-      "sha256": "2b1b897cfb9759d5746c847f83a5d9535fdb124f90f135755db369dab3146b4a"
+      "sha256": "2c1bea625fbfeb007a318582c09238cbcb9eb5a29997d00af6a40d9d34a1fb81"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.operators.help.en_US.nhz.nlpack",
       "bytes": 113389,
-      "sha256": "676273eef9cc6a23908f7462518ebe95c92ada5241789f3e21063f41880a195d"
+      "sha256": "e55951f7c130cdaa1cb797b4056b17e593d931c88b890e46e61c102c7152bf4d"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.operators.help.fr_FR.nhz.nlpack",
       "bytes": 116209,
-      "sha256": "5f7625524b263c1c053db906f99bda45e58f697a6017c963535242b06b4e338e"
+      "sha256": "09c55d08fb28d01b780ead2e4a1128f5e07373af5a92fcd5afe9b85414b6b315"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.optimization.help.en_US.nhz.nlpack",
       "bytes": 98628,
-      "sha256": "7d280de27913960b9a64763318572fc0c8c713e9af8c974291a644c1e6f22177"
+      "sha256": "26da31d2c23523e8ca555ef3b4b0c6adce2be0cee5da7e592a92ce46fcf3729b"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.optimization.help.fr_FR.nhz.nlpack",
       "bytes": 101157,
-      "sha256": "a946e5871b776fed35d85d0aa910e76a8d2690384c21740625bf9be7cfdcea2b"
+      "sha256": "4237e999462f9d37314cda712c1a0b654358eb27be24952639059e7769e15a45"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.os_functions.help.en_US.nhz.nlpack",
       "bytes": 70865,
-      "sha256": "d70980af115d27cd8ab2e5ba3720f4855d2380aaf1c99492733596d8fdb690f9"
+      "sha256": "534b06ca7aa69c0e369fac9d492dfbfe2658dc6460290b3967754c42c94dc61f"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.os_functions.help.fr_FR.nhz.nlpack",
       "bytes": 72443,
-      "sha256": "e00f0bcbcb1f0bcb40297392a2ee953da3114ad5a186e897d01a02e759638b3e"
+      "sha256": "6f940c03e19490c9322bb88a4c760b3bd29945e82242b445609383e04f9facfa"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.overload.help.en_US.nhz.nlpack",
       "bytes": 31894,
-      "sha256": "cc1e06e8cd2a8a108be5b012ca8c56107530d52626dad30035618180b94e19d0"
+      "sha256": "f0bcf3c3ad5bc07a39d5ffd1d0840dd3c3f06ac9ecaa75833203eb36ed4fbf54"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.overload.help.fr_FR.nhz.nlpack",
       "bytes": 32075,
-      "sha256": "c2f0b846bc708889461fbcafb7d90a24792e0fee168c31d33f04a55f78c7f7eb"
+      "sha256": "f49f20b7f938362952fd2ec68a52d7aa9065901d9eb0192dd226f4d489c40b7a"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.parquet.help.en_US.nhz.nlpack",
       "bytes": 47284,
-      "sha256": "997f7d7e4c900e8b26f3b48d63ecd2045c2068f9f7056d348484ce917cf25240"
+      "sha256": "632acfec7377bf94db3504bac273c9e9aef2d654debaf45726aac353588f9a38"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.parquet.help.fr_FR.nhz.nlpack",
       "bytes": 47968,
-      "sha256": "36b4d6f77fd2b0302a8c1f36fed1b7eee8c56cbf63191673873fa6fd15af34b1"
+      "sha256": "dd20537c3c8d8776590f72ca3dd377d68c45e69514af19e618972fa7083701cf"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.polynomial_functions.help.en_US.nhz.nlpack",
       "bytes": 52878,
-      "sha256": "f8190a209ac3bb56ee48bdad2486bd55488ff7b743c018a85bc4181669ea1927"
+      "sha256": "67a6df6b2feaf252c434c8a34ee5ce008d7fde4fb248767b1185013d9f6665ed"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.polynomial_functions.help.fr_FR.nhz.nlpack",
       "bytes": 53742,
-      "sha256": "58af087e37a66dce46bcd19278a8dfe0d4b96066ffd884a72c76838dd0ba0542"
+      "sha256": "bb5d40d09d3ceb7867c9e935962ae9871c30cbc06bfa12bcc297d61bc9ab54ba"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.preferences.help.en_US.nhz.nlpack",
-      "bytes": 48331,
-      "sha256": "e995f1e1ddf59e8db2e45c5f8dd9f1aa41499b26254ae1a25c1282867d2756e6"
+      "bytes": 48315,
+      "sha256": "46717886cf59daa6611fc363b2890ca7c6386d7269e9467f83e3d40b8dc3ecac"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.preferences.help.fr_FR.nhz.nlpack",
-      "bytes": 49489,
-      "sha256": "0300dd75d54b3d50446192d92eb32a6e0596eb4ece138a2dcd8a12b17370af36"
+      "bytes": 49472,
+      "sha256": "e9cb5ff69f3393f3f94dcf35d79d61eaf170a5d652c893129a538a716444a969"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.profiler.help.en_US.nhz.nlpack",
       "bytes": 32695,
-      "sha256": "0c129610da680fc361800d32c7ff7d8ba9fc0be592751c13599e25efdaf65840"
+      "sha256": "1dfd803a8b6f36ee45f16c68f0142de85c23518e22bcefaf25b21d1a83a41f69"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.profiler.help.fr_FR.nhz.nlpack",
       "bytes": 32940,
-      "sha256": "248db5ab86410f14bb2f38c77787a8ed10f2203fb17b282c2d31f3a4d9c82475"
+      "sha256": "3b8482fa86fe2d64c7265203d448259a3472433b9fb92e1caedd3e6240bcceca"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.random.help.en_US.nhz.nlpack",
       "bytes": 44847,
-      "sha256": "72a68d44aef2c8a192c11c4f5a928ab1bbb88da393f812965c44d03f55159126"
+      "sha256": "b99c5a5f05c28d607aa03723d5c486b7dfd1865537715d60af4177a979e94ca3"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.random.help.fr_FR.nhz.nlpack",
       "bytes": 45628,
-      "sha256": "d7009a650dc79982be10f0c55abe5d82b6750e09150fc778f75c9b7a5d902bf3"
+      "sha256": "10be2b856265cbc741a299b1ce9e5e5f5a468f0d1a92ac303d5cb0693c98c210"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.signal_processing.help.en_US.nhz.nlpack",
       "bytes": 217030,
-      "sha256": "88fa6064502d5b040a5d0f351563f764809d8499f70c1b0859a723414f207157"
+      "sha256": "15a9e2e757b90db2b55e23de6a1551c71e56c862d71a7c07c091190a8c6585dd"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.signal_processing.help.fr_FR.nhz.nlpack",
       "bytes": 221974,
-      "sha256": "b569ffc51a64341bcbe05bcf032a5e64d279176697aecd2ce0b64032671c6c92"
+      "sha256": "eb26adfdc8780090f6d26c1537cb5e09c3b6b4babaf4433070ae01974eb638cf"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.single.help.en_US.nhz.nlpack",
       "bytes": 30467,
-      "sha256": "b3638d1ec6a6a1be11a163d038bee167ba94fc36739d6aca39c9b25f049ebfb3"
+      "sha256": "0c25c019e7558b581ec97df9c30e70da015ce234656cf2e9ca58db2276ace4e8"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.single.help.fr_FR.nhz.nlpack",
       "bytes": 30550,
-      "sha256": "5c340e55d5e3c495fa3910d8506dc0b3dd67adb106fabdbcdaef00bc16969eaa"
+      "sha256": "63daf31a8de06accdbef65c3d1ecddd7247b85a1fe4d03bd358fad94bfce80ee"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.slicot.help.en_US.nhz.nlpack",
       "bytes": 94763,
-      "sha256": "856815136df3c0be2d0ee1417ad7f24af7758584d7567349e3a97afc4a344e0d"
+      "sha256": "7fd294ec54432f53a285595dac450a648da30cd79048274ef21b4893608281ca"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.slicot.help.fr_FR.nhz.nlpack",
       "bytes": 96975,
-      "sha256": "a5a679d9170572eaafda8979d63ad01ecda919e9e4dfe5d95844c1329c90e50b"
+      "sha256": "77f9fa64074f4afc2ebe6ac8a32fc563eb93737c58163c900b6e02512191e45e"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.sparse.help.en_US.nhz.nlpack",
       "bytes": 67393,
-      "sha256": "7ad2f735b9ee03a0da574243cf653547d4c15d3b1418a9f7a1aff25648042af8"
+      "sha256": "309889198c1b4ee024f6dd4ddf0fe5513e16818ec2a15a2b8a6ee86e1f286e62"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.sparse.help.fr_FR.nhz.nlpack",
       "bytes": 68604,
-      "sha256": "7f503defeaab00432544aae9471de98513cbc786e7c782bb2c6d47db75f44cb0"
+      "sha256": "7cb33011b30ab1f556d0755b7e94d5bfdd7b304efcd07356d276d64a61a6ca2d"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.special_functions.help.en_US.nhz.nlpack",
       "bytes": 188988,
-      "sha256": "f5e6420e40ba7fd80475057e72375bd12c17b83e6c884343e61f50eee628941a"
+      "sha256": "efdd5e27e8f93540629df43ddb56743257df4e0b9f1b2234ec90da7a618687a7"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.special_functions.help.fr_FR.nhz.nlpack",
       "bytes": 190263,
-      "sha256": "6701cf0a535dbd216cc58debfbff882e404b35c48bd5ea0edfce9385ec81edf9"
+      "sha256": "51af95528bc6cf6f465c569518be9c7f4085a7e5c661e30be61ae9ae1016f41b"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.spreadsheet.help.en_US.nhz.nlpack",
       "bytes": 85738,
-      "sha256": "8697ab0da590de2a475a365569d484250f988d7a437a6769b088f23b34c0d864"
+      "sha256": "ebddebcede73399392fd0fca2f2518ccb62e58a2308d04ad0a1e3c25c4bad687"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.spreadsheet.help.fr_FR.nhz.nlpack",
       "bytes": 88109,
-      "sha256": "34941a960e67c9642e944f62ac4f017809c0e61d9bf21dba5731217a8f3e18d5"
+      "sha256": "ff391a8e19e40df7e2f6ebe4571613a47ef570b4a05ecc379bd0f93a55db3f43"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.statistics.help.en_US.nhz.nlpack",
       "bytes": 622130,
-      "sha256": "5019f402e938c5e81da12b379a2075a92821f9a2be9d3cbe328d436d6e5fd32a"
+      "sha256": "f2d974d98873bd500c5c826ed7ddd41edff76d3be43262f9e62747cb6562dfe7"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.statistics.help.fr_FR.nhz.nlpack",
       "bytes": 637100,
-      "sha256": "88b1909515efe2945ed7c37839355a114c1c48ab6bf3c5f826371e14804b18a8"
+      "sha256": "8ef81c107a8a09438116bd7795e81b695376185e144ecadc5167c75aeea796d6"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.stream_manager.help.en_US.nhz.nlpack",
       "bytes": 95425,
-      "sha256": "ee3ad3835b42cb82f470a9c50a3006dd60f6a5099a8a7dc64ffcacd07d9ea72c"
+      "sha256": "4c5001a54d76dc6a67e88c9ad3638bae46d6c91c742dc665ae0dd729a194980f"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.stream_manager.help.fr_FR.nhz.nlpack",
       "bytes": 97932,
-      "sha256": "7a7e2a7722011d43be47756ec0f9944e9fd3b929a4e83dc21800e288b6ce4da8"
+      "sha256": "d2e23dee92a290ef952c44a876a634fab13a957a9d19a9cb59f28262b9fdf677"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.string.help.en_US.nhz.nlpack",
       "bytes": 209398,
-      "sha256": "e8b60da7affb731774deb0354b55af3578b6934a4d8ff6c30c61e53bc8e8e32a"
+      "sha256": "9ac07ae72f9a2920a315c68eb2c30c423c4f8061ac8dc8fbca8b792ccb6ee5bb"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.string.help.fr_FR.nhz.nlpack",
       "bytes": 213944,
-      "sha256": "d8053ec9c7b3aa35707d6d05c5172f095208f6b4b7ac609707938b76e3b451fe"
+      "sha256": "ef98d59768a4b8e6fad39ab468b666b8e0d287ee2f97908f14be4dc9f960d719"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.table.help.en_US.nhz.nlpack",
       "bytes": 151166,
-      "sha256": "ce7323b450e65f953ee887b712db22d41f117f272f523cd26da174348df4d48a"
+      "sha256": "cd0afd2149f373bb1fee89c6a010ef90b12d7c9210ec81968b38bdfaa826818c"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.table.help.fr_FR.nhz.nlpack",
       "bytes": 154943,
-      "sha256": "ae111128b7ee26efca0e1d1c1b08d3e31a8eeb64dffc0de18d7612887aa77c25"
+      "sha256": "709c4d50ab5e00ab425c1a22a209e5169b58bb802b9185887b96ae015a73ae25"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.tests_manager.help.en_US.nhz.nlpack",
       "bytes": 65754,
-      "sha256": "4e076ccfb493d165444f2be199b52d22f4dee2069ed8d69c783b937f619cf7ac"
+      "sha256": "66a0051cbbc75c4e0874b56389d9ae01a30785547305193cbb8e7e78ff273aa4"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.tests_manager.help.fr_FR.nhz.nlpack",
       "bytes": 67400,
-      "sha256": "077705cd443dd355a6da381d915b16648ebac316e15a339f255c57e5448b294c"
+      "sha256": "cd19d2c976f94564ebaaef4f7c9eff717a5f47ac37a1fc9d7d0e70167a853a3f"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.text_editor.help.en_US.nhz.nlpack",
-      "bytes": 188085,
-      "sha256": "971c57da577926c746f1e99bc7f614dea914014d9237061888b2a1cb72e1aac0"
+      "bytes": 188070,
+      "sha256": "5d6aef7199c876e0ad5ba9a52ff49dd99595ecf0c7375e885cc94ef1393da467"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.text_editor.help.fr_FR.nhz.nlpack",
-      "bytes": 188795,
-      "sha256": "51309e0a42dc1d8522c4e1c90066e312eac26bf8a0f072a6ad27d068be315781"
+      "bytes": 188780,
+      "sha256": "0c704fa7167848e809c118c179998f067dca1302e7058ba5ab0cc552cad65518"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.time.help.en_US.nhz.nlpack",
       "bytes": 369430,
-      "sha256": "9c5470e358a01b84663c901d3c2f20538e4fa1cda5411017a22b39a3c8eb24a0"
+      "sha256": "4dc48114522cd0f84f057acd2e3f5ad77af5982605faa76124147c3ded6c6f0d"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.time.help.fr_FR.nhz.nlpack",
       "bytes": 380037,
-      "sha256": "0d2ad5d1fe3ff6fd637bf00ca3db2740b20dd7405310b0438fb04580d85aac97"
+      "sha256": "add794c5df2a15d80cee467183febf72bfa3d83418e716639f6a531e5e085e57"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.trigonometric_functions.help.en_US.nhz.nlpack",
       "bytes": 130348,
-      "sha256": "670c49219c53a26e1480d484041dc3933fb3c440fdf431bfa1672fc5d710f25f"
+      "sha256": "ef127c9f7821054dfca5c2db5e657bd12cb622f41fbf9fb21ef9e8fc82697534"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.trigonometric_functions.help.fr_FR.nhz.nlpack",
       "bytes": 132564,
-      "sha256": "df5087916c33384896ae9fe703aa5dff4d984d6e1c6c797ebdbba0e42434dd5f"
+      "sha256": "a4453ad577fd4e061a0047ee2603719e4102d9ede53a0aa85a0968669de6aee7"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.types.help.en_US.nhz.nlpack",
       "bytes": 115339,
-      "sha256": "5474c28df7a560e150ab3c9a717be1b680f9f1eb0136f7126b006b05e4d2f6a1"
+      "sha256": "0191af29abfd8bb34a2e745b581e30e41f0d450de855a23d7b9579f9e89f20cc"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.types.help.fr_FR.nhz.nlpack",
       "bytes": 117850,
-      "sha256": "d8eab48935f0d8580c1550b18d82db1b85aa77dc27228a05bddb494b01f84d5c"
+      "sha256": "3d8cf86ae2e1ef24eacffd7eae59afc1849f06322e96612e43490f909a73bb32"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.validators.help.en_US.nhz.nlpack",
       "bytes": 118882,
-      "sha256": "c677228ef454207cfe5ba7ed6feea5053099c72ec739b3f3f92328faf7bdd634"
+      "sha256": "ebee6498a7ceb2aef13f96b3b46c661012f8ce8451b82dca24ff84d094444771"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.validators.help.fr_FR.nhz.nlpack",
       "bytes": 121897,
-      "sha256": "570e4536608856166a2974b6adf8b535de2c02a5ad853b721eb689278a3cc738"
+      "sha256": "e55119b56a98690d8f87587b784ee815ccbb6c5972c4877efc7f0993808d4d4e"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.webtools.help.en_US.nhz.nlpack",
       "bytes": 47531,
-      "sha256": "2a6a634059dc2e841573b1897956404f28d3d6d2b1856a6ee22790a2a6cd0f13"
+      "sha256": "5665cad2937964a6d91d8e5c606daeef20313ff9bc89be9b687f60ae7848773f"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.webtools.help.fr_FR.nhz.nlpack",
       "bytes": 48429,
-      "sha256": "a6456aa3a73da10c2d51a8ee51123fb535a114ef72dc0b99e90d9c11c4704a75"
+      "sha256": "14186f004a17bef185a3323f961c8ed3d56d0b57ed67adb123fe2df32de76722"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.xml.help.en_US.nhz.nlpack",
       "bytes": 52382,
-      "sha256": "10e21906911d5c276ada0b475997b0922ad92a025296d7ab8aac6b60f46d2aab"
+      "sha256": "6fcf621ca8cc1e2aea969b599486c03d3d58b90d740d017d0b7c990e53cf5094"
     },
     {
       "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.xml.help.fr_FR.nhz.nlpack",
       "bytes": 53433,
-      "sha256": "c3fe5bdbca95c88b925d208d0acea1b3d5f4ea7b73ce8b46c04e5db74bf9582c"
+      "sha256": "e532ac347ebdeaea8407a84c056fd18d6a495827881aea34216aa90592b6efb7"
     },
     {
       "file": "runtime-resources/bundles/help_tools-help.nlpack",
-      "bytes": 7104749,
-      "sha256": "9ae714f85df3eadcbfb51c01632091955bcaf83cd5bb00114966c6b792fc167c"
+      "bytes": 7080735,
+      "sha256": "bdb112300146a784cfdfcc76eb3ee806f7de5a9f6e409c7f18b2df76025de905"
     },
     {
       "file": "runtime-resources/bundles/help_tools-tests.nlpack",
-      "bytes": 112280,
-      "sha256": "f594e4e3a2cd0a2d7f52f3d80667105fdef92ab2640990180e6a9f1d9cc31e02"
+      "bytes": 113351,
+      "sha256": "bc82a664e8c866f1262d0a0d66ac18a4f09a099231b007be6cbc532461b07f4f"
     },
     {
       "file": "runtime-resources/bundles/history_manager-tests.nlpack",
@@ -8420,8 +8482,8 @@
     },
     {
       "file": "runtime-resources/bundles/i18n-tests.nlpack",
-      "bytes": 8026,
-      "sha256": "f115592b3d7b4d5df2e70d0e18c7738c47e7e3184dfc072f7cde2321cd745b50"
+      "bytes": 8025,
+      "sha256": "f972ece70a72b88a54c30ad0a360f6bae176ed054fd625117ae9b99f1b4ff905"
     },
     {
       "file": "runtime-resources/bundles/image_processing-examples.nlpack",
@@ -8445,8 +8507,8 @@
     },
     {
       "file": "runtime-resources/bundles/interpreter-tests.nlpack",
-      "bytes": 1869476,
-      "sha256": "9a6ff8ee79d46e3a698b9aa37e4d21aaf0b7431a2753c0f3a8394572456d5f6d"
+      "bytes": 1869482,
+      "sha256": "14412f879668fbbb56c345e232d9f711083ecefb998ed283b69307f9fc05d4b0"
     },
     {
       "file": "runtime-resources/bundles/json-examples.nlpack",
@@ -8485,8 +8547,8 @@
     },
     {
       "file": "runtime-resources/bundles/main-tests.nlpack",
-      "bytes": 239699,
-      "sha256": "0ae806ef0e8496ab33aabb9e9b26d6daaecb4320e2551e61d7bd46ff665e005d"
+      "bytes": 235298,
+      "sha256": "94d412bd1d016263511c673ad313ae3d649c862be0749b3d2ae1ff420a55c368"
     },
     {
       "file": "runtime-resources/bundles/matio-examples.nlpack",
@@ -8495,8 +8557,8 @@
     },
     {
       "file": "runtime-resources/bundles/matio-tests.nlpack",
-      "bytes": 155767,
-      "sha256": "e81b1b2be4357aa6b4bef3a8b347cee9fdb8e80ec4c9a0d6de8b1b4681a56405"
+      "bytes": 155938,
+      "sha256": "f6de22530622b3e9e4f78aefd83a7e674aaec5fcaadee02a163f92ffee67ea9a"
     },
     {
       "file": "runtime-resources/bundles/memory_manager-tests.nlpack",
@@ -8510,8 +8572,8 @@
     },
     {
       "file": "runtime-resources/bundles/modules_manager-tests.nlpack",
-      "bytes": 1530365,
-      "sha256": "9ff5d706308fe4a38018f0cc0931353344be856fe10b77c50691aa5af0160470"
+      "bytes": 1536094,
+      "sha256": "98ead8064561f27c6a7cb8e66a27ea930cb53322997544df7e949e5542d56b99"
     },
     {
       "file": "runtime-resources/bundles/netcdf-examples.nlpack",
@@ -8550,13 +8612,13 @@
     },
     {
       "file": "runtime-resources/bundles/nflow_gui-tests.nlpack",
-      "bytes": 722980,
-      "sha256": "e3700183bef9d951f283f83d003b14e13d3e0d6c8562090eff361a63ff0ca088"
+      "bytes": 722976,
+      "sha256": "bd25f2a29a2ac39f9bb1c45787de957a5523b598c9797195286af976a0579a1d"
     },
     {
       "file": "runtime-resources/bundles/notebook-examples.nlpack",
-      "bytes": 335594,
-      "sha256": "44b76796aff889ad2ad634094917a1d67de4fad065f961caf0f2c10071be49a7"
+      "bytes": 335586,
+      "sha256": "256265cc31dbf06d559395df639d6de07bd8675e0d92b2d880deda36d01d32b1"
     },
     {
       "file": "runtime-resources/bundles/notebook-tests.nlpack",
@@ -8700,8 +8762,8 @@
     },
     {
       "file": "runtime-resources/bundles/statistics-examples.nlpack",
-      "bytes": 8770,
-      "sha256": "87de013941b41087908f178ed279906c227e83583bf0ec3ae09fcd431433197a"
+      "bytes": 3822580,
+      "sha256": "248ee789a3b7eec7f9287c15bd7579dac28b8f31c86a996044656fa14ed5d9bb"
     },
     {
       "file": "runtime-resources/bundles/statistics-tests.nlpack",
@@ -8745,8 +8807,8 @@
     },
     {
       "file": "runtime-resources/bundles/text_editor-tests.nlpack",
-      "bytes": 27036,
-      "sha256": "19ebdfcc6cf22c654a179ac29582ac5b3e8d8a07ad180eadf65f958fe27e5a5c"
+      "bytes": 30130,
+      "sha256": "4eca65c290d15ae349e289e8aafca7b5834376824e963aa816b4dcf9acf3871c"
     },
     {
       "file": "runtime-resources/bundles/time-examples.nlpack",
@@ -8790,8 +8852,8 @@
     },
     {
       "file": "runtime-resources/bundles/webtools-tests.nlpack",
-      "bytes": 84452,
-      "sha256": "3f97c1bf2b1ad79c522dbda81a6fff0bb4faf882778b5d297b5afd2d23c6232f"
+      "bytes": 84584,
+      "sha256": "1b46708464da973cd2ab76deda6d2abb138c4b6e220999f59a3007fad7bfdf13"
     },
     {
       "file": "runtime-resources/bundles/xml-examples.nlpack",
@@ -8805,9 +8867,9 @@
     },
     {
       "file": "runtime-resources/index.json",
-      "bytes": 758878,
-      "sha256": "176600da929d804085df96355f5f6454f20089c6f8cd96cb9de5b0ff4dd61da4"
+      "bytes": 768290,
+      "sha256": "c83cf74e907a1bde869b4c43a3f7480671c9df6d1fb8e8cc3a87593423df5e2c"
     }
   ],
-  "totalBytes": 221757173
+  "totalBytes": 230294191
 }

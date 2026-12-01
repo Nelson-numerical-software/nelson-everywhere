@@ -4744,7 +4744,7 @@ select option {
 }
 
 /* ==========================================================================
-   Example Browser: the shared examples gallery (webview/frontend/examples)
+   Example Browser: the shared examples gallery (web_engine/frontend/examples)
    hosted in a light-dismiss sheet over the editor.
    ========================================================================== */
 .nf-ex-overlay {

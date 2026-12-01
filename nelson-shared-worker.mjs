@@ -4,7 +4,7 @@
 // SharedWorker entry point: the origin-wide relay between the page that owns
 // the Nelson engine Worker and the other pages (desktop, NFlow editor,
 // satellite windows) that share its workspace. See nelson-engine-broker.mjs.
-import { createEngineBroker } from "./nelson-engine-broker.mjs?build=4effc0c46308";
+import { createEngineBroker } from "./nelson-engine-broker.mjs?build=5ac8e2fe4659";
 
 const broker = createEngineBroker();
 

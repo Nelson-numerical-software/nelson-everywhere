@@ -1008,7 +1008,7 @@
             "interactive"
           ],
           "requirements": [
-            "web_gui"
+            "gui"
           ],
           "file": "/modules/graphics/examples/uihtml_unit_converter.m"
         },
@@ -1023,7 +1023,7 @@
             "animation"
           ],
           "requirements": [
-            "web_gui"
+            "gui"
           ],
           "file": "/modules/graphics/examples/uihtml_wave_packet.m"
         },
@@ -1408,7 +1408,7 @@
             "visualization"
           ],
           "requirements": [
-            "web_gui"
+            "gui"
           ],
           "command": "edit([modulepath('notebook'), '/examples/notebook_showcase.nlx'])"
         },
@@ -1422,7 +1422,7 @@
             "signal"
           ],
           "requirements": [
-            "web_gui"
+            "gui"
           ],
           "command": "edit([modulepath('notebook'), '/examples/interactive_signals.nlx'])"
         }
@@ -2042,6 +2042,20 @@
             "plots"
           ],
           "file": "/modules/statistics/examples/kmeans_clustering.m"
+        },
+        {
+          "title": "Handwriting recognition",
+          "description": "Draw a digit or capital letter with the mouse; a k-nearest-neighbour classifier names it in large type.",
+          "kind": "script",
+          "tags": [
+            "classification",
+            "knn",
+            "interactive"
+          ],
+          "requirements": [
+            "gui"
+          ],
+          "file": "/modules/statistics/examples/handwriting_recognition/demo_handwriting_recognition.m"
         }
       ]
     },

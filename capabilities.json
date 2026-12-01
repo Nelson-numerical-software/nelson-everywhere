@@ -119,7 +119,6 @@
     "statistics",
     "virtual-filesystem",
     "web",
-    "web_gui",
     "worker",
     "xml"
   ],

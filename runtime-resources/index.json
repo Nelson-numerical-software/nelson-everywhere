@@ -326,7 +326,7 @@
             "runtime-resources/modules/types/tests/test_vector_extract.m",
             "runtime-resources/modules/types/tests/TestEnumColor.m"
           ],
-          "bytes": 313683
+          "bytes": 313733
         }
       }
     },
@@ -2963,7 +2963,7 @@
             "runtime-resources/modules/os_functions/tests/test_winopen.m",
             "runtime-resources/modules/os_functions/tests/test_winqueryreg.m"
           ],
-          "bytes": 42181
+          "bytes": 42240
         }
       }
     },
@@ -8572,7 +8572,7 @@
             "runtime-resources/modules/help_tools/tests/xml_nested_no_chapter/broken/orphan.xml",
             "runtime-resources/modules/help_tools/tests/xml_nested_no_chapter/chapter.xml"
           ],
-          "bytes": 102247
+          "bytes": 102330
         },
         "help": {
           "file": "runtime-resources/bundles/help_tools-help.nlpack",
@@ -9134,14 +9134,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.en_US.nhz"
             ],
-            "bytes": 930735
+            "bytes": 930736
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz"
             ],
-            "bytes": 962641
+            "bytes": 962642
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.matio.help.en_US.nhz.nlpack",
@@ -9773,7 +9773,7 @@
             "runtime-resources/modules/spreadsheet/tests/writematrix_5.csv",
             "runtime-resources/modules/spreadsheet/tests/writematrix_6.csv"
           ],
-          "bytes": 184413
+          "bytes": 184175
         },
         "examples": {
           "file": "runtime-resources/bundles/spreadsheet-examples.nlpack",

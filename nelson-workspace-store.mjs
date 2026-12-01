@@ -6,6 +6,18 @@ const DATABASE_VERSION = 2;
 const FILE_STORE = "files";
 const DIRECTORY_STORE = "directories";
 
+function fileRecord(path, data) {
+  const bytes = data instanceof Uint8Array ? data : new Uint8Array(data);
+  // IndexedDB snapshots the value itself. Only copy views of a larger buffer.
+  return {
+    path,
+    data:
+      bytes.byteOffset === 0 && bytes.byteLength === bytes.buffer.byteLength
+        ? bytes.buffer
+        : bytes.slice().buffer,
+  };
+}
+
 function requestResult(request) {
   return new Promise((resolve, reject) => {
     request.onsuccess = () => resolve(request.result);
@@ -86,8 +98,7 @@ export class IndexedDbWorkspaceStore {
     const store = transaction.objectStore(FILE_STORE);
     store.clear();
     for (const [path, data] of files) {
-      const bytes = new Uint8Array(data);
-      store.put({ path, data: bytes.slice().buffer });
+      store.put(fileRecord(path, data));
     }
     await finished;
   }
@@ -126,8 +137,7 @@ export class IndexedDbWorkspaceStore {
     fileStore.clear();
     directoryStore.clear();
     for (const [path, data] of files) {
-      const bytes = new Uint8Array(data);
-      fileStore.put({ path, data: bytes.slice().buffer });
+      fileStore.put(fileRecord(path, data));
     }
     for (const path of directories) directoryStore.put({ path });
     await finished;

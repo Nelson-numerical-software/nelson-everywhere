@@ -1,7 +1,7 @@
 // Copyright (c) 2016-present Allan CORNET (Nelson)
 // SPDX-License-Identifier: LGPL-3.0-or-later
-import { createPersistentNelsonRunner } from "./nelson-runtime.mjs?build=3b7958de395b";
-import { createWorkspaceStore } from "./nelson-workspace-store.mjs?build=3b7958de395b";
+import { createPersistentNelsonRunner } from "./nelson-runtime.mjs?build=9104897804e2";
+import { createWorkspaceStore } from "./nelson-workspace-store.mjs?build=9104897804e2";
 import {
   createTextOutputBatcher,
   createVisibleOutputFilter,
@@ -14,12 +14,12 @@ import {
   validateRuntimeCapabilityManifest,
   validateWorkerRequest,
   versionedSiblingUrl,
-} from "./nelson-worker-protocol.mjs?build=3b7958de395b";
+} from "./nelson-worker-protocol.mjs?build=9104897804e2";
 
 const PROTOCOL_VERSION = 1;
-import { createFmuRegistry } from "./nflow-fmu-runtime.mjs?build=3b7958de395b";
-import { performSyncWebRequest } from "./nelson-web-request.mjs?build=3b7958de395b";
-import { simulateNFlow } from "./nflow-worker.mjs?build=3b7958de395b";
+import { createFmuRegistry } from "./nflow-fmu-runtime.mjs?build=9104897804e2";
+import { performSyncWebRequest } from "./nelson-web-request.mjs?build=9104897804e2";
+import { simulateNFlow } from "./nflow-worker.mjs?build=9104897804e2";
 const fmuRegistry = createFmuRegistry();
 const WORKSPACE_BEGIN = "__WORKSPACE_RESULT_BEGIN__";
 const WORKSPACE_END = "__WORKSPACE_RESULT_END__";
@@ -30,8 +30,6 @@ const VARIABLE_END = "__VARIABLE_RESULT_END__";
 const FIGURE_ACTION_BEGIN = "__FIGURE_ACTION_RESULT_BEGIN__";
 const FIGURE_ACTION_END = "__FIGURE_ACTION_RESULT_END__";
 let runner = null;
-let runnerFactory = null;
-let runnerOptions = null;
 let timerPumpHandle = null;
 let timerPumpBusy = false;
 let nflowCancelSignal = null;
@@ -247,17 +245,28 @@ async function initialize(
   commandMailbox = commandMailboxFrom(commandBuffer);
   nflowEventMailbox = nflowEventMailboxFrom(nflowEventBuffer);
   await restorePersistentWorkspace();
-  const module = await import(moduleUrl);
+  const [module, compiled] = await Promise.all([
+    import(moduleUrl),
+    wasmBinary ? WebAssembly.compile(wasmBinary) : null,
+  ]);
   if (typeof module.default !== "function") {
     throw new TypeError(
       "The Nelson WebAssembly module has no default factory export"
     );
   }
-  runnerFactory = module.default;
-  runnerOptions = {
+  runner = createPersistentNelsonRunner(module.default, {
     locateFile: (file) => versionedSiblingUrl(file, moduleUrl),
     moduleOptions: {
-      ...(wasmBinary ? { wasmBinary } : {}),
+      // Hand the loader compiled code so it does not retain the download bytes.
+      ...(compiled
+        ? {
+            instantiateWasm(imports, receiveInstance) {
+              const instance = new WebAssembly.Instance(compiled, imports);
+              receiveInstance(instance, compiled);
+              return instance.exports;
+            },
+          }
+        : {}),
       setStatus: (label) => {
         const match = /\((\d+)\/(\d+)\)/.exec(String(label));
         progress({
@@ -292,8 +301,7 @@ async function initialize(
       // webread/websave/webwrite: a blocking XMLHttpRequest on this Worker.
       onNelsonWebRequest: performSyncWebRequest,
     },
-  };
-  runner = createPersistentNelsonRunner(runnerFactory, runnerOptions);
+  });
   const instance = await runner.initialize();
   if (
     capabilities.includes("portable-engine-api") &&
@@ -615,7 +623,7 @@ async function collectVirtualFiles(module) {
       if (module.FS.isDir(info.mode)) {
         directories.add(path);
         visit(path);
-      } else collected.set(path, new Uint8Array(module.FS.readFile(path)));
+      } else collected.set(path, module.FS.readFile(path));
     }
   };
   for (const directory of PERSISTENT_DIRECTORIES) visit(directory);

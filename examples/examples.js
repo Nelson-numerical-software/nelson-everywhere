@@ -10,7 +10,7 @@
 // Stand-alone gallery window opened by demo() on the desktop: the shared
 // component over the WebUI `examplesRpc` binding (list, refresh, open, run).
 //=============================================================================
-import { mountExampleGallery } from './example-gallery.js?build=5ac8e2fe4659';
+import { mountExampleGallery } from './example-gallery.js?build=4dc1833bb3f8';
 
 function stopZoom(event) {
   event.preventDefault();

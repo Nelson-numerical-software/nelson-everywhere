@@ -2405,6 +2405,7 @@
             "runtime-resources/modules/time/tests/test_timer_busy_mode.m",
             "runtime-resources/modules/time/tests/test_timer_callbacks.m",
             "runtime-resources/modules/time/tests/test_timer_lifetime.m",
+            "runtime-resources/modules/time/tests/test_timer_scheduling.m",
             "runtime-resources/modules/time/tests/test_timer_startat.m",
             "runtime-resources/modules/time/tests/test_timer.m",
             "runtime-resources/modules/time/tests/test_timerfind.m",
@@ -2436,7 +2437,7 @@
             "runtime-resources/modules/time/tests/test_ymd.m",
             "runtime-resources/modules/time/tests/test_yyyymmdd.m"
           ],
-          "bytes": 315556
+          "bytes": 319671
         },
         "examples": {
           "file": "runtime-resources/bundles/time-examples.nlpack",
@@ -8580,7 +8581,7 @@
             "runtime-resources/modules/help_tools/help/nelson_help_en_US.json",
             "runtime-resources/modules/help_tools/help/nelson_help_fr_FR.json"
           ],
-          "bytes": 7080330
+          "bytes": 7081530
         },
         "archives": [
           {
@@ -9568,14 +9569,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.time.help.en_US.nhz"
             ],
-            "bytes": 369177
+            "bytes": 369295
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.time.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.time.help.fr_FR.nhz"
             ],
-            "bytes": 379784
+            "bytes": 379924
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.trigonometric_functions.help.en_US.nhz.nlpack",

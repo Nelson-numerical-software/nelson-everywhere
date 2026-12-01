@@ -1,7 +1,7 @@
 // Copyright (c) 2016-present Allan CORNET (Nelson)
 // SPDX-License-Identifier: LGPL-3.0-or-later
-import { createPersistentNelsonRunner } from "./nelson-runtime.mjs?build=64a4d54e60fc";
-import { createWorkspaceStore } from "./nelson-workspace-store.mjs?build=64a4d54e60fc";
+import { createPersistentNelsonRunner } from "./nelson-runtime.mjs?build=3b7958de395b";
+import { createWorkspaceStore } from "./nelson-workspace-store.mjs?build=3b7958de395b";
 import {
   createTextOutputBatcher,
   createVisibleOutputFilter,
@@ -14,12 +14,12 @@ import {
   validateRuntimeCapabilityManifest,
   validateWorkerRequest,
   versionedSiblingUrl,
-} from "./nelson-worker-protocol.mjs?build=64a4d54e60fc";
+} from "./nelson-worker-protocol.mjs?build=3b7958de395b";
 
 const PROTOCOL_VERSION = 1;
-import { createFmuRegistry } from "./nflow-fmu-runtime.mjs?build=64a4d54e60fc";
-import { performSyncWebRequest } from "./nelson-web-request.mjs?build=64a4d54e60fc";
-import { simulateNFlow } from "./nflow-worker.mjs?build=64a4d54e60fc";
+import { createFmuRegistry } from "./nflow-fmu-runtime.mjs?build=3b7958de395b";
+import { performSyncWebRequest } from "./nelson-web-request.mjs?build=3b7958de395b";
+import { simulateNFlow } from "./nflow-worker.mjs?build=3b7958de395b";
 const fmuRegistry = createFmuRegistry();
 const WORKSPACE_BEGIN = "__WORKSPACE_RESULT_BEGIN__";
 const WORKSPACE_END = "__WORKSPACE_RESULT_END__";
@@ -329,9 +329,22 @@ function startTimerPump() {
       return;
     }
     timerPumpBusy = true;
-    Promise.resolve(runner.pump())
+    const publish = (output) =>
+      self.postMessage({ version: PROTOCOL_VERSION, event: "output", output });
+    const filter = createVisibleOutputFilter((text) =>
+      publish({ stream: "stdout", text })
+    );
+    runner.pump({
+      print: (text) => filter.push(text),
+      printErr: (text) => publish({ stream: "stderr", text }),
+      clear: () => publish({ stream: "control", clear: true }),
+      html: (html) => publish({ stream: "control", html }),
+      expandable: (id, text) =>
+        publish({ stream: "control", expandable: { id, text } }),
+    })
       .catch(() => {})
       .finally(() => {
+        filter.finish();
         timerPumpBusy = false;
       });
   }, TIMER_PUMP_INTERVAL_MS);

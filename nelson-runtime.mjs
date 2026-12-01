@@ -680,16 +680,21 @@ export function createPersistentNelsonRunner(factory, defaultOptions = {}) {
     // Cooperative clock: advance due timers and drain pending callbacks on the
     // interpreter thread. Driven by a periodic timer in the worker so timer-based
     // GUIs (e.g. animation/UI timers) keep running while the engine is idle.
-    pump: () =>
+    pump: (options = {}) =>
       enqueue(async () => {
         const instance = await initialize();
         if (
           typeof instance.ccall === "function" &&
           typeof instance._nlsPortablePump === "function"
         ) {
-          await portableCcall(instance, "nlsPortablePump", null, [], [], {
-            async: true,
-          });
+          activeOutput = { ...options, stdout: [], stderr: [] };
+          try {
+            await portableCcall(instance, "nlsPortablePump", null, [], [], {
+              async: true,
+            });
+          } finally {
+            activeOutput = null;
+          }
         }
       }),
   };

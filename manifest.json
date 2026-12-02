@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "buildId": "982d2a0489db",
-  "entryPoint": "index.html?runtime=wasm&build=982d2a0489db",
+  "buildId": "ed6710890160",
+  "entryPoint": "index.html?runtime=wasm&build=ed6710890160",
   "capabilityManifest": "capabilities.json",
   "delivery": {
     "formatVersion": 1,
@@ -340,7 +340,7 @@
           "examples/gallery-shared.css",
           "examples/index.html"
         ],
-        "bytes": 12311503
+        "bytes": 12311891
       },
       {
         "id": "module-editor",
@@ -1560,7 +1560,7 @@
           "runtime-resources/bundles/xml-tests.nlpack",
           "runtime-resources/index.json"
         ],
-        "bytes": 142798121
+        "bytes": 142799429
       }
     ]
   },
@@ -1578,7 +1578,7 @@
     {
       "file": "app.js",
       "bytes": 1846891,
-      "sha256": "c5f9e373f2a5da35715a9af1e22d96175171c56c1e8bb0bc7a3202392c8c3638"
+      "sha256": "48c231f7c6ee8c25738cc42de933bacf3e1ee9793997f09f8baeb22f49e40c56"
     },
     {
       "file": "assets/figureCanvasWorker-CSXVlKGA.js",
@@ -1623,7 +1623,7 @@
     {
       "file": "examples/examples.js",
       "bytes": 6118,
-      "sha256": "2a61f68dbbb95f22d76402e0710b7f99136c75b3dd7dd87743e1fba288fd9eea"
+      "sha256": "a89f63db241bc3d65037b649d6e2921ef6f4f8f101ce0328b419ceccaafb33cd"
     },
     {
       "file": "examples/files/ai/examples/ai_curve_designer.m",
@@ -2357,8 +2357,8 @@
     },
     {
       "file": "examples/files/graphics/examples/ventilator/ventilator_gui.m",
-      "bytes": 29012,
-      "sha256": "d33a30226c55523453dfaeb667e56b0de6e158b6851adab391856f1884327b55"
+      "bytes": 29400,
+      "sha256": "e1861b747268ba51a700e253861e8a2efb72d165d1519182c6196eebfeb81c6c"
     },
     {
       "file": "examples/files/graphics/examples/vibrating_membrane.m",
@@ -2998,7 +2998,7 @@
     {
       "file": "examples/index.html",
       "bytes": 528,
-      "sha256": "b2ac1b6d7ed1bb427ddb8dc9987fad96ee5678376a5be8a39398b73e340a23e2"
+      "sha256": "612f44bd98bc41372645ab1b140448de1f5eafa9ba853d038cc096c1720c2644"
     },
     {
       "file": "fflate.min.js",
@@ -3008,7 +3008,7 @@
     {
       "file": "index.html",
       "bytes": 1785,
-      "sha256": "ec4e7d18265620f5db080898ffc5d75978e0d34e15ad4e9769ad9e839899cf5d"
+      "sha256": "58f66c421c6e022d0d74b05eefad95020e46723267936735a7e49fda0546e1b5"
     },
     {
       "file": "manifest.webmanifest",
@@ -3058,7 +3058,7 @@
     {
       "file": "nelson-shared-worker.mjs",
       "bytes": 558,
-      "sha256": "3e200a47e1c7b6a99ce68eeb317e2846e64aed765f69f69b6beaa6d3edb395be"
+      "sha256": "c55f1bbd8a66c135434441b9e62d1c2a956a30d4ddafb8cc2748bbde11a5dae2"
     },
     {
       "file": "nelson-web-request.mjs",
@@ -3073,7 +3073,7 @@
     {
       "file": "nelson-worker.mjs",
       "bytes": 48160,
-      "sha256": "e0d37a11c396e17e8a30b2b08388ce125da1b50fe19cc05ebe79648e46b26180"
+      "sha256": "165c43664f5341ad5d6e6b7bc6a846acbc92b9077d0dc52b15d83979f6b1e260"
     },
     {
       "file": "nelson-workspace-store.mjs",
@@ -3083,7 +3083,7 @@
     {
       "file": "nflow/app/app-DE3UJ2gi.js",
       "bytes": 46357,
-      "sha256": "906c588466562337e49809f7751b7858a7624bd53e299ac5b79d6b5297f76b56"
+      "sha256": "5a7bf482e2fd36de486e3919fc13b32c0a81e2bef5752b1295cf1d32d60a327d"
     },
     {
       "file": "nflow/app/assets/app-BQIUHp7X.css",
@@ -3108,57 +3108,57 @@
     {
       "file": "nflow/app/chunks/app-CxFBvKM9.js",
       "bytes": 581145,
-      "sha256": "70e69ef8d89cf3870608a3a0d26b6f03c89c43e17d25d99dcb0a83602e216bca"
+      "sha256": "d4d6acc28107a4ce3433b09b989e593892da836b500e9f0d89974793db518e32"
     },
     {
       "file": "nflow/app/chunks/canvas-navigation-tools-bYqmosw4.js",
       "bytes": 703,
-      "sha256": "dd8dbae1a8449877fefc124482da82e0591802d90936dbae117b7b5d9f0ecf7e"
+      "sha256": "a95b10f09fed57f83ae1eef39d161178757bd2ccde4c45826c9347e383b4c89b"
     },
     {
       "file": "nflow/app/chunks/console-host-yQ1jwzqq.js",
       "bytes": 13450,
-      "sha256": "dea0c3b050de53c95e9c9c0f5602518a8d666d91d4e7e3c3b9cb4fe5077abe44"
+      "sha256": "d16a2de87b982ca4fd0784c44c9f8d61bc54673ca91c07bcb99ac0e235e8ea6d"
     },
     {
       "file": "nflow/app/chunks/dashboard-n49fZvh1.js",
       "bytes": 21973,
-      "sha256": "44714287bf96aeddca9d5170e6dbd8971236c31373915dfbd045624ac7f25235"
+      "sha256": "e0f43c9f1686c30b7322882ae21a83e8a6c0e382d9b3a7a98e25de0502727a86"
     },
     {
       "file": "nflow/app/chunks/dup-drag-V9wEorPY.js",
       "bytes": 1661,
-      "sha256": "d92de9f991923a09632a3fa68ad00b9d3f35e32d256d4df5727d793e47d2ac27"
+      "sha256": "4931e61e10a57adefbb70a15cb6737b57e3fc3aedd878f32936ec38fbb53ba1a"
     },
     {
       "file": "nflow/app/chunks/fmu-import-fxwGYV5R.js",
       "bytes": 4033,
-      "sha256": "ee6598f3ee4db1955f45ba42a78a26602476efb33786fbb9dd6f980f65a397e0"
+      "sha256": "294affe795304e96095964024d99deba73a8b22bb118c8aeb2ed25414ad30ff7"
     },
     {
       "file": "nflow/app/chunks/history-DTXfWVI_.js",
       "bytes": 9154,
-      "sha256": "d1cf315f1c1f29e83308502a1496a1dc90c6fcfbba502b819d5906780a56f39a"
+      "sha256": "6ea969169a6c1de51f0eafe4e2c4f4d6b115c8896d63ff6182f0080de77b87dd"
     },
     {
       "file": "nflow/app/chunks/icon-cache-CMXxnaYB.js",
       "bytes": 5494,
-      "sha256": "66f59ac3d15f18dbf5485c92b7c4ef72bee05514f9528a97df55b54fd6a995d3"
+      "sha256": "30a0ca3f8be554284b8410c935a8554fac8d8c2798b173a788737fda0dd03c5a"
     },
     {
       "file": "nflow/app/chunks/js-component-bindgen-component-ZFdHVDys.js",
       "bytes": 256081,
-      "sha256": "933dd93638fb4b526aba12f02283bf6335ae85131fd664177e5d28a2e78ddb5a"
+      "sha256": "726f5a0aff7598d7900e80d0eb2cfd1aa1427d824ee53c3efb75bb288639b030"
     },
     {
       "file": "nflow/app/chunks/minimap-D33RjsCE.js",
       "bytes": 2621,
-      "sha256": "4664c7160db74103a644168f6fe280122f87fb2d53d94ff11816bbfd3791e5ae"
+      "sha256": "e7ba55d055445204ed41d07d8ef8144b4729187c4ec33efbf5be81753f309978"
     },
     {
       "file": "nflow/app/chunks/modelica-settings-oGZBezmc.js",
       "bytes": 2533,
-      "sha256": "30905ef0f9090287d9c253aedc3e8d4259922b6c769eb554edb89486740d7f4e"
+      "sha256": "538a802d65fe869c81dde3e4b050c058573723ec3feba0ad05b6888fd898efce"
     },
     {
       "file": "nflow/app/chunks/native-rpc-DFIEhQsD.js",
@@ -3168,27 +3168,27 @@
     {
       "file": "nflow/app/chunks/quick-connect-CByjlXrI.js",
       "bytes": 1717,
-      "sha256": "e9b9fcd83dfbf93f7244858973bb64a27ef6ab83fc08b11fe3f6aac788c61fb8"
+      "sha256": "5d2c4efd7e9ee631db1340b78e3281c151cdd32771ff3ece567fdc3ad3c723c4"
     },
     {
       "file": "nflow/app/chunks/quick-insert-kmTdcKWB.js",
       "bytes": 72191,
-      "sha256": "363898322574045d2d8851470f24c3b68ff9d73b561f3ac91c7ba3c6f328a8b6"
+      "sha256": "20ab000953a8c7d5383f9d19d3f20d5ba3fd81ee1f198f6426aead6944734755"
     },
     {
       "file": "nflow/app/chunks/render-VLxXfhfK.js",
       "bytes": 191853,
-      "sha256": "f29f89d6987e367357578417dc69ba96e185639c732a0a82758f60bf7f93bfc0"
+      "sha256": "098caebcfefeef61ece0f8c3d6a33c919459ab65c17a16ff6e039345f4fe17cc"
     },
     {
       "file": "nflow/app/chunks/simulation-toolbar-visibility-Cmw3L4X7.js",
       "bytes": 688,
-      "sha256": "430fe33c7cd31a95d043d4bda1989253b2f28d252a77a4d13e6bfb099dd3fe5d"
+      "sha256": "4a06c656fa6c572e14ca80f8de44a61b1dd7a8eb50eac85edfe085ebc728c2cf"
     },
     {
       "file": "nflow/app/chunks/subsystem-handlers-D7s5j8tK.js",
       "bytes": 6528,
-      "sha256": "e186860f5ef34cc7c79e6ac231fc135aaedfc38d9c71d7da24d5d3a735e87f05"
+      "sha256": "c836419391f29c2aee41ab6295e47003159b918b7387d24860f981e571691c91"
     },
     {
       "file": "nflow/app/floating-toolbar.8c235c0bb48b.js",
@@ -3213,7 +3213,7 @@
     {
       "file": "nflow/app/library-loader.js",
       "bytes": 47412,
-      "sha256": "025609dc0df779193c58c56edc5d2673eac6117a0f05e198fadc992b4466f395"
+      "sha256": "b3808e183c956e135d35b240a2647c8d7ef0931086dd68dc02265e8285a0371f"
     },
     {
       "file": "nflow/app/wheel-prevent.49be18887a13.js",
@@ -4253,7 +4253,7 @@
     {
       "file": "nflow/index.html",
       "bytes": 2978,
-      "sha256": "10cb6a5a05bd2cd06a5def4f399b60af9a1a68baecf716fd7bcbac812a85f0f8"
+      "sha256": "3e9ea57ab9f1faec72efceac8663514fcb72a10993b09070139424ccefcc7dbc"
     },
     {
       "file": "nflow/libraries/_builtin-icons.sprite.svg",
@@ -7403,7 +7403,7 @@
     {
       "file": "nmm/index.html",
       "bytes": 578,
-      "sha256": "cc31c7f23dd2d06ed74ff4a57edc55994b16650fdceb8b43d1b84d14dbb8a120"
+      "sha256": "982f34cc4b15dd61a07fa55b893ed6b407910747f54ec98e0d17dfdc405ef5df"
     },
     {
       "file": "nmm/locale/nmm-ui-en_US.json",
@@ -7418,12 +7418,12 @@
     {
       "file": "packs/editor/EditorPanel-qDSNj4Yo.js",
       "bytes": 33799,
-      "sha256": "c71b276bbd0abc310987f7741b4137cdbc99fdd3dd2c7f687144e887a11dccf0"
+      "sha256": "77023cc90f6991b01b183b7949919f6af5d14c425e0c00a07363b96f8e8ee7a5"
     },
     {
       "file": "packs/editor/monacoSetup-C4fE-_Ad.js",
       "bytes": 3523260,
-      "sha256": "09b091408c78ad420cd60e173d480ea029bf5bb8156a313afafb91a63cce7cae"
+      "sha256": "6105a6e2429294d6bb6a420217db60b7b51440738b8ff0573c5e4cb81302a479"
     },
     {
       "file": "packs/editor/monacoSetup-DV2I0Fna.css",
@@ -7438,17 +7438,17 @@
     {
       "file": "packs/examples/ExamplesPanel-CxX38UIL.js",
       "bytes": 9758,
-      "sha256": "39e04f38aa42f18f303f2e6b5f8c3e180ba5dd80262fcc0f05730eb54f9c6441"
+      "sha256": "143d4a8bdf68240521aa3680768f8ea71ed8fd7e1befd9ce09880faadccf1399"
     },
     {
       "file": "packs/mock/mockEngine-CWppp1Ie.js",
       "bytes": 41164,
-      "sha256": "f208e919851eced23afc3c49adbc49115f98d6b243a1e613b6b4de04ea67fad1"
+      "sha256": "c418b3b24053e7e6fcd13ba7e10e092e3b805d9feea30c42cb5def01ffea651c"
     },
     {
       "file": "packs/nmm/PackageManagerPanel-9MbHZysj.js",
       "bytes": 48054,
-      "sha256": "46e2f016bed48365fb0168421528c54bfcc9ea269a9912dafaec679e5552b27f"
+      "sha256": "59320f990d614815adf50849330a74321b4477772cf3b2cd2dc8f21ec999b053"
     },
     {
       "file": "packs/nmm/PackageManagerPanel-D_8kqlRb.css",
@@ -7458,7 +7458,7 @@
     {
       "file": "packs/notebook/NotebookPanel-ClnUChp2.js",
       "bytes": 1003189,
-      "sha256": "fe83544193ad5223ff0a5dc49e6c57001c7dce1f52d2ff63f913bebc5a8369fa"
+      "sha256": "05d50b9c756c8c955bb201dcb3a068bb2053acb2e231f2052b00f069d13f580c"
     },
     {
       "file": "packs/notebook/NotebookPanel-DMgJyCNA.css",
@@ -7682,13 +7682,13 @@
     },
     {
       "file": "runtime-resources/bundles/graphics-examples.nlpack",
-      "bytes": 6539628,
-      "sha256": "a24d898c3104f8ce1a050cfc16fe63522bfe66d2376cae99df45034aa1203d5d"
+      "bytes": 6540016,
+      "sha256": "41510afe105d746bb0e22e16d8313ae78da0792d784a25a6aa40a8b00a4c5c65"
     },
     {
       "file": "runtime-resources/bundles/graphics-tests.nlpack",
-      "bytes": 8056737,
-      "sha256": "31c9a2871c966620e6b2bd8fc2454a6da432087a3a73dfe8aa4156b28490492d"
+      "bytes": 8057657,
+      "sha256": "f9e5fe6972a947e824d7a1b0cadef49ce3c9050f980fd6258000d87910eed274"
     },
     {
       "file": "runtime-resources/bundles/handle-tests.nlpack",
@@ -8868,8 +8868,8 @@
     {
       "file": "runtime-resources/index.json",
       "bytes": 769575,
-      "sha256": "1851486178a162c939ea339fa4e7a7209cf63e9d7a4307995218df580084c761"
+      "sha256": "91d8d7ef52963886f0c68f8ce4fece6d7f8c1581a8039fe91ae3f44a4b979f46"
     }
   ],
-  "totalBytes": 231366811
+  "totalBytes": 231368507
 }

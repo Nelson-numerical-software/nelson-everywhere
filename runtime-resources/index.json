@@ -5416,7 +5416,7 @@
             "runtime-resources/modules/graphics/tests/test_zticks.m",
             "runtime-resources/modules/graphics/tests/web_size_changed_fcn_scenario.m"
           ],
-          "bytes": 7832854
+          "bytes": 7833774
         },
         "examples": {
           "file": "runtime-resources/bundles/graphics-examples.nlpack",
@@ -5509,7 +5509,7 @@
             "runtime-resources/modules/graphics/examples/ventilator/ventilator_gui.m",
             "runtime-resources/modules/graphics/examples/vibrating_membrane.m"
           ],
-          "bytes": 6523503
+          "bytes": 6523891
         }
       }
     },

@@ -301,6 +301,7 @@
             "runtime-resources/modules/types/tests/test_mixin_setgetexactnames.m",
             "runtime-resources/modules/types/tests/test_ndim_fewer_subscripts.m",
             "runtime-resources/modules/types/tests/test_nDimSubset_contiguous_runs.m",
+            "runtime-resources/modules/types/tests/test_nDimSubset_leading_gather.m",
             "runtime-resources/modules/types/tests/test_nelson_lang_makeUniqueStrings.m",
             "runtime-resources/modules/types/tests/test_nelson_lang_makeValidName.m",
             "runtime-resources/modules/types/tests/test_nelson_lang_OnOffSwitchState.m",
@@ -326,7 +327,7 @@
             "runtime-resources/modules/types/tests/test_vector_extract.m",
             "runtime-resources/modules/types/tests/TestEnumColor.m"
           ],
-          "bytes": 313733
+          "bytes": 319538
         }
       }
     },
@@ -1519,6 +1520,7 @@
             "runtime-resources/modules/interpreter/tests/compare_colon.m",
             "runtime-resources/modules/interpreter/tests/cpp/CMakeLists.txt",
             "runtime-resources/modules/interpreter/tests/cpp/lexer_semantic_value_tests.cpp",
+            "runtime-resources/modules/interpreter/tests/cpp/runtime_dispatch_gui_rendezvous_tests.cpp",
             "runtime-resources/modules/interpreter/tests/cpp/runtime_dispatch_idle_task_tests.cpp",
             "runtime-resources/modules/interpreter/tests/direct_script_call_stack_case.m",
             "runtime-resources/modules/interpreter/tests/direct_script_call_stack_helper.m",
@@ -1899,7 +1901,7 @@
             "runtime-resources/modules/interpreter/tests/vm_semantic_parity_evalin_caller.m",
             "runtime-resources/modules/interpreter/tests/vm_semantic_parity_sum.m"
           ],
-          "bytes": 1690064
+          "bytes": 1697814
         }
       }
     },
@@ -4566,6 +4568,8 @@
             "runtime-resources/modules/graphics/tests/test_donutchart_style_properties.m",
             "runtime-resources/modules/graphics/tests/test_donutchart.m",
             "runtime-resources/modules/graphics/tests/test_drawnow_gui_render_sync.m",
+            "runtime-resources/modules/graphics/tests/test_drawnow_in_callback_queue_gui.m",
+            "runtime-resources/modules/graphics/tests/test_drawnow_in_callback_queue.m",
             "runtime-resources/modules/graphics/tests/test_drawnow_offscreen_window.m",
             "runtime-resources/modules/graphics/tests/test_drawnow.m",
             "runtime-resources/modules/graphics/tests/test_dynamic_surface_lighting.m",
@@ -4598,6 +4602,7 @@
             "runtime-resources/modules/graphics/tests/test_figure_currentcharacter.m",
             "runtime-resources/modules/graphics/tests/test_figure_default_color.m",
             "runtime-resources/modules/graphics/tests/test_figure_default_position.m",
+            "runtime-resources/modules/graphics/tests/test_figure_default_properties.m",
             "runtime-resources/modules/graphics/tests/test_figure_drawlater.m",
             "runtime-resources/modules/graphics/tests/test_figure_hidden_plot.m",
             "runtime-resources/modules/graphics/tests/test_figure_hidden_position.m",
@@ -4803,6 +4808,8 @@
             "runtime-resources/modules/graphics/tests/test_movie_visible_surface.m",
             "runtime-resources/modules/graphics/tests/test_msgbox.m",
             "runtime-resources/modules/graphics/tests/test_nebula.m",
+            "runtime-resources/modules/graphics/tests/test_newplot_axes_theme_properties.m",
+            "runtime-resources/modules/graphics/tests/test_newplot_box_nextplot.m",
             "runtime-resources/modules/graphics/tests/test_newplot_designated_target.m",
             "runtime-resources/modules/graphics/tests/test_newplot_replace_resets_axes.m",
             "runtime-resources/modules/graphics/tests/test_newplot_reset_axes_texts.m",
@@ -4836,6 +4843,7 @@
             "runtime-resources/modules/graphics/tests/test_patch_3d_camera_depth.m",
             "runtime-resources/modules/graphics/tests/test_patch_circle_axis_equal.m",
             "runtime-resources/modules/graphics/tests/test_patch_colormap_cdata.m",
+            "runtime-resources/modules/graphics/tests/test_patch_concave_fill.m",
             "runtime-resources/modules/graphics/tests/test_patch_facealpha_constructor.m",
             "runtime-resources/modules/graphics/tests/test_patch_facecolor_interp_gradient.m",
             "runtime-resources/modules/graphics/tests/test_patch_facecolor_none_faces.m",
@@ -5182,6 +5190,7 @@
             "runtime-resources/modules/graphics/tests/test_text_property_only.m",
             "runtime-resources/modules/graphics/tests/test_text_units_auto_limits.m",
             "runtime-resources/modules/graphics/tests/test_text.m",
+            "runtime-resources/modules/graphics/tests/test_theme_ui_components.m",
             "runtime-resources/modules/graphics/tests/test_theme.m",
             "runtime-resources/modules/graphics/tests/test_tiledlayout_axes_parent.m",
             "runtime-resources/modules/graphics/tests/test_tiledlayout_in_container.m",
@@ -5294,6 +5303,7 @@
             "runtime-resources/modules/graphics/tests/test_uislider_render_after_replace.m",
             "runtime-resources/modules/graphics/tests/test_uislider.m",
             "runtime-resources/modules/graphics/tests/test_uispinner_render.m",
+            "runtime-resources/modules/graphics/tests/test_uistyle.m",
             "runtime-resources/modules/graphics/tests/test_uiswitch_label_not_clipped.m",
             "runtime-resources/modules/graphics/tests/test_uiswitch_render.m",
             "runtime-resources/modules/graphics/tests/test_uitab_hidden_pick.m",
@@ -5301,9 +5311,13 @@
             "runtime-resources/modules/graphics/tests/test_uitab_reparent.m",
             "runtime-resources/modules/graphics/tests/test_uitabgroup_capture_tab_bar.m",
             "runtime-resources/modules/graphics/tests/test_uitabgroup.m",
+            "runtime-resources/modules/graphics/tests/test_uitable_addstyle.m",
             "runtime-resources/modules/graphics/tests/test_uitable_appdesigner.m",
             "runtime-resources/modules/graphics/tests/test_uitable_column_width.m",
             "runtime-resources/modules/graphics/tests/test_uitable_export_image.m",
+            "runtime-resources/modules/graphics/tests/test_uitable_headers_render.m",
+            "runtime-resources/modules/graphics/tests/test_uitable_names_colors.m",
+            "runtime-resources/modules/graphics/tests/test_uitable_style_render.m",
             "runtime-resources/modules/graphics/tests/test_uitextarea_render.m",
             "runtime-resources/modules/graphics/tests/test_uitextarea_uispinner.m",
             "runtime-resources/modules/graphics/tests/test_uitogglebutton_web.m",
@@ -5402,7 +5416,7 @@
             "runtime-resources/modules/graphics/tests/test_zticks.m",
             "runtime-resources/modules/graphics/tests/web_size_changed_fcn_scenario.m"
           ],
-          "bytes": 7777406
+          "bytes": 7832854
         },
         "examples": {
           "file": "runtime-resources/bundles/graphics-examples.nlpack",
@@ -8581,7 +8595,7 @@
             "runtime-resources/modules/help_tools/help/nelson_help_en_US.json",
             "runtime-resources/modules/help_tools/help/nelson_help_fr_FR.json"
           ],
-          "bytes": 7081530
+          "bytes": 7096163
         },
         "archives": [
           {
@@ -8687,14 +8701,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.control_system.help.en_US.nhz"
             ],
-            "bytes": 285868
+            "bytes": 285823
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.control_system.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.control_system.help.fr_FR.nhz"
             ],
-            "bytes": 289108
+            "bytes": 289059
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.core.help.en_US.nhz.nlpack",
@@ -8799,14 +8813,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.elementary_functions.help.en_US.nhz"
             ],
-            "bytes": 280538
+            "bytes": 280509
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.elementary_functions.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.elementary_functions.help.fr_FR.nhz"
             ],
-            "bytes": 287766
+            "bytes": 287737
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.engine.help.en_US.nhz.nlpack",
@@ -8925,14 +8939,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.geometry.help.en_US.nhz"
             ],
-            "bytes": 93733
+            "bytes": 93782
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.geometry.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.geometry.help.fr_FR.nhz"
             ],
-            "bytes": 95216
+            "bytes": 95265
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics_io.help.en_US.nhz.nlpack",
@@ -8953,14 +8967,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.graphics.help.en_US.nhz"
             ],
-            "bytes": 26311726
+            "bytes": 26754013
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.graphics.help.fr_FR.nhz"
             ],
-            "bytes": 26346102
+            "bytes": 26788910
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.handle.help.en_US.nhz.nlpack",
@@ -8995,14 +9009,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.help_tools.help.en_US.nhz"
             ],
-            "bytes": 106669
+            "bytes": 106665
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.help_tools.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.help_tools.help.fr_FR.nhz"
             ],
-            "bytes": 108993
+            "bytes": 108989
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.history_manager.help.en_US.nhz.nlpack",
@@ -9037,14 +9051,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.image_processing.help.en_US.nhz"
             ],
-            "bytes": 2426976
+            "bytes": 2403767
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.image_processing.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.image_processing.help.fr_FR.nhz"
             ],
-            "bytes": 2429394
+            "bytes": 2408085
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.integer.help.en_US.nhz.nlpack",
@@ -9093,14 +9107,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.linear_algebra.help.en_US.nhz"
             ],
-            "bytes": 181673
+            "bytes": 181580
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.linear_algebra.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.linear_algebra.help.fr_FR.nhz"
             ],
-            "bytes": 187407
+            "bytes": 187314
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.localization.help.en_US.nhz.nlpack",
@@ -9135,14 +9149,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.en_US.nhz"
             ],
-            "bytes": 930736
+            "bytes": 931108
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz"
             ],
-            "bytes": 962642
+            "bytes": 963046
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.matio.help.en_US.nhz.nlpack",
@@ -9401,14 +9415,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.signal_processing.help.en_US.nhz"
             ],
-            "bytes": 216764
+            "bytes": 216976
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.signal_processing.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.signal_processing.help.fr_FR.nhz"
             ],
-            "bytes": 221708
+            "bytes": 221920
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.single.help.en_US.nhz.nlpack",
@@ -9457,14 +9471,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.special_functions.help.en_US.nhz"
             ],
-            "bytes": 188722
+            "bytes": 188712
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.special_functions.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.special_functions.help.fr_FR.nhz"
             ],
-            "bytes": 189997
+            "bytes": 189989
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.spreadsheet.help.en_US.nhz.nlpack",
@@ -9485,14 +9499,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.statistics.help.en_US.nhz"
             ],
-            "bytes": 621871
+            "bytes": 621877
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.statistics.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.statistics.help.fr_FR.nhz"
             ],
-            "bytes": 636841
+            "bytes": 636848
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.stream_manager.help.en_US.nhz.nlpack",

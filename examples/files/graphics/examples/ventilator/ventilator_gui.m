@@ -45,6 +45,10 @@ function ventilator_gui()
   fig = uifigure('Name', 'NelVent - Bi-level (PC-AC) ventilator monitor', ...
     'Position', [40 40 1180 660], 'AutoResizeChildren', 'off', 'Tag', 'ventGuiFigure', ...
     'Visible', 'off'); % stay hidden until the first layout is done (no flash of unplaced widgets)
+  if strcmp(computer('arch'), 'wasm32')
+    % Scale the complete layout to the browser panel, including the loop on the right.
+    fig.Resize = 'off';
+  end
   fig.Color = bg;
   VENT.fig = fig;
 

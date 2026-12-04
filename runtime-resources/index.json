@@ -4336,6 +4336,7 @@
             "runtime-resources/modules/graphics/tests/test_axes_container_parent.m",
             "runtime-resources/modules/graphics/tests/test_axes_default_margins_units.m",
             "runtime-resources/modules/graphics/tests/test_axes_deferred_limits.m",
+            "runtime-resources/modules/graphics/tests/test_axes_dir_reverse_patch_render.m",
             "runtime-resources/modules/graphics/tests/test_axes_edge_on_tick_labels.m",
             "runtime-resources/modules/graphics/tests/test_axes_font_units_texts.m",
             "runtime-resources/modules/graphics/tests/test_axes_font_units_title.m",
@@ -4998,6 +4999,8 @@
             "runtime-resources/modules/graphics/tests/test_ribbon.m",
             "runtime-resources/modules/graphics/tests/test_rotate.m",
             "runtime-resources/modules/graphics/tests/test_rotate3d.m",
+            "runtime-resources/modules/graphics/tests/test_rubiks_cube_example.m",
+            "runtime-resources/modules/graphics/tests/test_rubiks_cube_solver.m",
             "runtime-resources/modules/graphics/tests/test_ruler_exponent.m",
             "runtime-resources/modules/graphics/tests/test_savefig_openfig_all_objects.m",
             "runtime-resources/modules/graphics/tests/test_savefig_openfig_basic_open.m",
@@ -5268,6 +5271,7 @@
             "runtime-resources/modules/graphics/tests/test_uicontrol_uipanel_parent.m",
             "runtime-resources/modules/graphics/tests/test_uicontrol_uitab_web_layout.m",
             "runtime-resources/modules/graphics/tests/test_uicontrol_units.m",
+            "runtime-resources/modules/graphics/tests/test_uicontrol_visible_toggle.m",
             "runtime-resources/modules/graphics/tests/test_uidatepicker.m",
             "runtime-resources/modules/graphics/tests/test_uidropdown.m",
             "runtime-resources/modules/graphics/tests/test_uieditfield.m",
@@ -5416,7 +5420,7 @@
             "runtime-resources/modules/graphics/tests/test_zticks.m",
             "runtime-resources/modules/graphics/tests/web_size_changed_fcn_scenario.m"
           ],
-          "bytes": 7833774
+          "bytes": 7847291
         },
         "examples": {
           "file": "runtime-resources/bundles/graphics-examples.nlpack",
@@ -5484,6 +5488,10 @@
             "runtime-resources/modules/graphics/examples/retro_raycaster_assets/weapon_render.png",
             "runtime-resources/modules/graphics/examples/retro_raycaster_assets/weapon.png",
             "runtime-resources/modules/graphics/examples/retro_raycaster.m",
+            "runtime-resources/modules/graphics/examples/rubiks_cube/rubiks_cube_editor.m",
+            "runtime-resources/modules/graphics/examples/rubiks_cube/rubiks_cube_model.m",
+            "runtime-resources/modules/graphics/examples/rubiks_cube/rubiks_cube_solve.m",
+            "runtime-resources/modules/graphics/examples/rubiks_cube/rubiks_cube.m",
             "runtime-resources/modules/graphics/examples/stanford-bunny/stanford_bunny.m",
             "runtime-resources/modules/graphics/examples/stanford-bunny/stanford-bunny.nh5",
             "runtime-resources/modules/graphics/examples/surface-lighting/demo_surface_lighting.m",
@@ -5509,7 +5517,7 @@
             "runtime-resources/modules/graphics/examples/ventilator/ventilator_gui.m",
             "runtime-resources/modules/graphics/examples/vibrating_membrane.m"
           ],
-          "bytes": 6523891
+          "bytes": 6586491
         }
       }
     },
@@ -6243,7 +6251,7 @@
             "runtime-resources/modules/nflow_engine/tests/trig_cos_ramp.csv",
             "runtime-resources/modules/nflow_engine/tests/trig_cos_ramp.nflow"
           ],
-          "bytes": 1486268
+          "bytes": 1486288
         }
       }
     },
@@ -8595,7 +8603,7 @@
             "runtime-resources/modules/help_tools/help/nelson_help_en_US.json",
             "runtime-resources/modules/help_tools/help/nelson_help_fr_FR.json"
           ],
-          "bytes": 7096163
+          "bytes": 7096371
         },
         "archives": [
           {
@@ -8967,14 +8975,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.graphics.help.en_US.nhz"
             ],
-            "bytes": 26754013
+            "bytes": 26754053
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.graphics.help.fr_FR.nhz"
             ],
-            "bytes": 26788910
+            "bytes": 26788960
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.handle.help.en_US.nhz.nlpack",
@@ -9149,14 +9157,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.en_US.nhz"
             ],
-            "bytes": 931107
+            "bytes": 931108
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz"
             ],
-            "bytes": 963045
+            "bytes": 963046
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.matio.help.en_US.nhz.nlpack",

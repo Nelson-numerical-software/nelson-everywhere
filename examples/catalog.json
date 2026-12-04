@@ -1055,6 +1055,22 @@
             "gui"
           ],
           "file": "/modules/graphics/examples/ventilator/ventilator_gui.m"
+        },
+        {
+          "title": "Cube solver, layer by layer",
+          "description": "Scramble a 3x3 cube or paint your own on the unfolded net, then watch it solved in seven narrated stages with animated layer turns, a guiding camera and an exploding finale.",
+          "kind": "script",
+          "tags": [
+            "animation",
+            "3d",
+            "algorithm",
+            "puzzle",
+            "sound"
+          ],
+          "requirements": [
+            "gui"
+          ],
+          "file": "/modules/graphics/examples/rubiks_cube/rubiks_cube.m"
         }
       ]
     },

@@ -98,6 +98,7 @@ const REQUEST_TYPES = new Set([
   "variable.open",
   "variable.replace",
   "uicontrol.action",
+  "uihtml.pull",
   "workspace.list",
 ]);
 
@@ -172,6 +173,11 @@ export function validateWorkerRequest(request) {
     );
   }
   switch (request.type) {
+    case "uihtml.pull":
+      if (!Number.isSafeInteger(request.handle) || request.handle < 0) {
+        throw new Error("Invalid WebAssembly uihtml handle");
+      }
+      break;
     case "init": {
       if (
         typeof request.moduleUrl !== "string" ||

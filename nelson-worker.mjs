@@ -1,7 +1,7 @@
 // Copyright (c) 2016-present Allan CORNET (Nelson)
 // SPDX-License-Identifier: LGPL-3.0-or-later
-import { createPersistentNelsonRunner } from "./nelson-runtime.mjs?build=b9f265d0fdc6";
-import { createWorkspaceStore } from "./nelson-workspace-store.mjs?build=b9f265d0fdc6";
+import { createPersistentNelsonRunner } from "./nelson-runtime.mjs?build=b2cd54f08d3a";
+import { createWorkspaceStore } from "./nelson-workspace-store.mjs?build=b2cd54f08d3a";
 import {
   createTextOutputBatcher,
   createVisibleOutputFilter,
@@ -14,12 +14,12 @@ import {
   validateRuntimeCapabilityManifest,
   validateWorkerRequest,
   versionedSiblingUrl,
-} from "./nelson-worker-protocol.mjs?build=b9f265d0fdc6";
+} from "./nelson-worker-protocol.mjs?build=b2cd54f08d3a";
 
 const PROTOCOL_VERSION = 1;
-import { createFmuRegistry } from "./nflow-fmu-runtime.mjs?build=b9f265d0fdc6";
-import { performSyncWebRequest } from "./nelson-web-request.mjs?build=b9f265d0fdc6";
-import { simulateNFlow } from "./nflow-worker.mjs?build=b9f265d0fdc6";
+import { createFmuRegistry } from "./nflow-fmu-runtime.mjs?build=b2cd54f08d3a";
+import { performSyncWebRequest } from "./nelson-web-request.mjs?build=b2cd54f08d3a";
+import { simulateNFlow } from "./nflow-worker.mjs?build=b2cd54f08d3a";
 const fmuRegistry = createFmuRegistry();
 const WORKSPACE_BEGIN = "__WORKSPACE_RESULT_BEGIN__";
 const WORKSPACE_END = "__WORKSPACE_RESULT_END__";
@@ -29,6 +29,8 @@ const VARIABLE_BEGIN = "__VARIABLE_RESULT_BEGIN__";
 const VARIABLE_END = "__VARIABLE_RESULT_END__";
 const FIGURE_ACTION_BEGIN = "__FIGURE_ACTION_RESULT_BEGIN__";
 const FIGURE_ACTION_END = "__FIGURE_ACTION_RESULT_END__";
+const UIHTML_BEGIN = "__UIHTML_RESULT_BEGIN__";
+const UIHTML_END = "__UIHTML_RESULT_END__";
 let runner = null;
 let timerPumpHandle = null;
 let timerPumpBusy = false;
@@ -1129,6 +1131,15 @@ async function sendUIControlAction(request) {
   );
 }
 
+async function pullUiHtml(handle) {
+  const result = await evaluateRaw(
+    `disp(['${UIHTML_BEGIN}', char(10), __web_uihtml_pull__(${handle}), char(10), '${UIHTML_END}']);`
+  );
+  return JSON.parse(
+    extractMarkedResult(result.stdout, `${UIHTML_BEGIN}\n`, `\n${UIHTML_END}`, "uihtml")
+  );
+}
+
 function desktopCodeAnalyzerDiagnostics(diagnostics) {
   return diagnostics
     .filter((diagnostic) => !diagnostic.suppressed)
@@ -1490,6 +1501,9 @@ self.addEventListener("message", async (event) => {
         break;
       case "uicontrol.action":
         result = await sendUIControlAction(request);
+        break;
+      case "uihtml.pull":
+        result = await pullUiHtml(request.handle);
         break;
       case "reset":
         virtualFiles.clear();

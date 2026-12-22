@@ -5621,7 +5621,7 @@
             "runtime-resources/modules/graphics_io/help/fr_FR/xml/imwrite.xml",
             "runtime-resources/modules/graphics_io/help/fr_FR/xml/saveas.xml"
           ],
-          "bytes": 49681
+          "bytes": 49663
         }
       }
     },
@@ -8794,7 +8794,7 @@
             "runtime-resources/modules/help_tools/help/nelson_help_en_US.json",
             "runtime-resources/modules/help_tools/help/nelson_help_fr_FR.json"
           ],
-          "bytes": 7543583
+          "bytes": 7543579
         },
         "archives": [
           {
@@ -9152,7 +9152,7 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.graphics_io.help.en_US.nhz"
             ],
-            "bytes": 397096
+            "bytes": 397097
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics_io.help.fr_FR.nhz.nlpack",
@@ -9355,7 +9355,7 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz"
             ],
-            "bytes": 970961
+            "bytes": 970962
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.matio.help.en_US.nhz.nlpack",

@@ -354,6 +354,12 @@ export function createPersistentNelsonRunner(factory, defaultOptions = {}) {
           configuredExpandableText?.(id, text);
           activeOutput?.expandable?.(Number(id), String(text));
         },
+        ...(defaultOptions.clipboardImage
+          ? {
+              onNelsonClipboardImage: (pngBase64) =>
+                (activeOutput?.clipboardImage ?? defaultOptions.clipboardImage)(pngBase64),
+            }
+          : {}),
       }).then(async (instance) => {
         ensureRuntimeDirectories(instance);
         const hasEngineApi =
@@ -399,6 +405,7 @@ export function createPersistentNelsonRunner(factory, defaultOptions = {}) {
         clear: options.clear,
         html: options.html,
         expandable: options.expandable,
+        clipboardImage: options.clipboardImage,
       };
       let exitCode = 0;
       try {

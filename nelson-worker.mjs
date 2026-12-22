@@ -1,7 +1,7 @@
 // Copyright (c) 2016-present Allan CORNET (Nelson)
 // SPDX-License-Identifier: LGPL-3.0-or-later
-import { createPersistentNelsonRunner } from "./nelson-runtime.mjs?build=34f8513d4e95";
-import { createWorkspaceStore } from "./nelson-workspace-store.mjs?build=34f8513d4e95";
+import { createPersistentNelsonRunner } from "./nelson-runtime.mjs?build=667d5fa6d1b5";
+import { createWorkspaceStore } from "./nelson-workspace-store.mjs?build=667d5fa6d1b5";
 import {
   createTextOutputBatcher,
   createVisibleOutputFilter,
@@ -17,12 +17,12 @@ import {
   validateRuntimeCapabilityManifest,
   validateWorkerRequest,
   versionedSiblingUrl,
-} from "./nelson-worker-protocol.mjs?build=34f8513d4e95";
+} from "./nelson-worker-protocol.mjs?build=667d5fa6d1b5";
 
 const PROTOCOL_VERSION = 1;
-import { createFmuRegistry } from "./nflow-fmu-runtime.mjs?build=34f8513d4e95";
-import { performSyncWebRequest } from "./nelson-web-request.mjs?build=34f8513d4e95";
-import { simulateNFlow } from "./nflow-worker.mjs?build=34f8513d4e95";
+import { createFmuRegistry } from "./nflow-fmu-runtime.mjs?build=667d5fa6d1b5";
+import { performSyncWebRequest } from "./nelson-web-request.mjs?build=667d5fa6d1b5";
+import { simulateNFlow } from "./nflow-worker.mjs?build=667d5fa6d1b5";
 const fmuRegistry = createFmuRegistry();
 const WORKSPACE_BEGIN = "__WORKSPACE_RESULT_BEGIN__";
 const WORKSPACE_END = "__WORKSPACE_RESULT_END__";
@@ -159,6 +159,15 @@ function publishAudioAction(action, transferList = []) {
     },
     transferList
   );
+}
+
+function publishClipboardImage(pngBase64, id) {
+  self.postMessage({
+    version: PROTOCOL_VERSION,
+    event: "output",
+    ...(id === undefined ? {} : { id }),
+    output: { stream: "control", clipboardImage: pngBase64 },
+  });
 }
 
 function publishAudioBufferBegin(id, sampleRate, channels, frames) {
@@ -315,6 +324,7 @@ async function initialize(
   }
   runner = createPersistentNelsonRunner(module.default, {
     locateFile: (file) => versionedSiblingUrl(file, moduleUrl),
+    clipboardImage: publishClipboardImage,
     moduleOptions: {
       // Hand the loader compiled code so it does not retain the download bytes.
       ...(compiled
@@ -706,6 +716,7 @@ async function evaluateRaw(code, output = {}) {
     clear: output.clear,
     html: output.html,
     expandable: output.expandable,
+    clipboardImage: output.clipboardImage,
   });
   if (result.exitCode !== 0 || result.stderr.trim()) {
     const message =
@@ -728,6 +739,7 @@ async function evaluate(code, handlers = {}) {
       clear: handlers.clear,
       html: handlers.html,
       expandable: handlers.expandable,
+      clipboardImage: handlers.clipboardImage,
     });
   } finally {
     outputFilter.finish();
@@ -1394,6 +1406,7 @@ self.addEventListener("message", async (event) => {
           try {
             result = await evaluate(String(request.code ?? ""), {
               stdout: (text) => outputBatcher.push(text),
+              clipboardImage: (pngBase64) => publishClipboardImage(pngBase64, request.id),
               clear: () => {
                 outputBatcher.flush();
                 self.postMessage({

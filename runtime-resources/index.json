@@ -5593,7 +5593,7 @@
             "runtime-resources/modules/graphics_io/tests/test_saveas_wordcloud_svg_matches_png.m",
             "runtime-resources/modules/graphics_io/tests/test_web_figure_export.m"
           ],
-          "bytes": 125943
+          "bytes": 126655
         },
         "examples": {
           "file": "runtime-resources/bundles/graphics_io-examples.nlpack",
@@ -9330,14 +9330,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.en_US.nhz"
             ],
-            "bytes": 938673
+            "bytes": 938675
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz"
             ],
-            "bytes": 970960
+            "bytes": 970961
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.matio.help.en_US.nhz.nlpack",

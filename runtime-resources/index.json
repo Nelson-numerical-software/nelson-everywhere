@@ -5510,7 +5510,7 @@
       "module": "graphics_io",
       "tests": true,
       "examples": true,
-      "help": false,
+      "help": true,
       "archives": false,
       "bundles": {
         "tests": {
@@ -5593,7 +5593,7 @@
             "runtime-resources/modules/graphics_io/tests/test_saveas_wordcloud_svg_matches_png.m",
             "runtime-resources/modules/graphics_io/tests/test_web_figure_export.m"
           ],
-          "bytes": 126655
+          "bytes": 126881
         },
         "examples": {
           "file": "runtime-resources/bundles/graphics_io-examples.nlpack",
@@ -5604,6 +5604,24 @@
             "runtime-resources/modules/graphics_io/examples/index.json"
           ],
           "bytes": 8908
+        },
+        "help": {
+          "file": "runtime-resources/bundles/graphics_io-help.nlpack",
+          "files": [
+            "runtime-resources/modules/graphics_io/help/en_US/xml/chapter.xml",
+            "runtime-resources/modules/graphics_io/help/en_US/xml/copygraphics.xml",
+            "runtime-resources/modules/graphics_io/help/en_US/xml/imformats.xml",
+            "runtime-resources/modules/graphics_io/help/en_US/xml/imread.xml",
+            "runtime-resources/modules/graphics_io/help/en_US/xml/imwrite.xml",
+            "runtime-resources/modules/graphics_io/help/en_US/xml/saveas.xml",
+            "runtime-resources/modules/graphics_io/help/fr_FR/xml/chapter.xml",
+            "runtime-resources/modules/graphics_io/help/fr_FR/xml/copygraphics.xml",
+            "runtime-resources/modules/graphics_io/help/fr_FR/xml/imformats.xml",
+            "runtime-resources/modules/graphics_io/help/fr_FR/xml/imread.xml",
+            "runtime-resources/modules/graphics_io/help/fr_FR/xml/imwrite.xml",
+            "runtime-resources/modules/graphics_io/help/fr_FR/xml/saveas.xml"
+          ],
+          "bytes": 49681
         }
       }
     },
@@ -9330,7 +9348,7 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.en_US.nhz"
             ],
-            "bytes": 938675
+            "bytes": 938673
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz.nlpack",

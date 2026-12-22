@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-09-28",
@@ -12,7 +12,7 @@
   "blocks": [
     {
       "id": "sub",
-      "type": "subsystem",
+      "type": "SubSystem",
       "params": {
         "name": "RC_Lowpass",
         "subsystem": {
@@ -73,9 +73,10 @@
             },
             {
               "id": "vc_out",
-              "type": "labelSink",
+              "type": "Outport",
               "params": {
-                "gotoTag": "vc"
+                "Port": 1,
+                "name": "vc"
               },
               "inputs": 1,
               "outputs": 1,
@@ -114,12 +115,6 @@
                 "G.p"
               ]
             }
-          ],
-          "externalOutputs": [
-            {
-              "id": "vc_out",
-              "name": "vc"
-            }
           ]
         }
       },
@@ -131,7 +126,7 @@
     },
     {
       "id": "twV",
-      "type": "toWorkspace",
+      "type": "ToWorkspace",
       "params": {
         "VariableName": "vc",
         "SaveFormat": "Array",
@@ -146,7 +141,7 @@
     },
     {
       "id": "sc",
-      "type": "scope",
+      "type": "Scope",
       "params": {
         "TMin": "",
         "TMax": "",

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "createdBy": "Allan CORNET",
@@ -13,31 +13,31 @@
   "blocks": [
     {
       "id": "msg",
-      "type": "sine",
+      "type": "Sin",
       "x": 80,
       "y": 300,
       "rotation": 0,
       "params": {
         "Amplitude": 1,
-        "Frequency": 0.2,
+        "Frequency": "2*pi*0.2",
         "Phase": 0
       }
     },
     {
       "id": "car",
-      "type": "sine",
+      "type": "Sin",
       "x": 80,
       "y": 520,
       "rotation": 0,
       "params": {
         "Amplitude": 1,
-        "Frequency": 2,
+        "Frequency": "2*pi*2",
         "Phase": 0
       }
     },
     {
       "id": "mul",
-      "type": "mult",
+      "type": "Product",
       "x": 380,
       "y": 440,
       "rotation": 0,
@@ -45,7 +45,7 @@
     },
     {
       "id": "sc",
-      "type": "scope",
+      "type": "Scope",
       "x": 640,
       "y": 300,
       "rotation": 0,

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-08-02",
@@ -12,19 +12,19 @@
   "blocks": [
     {
       "id": "src",
-      "type": "sine",
+      "type": "Sin",
       "x": 60,
       "y": 220,
       "rotation": 0,
       "params": {
         "Amplitude": 1,
-        "Frequency": 1,
+        "Frequency": "2*pi",
         "Phase": 0
       }
     },
     {
       "id": "sc",
-      "type": "scope",
+      "type": "Scope",
       "x": 220,
       "y": 60,
       "rotation": 0,
@@ -40,7 +40,7 @@
     },
     {
       "id": "tw",
-      "type": "toWorkspace",
+      "type": "ToWorkspace",
       "x": 220,
       "y": 316,
       "rotation": 0,

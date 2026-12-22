@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "createdBy": "Allan CORNET",
@@ -26,7 +26,7 @@
     },
     {
       "id": "lp",
-      "type": "tf",
+      "type": "TransferFcn",
       "x": 360,
       "y": 360,
       "rotation": 0,
@@ -42,7 +42,7 @@
     },
     {
       "id": "sc",
-      "type": "scope",
+      "type": "Scope",
       "x": 640,
       "y": 300,
       "rotation": 0,

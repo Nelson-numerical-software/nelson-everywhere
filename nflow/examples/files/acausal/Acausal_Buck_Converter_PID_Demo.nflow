@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-11-14",
@@ -12,7 +12,7 @@
   "blocks": [
     {
       "id": "carrier",
-      "type": "repeatingSequenceInterpolated",
+      "type": "RepeatingSequenceInterpolated",
       "params": {
         "name": "carrier",
         "TimeValues": [
@@ -32,7 +32,7 @@
     },
     {
       "id": "Vref",
-      "type": "constant",
+      "type": "Constant",
       "params": {
         "name": "Vref",
         "Value": 5
@@ -45,7 +45,7 @@
     },
     {
       "id": "err",
-      "type": "sum",
+      "type": "Sum",
       "params": {
         "name": "err",
         "Inputs": "+-"
@@ -58,7 +58,7 @@
     },
     {
       "id": "reg",
-      "type": "pid",
+      "type": "PID1dof",
       "params": {
         "name": "reg",
         "P": 0.08,
@@ -66,7 +66,9 @@
         "D": 0,
         "N": 0,
         "UpperSaturationLimit": 1,
-        "LowerSaturationLimit": 0
+        "LowerSaturationLimit": 0,
+        "LimitOutput": false,
+        "AntiWindupMode": "clamping"
       },
       "inputs": 1,
       "outputs": 1,
@@ -76,10 +78,10 @@
     },
     {
       "id": "pwm",
-      "type": "relationalOperator",
+      "type": "RelationalOperator",
       "params": {
         "name": "pwm",
-        "Operator": "lt"
+        "Operator": "<"
       },
       "inputs": 2,
       "outputs": 1,
@@ -176,7 +178,7 @@
     },
     {
       "id": "tw",
-      "type": "toWorkspace",
+      "type": "ToWorkspace",
       "params": {
         "VariableName": "vout"
       },
@@ -188,7 +190,7 @@
     },
     {
       "id": "sc",
-      "type": "scope",
+      "type": "Scope",
       "params": {
         "TMin": "",
         "TMax": "",

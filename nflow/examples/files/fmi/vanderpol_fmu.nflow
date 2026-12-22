@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "createdBy": "Allan CORNET",
@@ -32,7 +32,7 @@
     },
     {
       "id": "scope1",
-      "type": "scope",
+      "type": "Scope",
       "x": 340,
       "y": 120,
       "rotation": 0,
@@ -48,7 +48,7 @@
     },
     {
       "id": "scope2",
-      "type": "scope",
+      "type": "Scope",
       "x": 340,
       "y": 320,
       "rotation": 0,
@@ -114,7 +114,7 @@
     }
   ],
   "variables": "",
-  "runtime": "10",
+  "runtime": 10,
   "sampleTime": 0.05,
   "autoRoute": true,
   "locked": false,

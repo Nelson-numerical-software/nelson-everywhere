@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "createdBy": "Allan CORNET",
@@ -79,7 +79,7 @@
     },
     {
       "id": "pv",
-      "type": "pulse",
+      "type": "DiscretePulseGenerator",
       "x": 80,
       "y": 270,
       "rotation": 0,
@@ -93,7 +93,7 @@
     },
     {
       "id": "pm",
-      "type": "pulse",
+      "type": "DiscretePulseGenerator",
       "x": 80,
       "y": 390,
       "rotation": 0,
@@ -107,7 +107,7 @@
     },
     {
       "id": "bP",
-      "type": "bias",
+      "type": "Bias",
       "x": 80,
       "y": 150,
       "rotation": 0,
@@ -117,7 +117,7 @@
     },
     {
       "id": "ps",
-      "type": "sum",
+      "type": "Sum",
       "x": 300,
       "y": 320,
       "rotation": 0,
@@ -127,7 +127,7 @@
     },
     {
       "id": "es",
-      "type": "sum",
+      "type": "Sum",
       "x": 480,
       "y": 300,
       "rotation": 0,
@@ -137,7 +137,7 @@
     },
     {
       "id": "gR",
-      "type": "gain",
+      "type": "Gain",
       "x": 650,
       "y": 300,
       "rotation": 0,
@@ -147,7 +147,7 @@
     },
     {
       "id": "iV",
-      "type": "integrator",
+      "type": "Integrator",
       "x": 820,
       "y": 300,
       "rotation": 0,
@@ -161,7 +161,7 @@
     },
     {
       "id": "gC",
-      "type": "gain",
+      "type": "Gain",
       "x": 650,
       "y": 480,
       "rotation": 0,
@@ -171,7 +171,7 @@
     },
     {
       "id": "gQ",
-      "type": "gain",
+      "type": "Gain",
       "x": 980,
       "y": 190,
       "rotation": 0,
@@ -181,7 +181,7 @@
     },
     {
       "id": "gVml",
-      "type": "gain",
+      "type": "Gain",
       "x": 980,
       "y": 410,
       "rotation": 0,
@@ -191,7 +191,7 @@
     },
     {
       "id": "scP",
-      "type": "scope",
+      "type": "Scope",
       "x": 1120,
       "y": 120,
       "rotation": 0,
@@ -218,7 +218,7 @@
     },
     {
       "id": "scF",
-      "type": "scope",
+      "type": "Scope",
       "x": 1120,
       "y": 310,
       "rotation": 0,
@@ -245,7 +245,7 @@
     },
     {
       "id": "scV",
-      "type": "scope",
+      "type": "Scope",
       "x": 1120,
       "y": 500,
       "rotation": 0,
@@ -310,7 +310,7 @@
     },
     {
       "id": "md_P",
-      "type": "dashboardDisplay",
+      "type": "DashboardDisplay",
       "x": 1540,
       "y": 470,
       "rotation": 0,
@@ -346,7 +346,7 @@
     },
     {
       "id": "md_F",
-      "type": "dashboardDisplay",
+      "type": "DashboardDisplay",
       "x": 1720,
       "y": 470,
       "rotation": 0,
@@ -382,7 +382,7 @@
     },
     {
       "id": "mg_V",
-      "type": "dashboardGauge",
+      "type": "Gauge",
       "x": 1600,
       "y": 580,
       "rotation": 0,
@@ -436,7 +436,7 @@
     },
     {
       "id": "sl_dP",
-      "type": "dashboardSlider",
+      "type": "Slider",
       "x": 80,
       "y": 890,
       "rotation": 0,
@@ -466,7 +466,7 @@
     },
     {
       "id": "sl_peep",
-      "type": "dashboardSlider",
+      "type": "Slider",
       "x": 330,
       "y": 890,
       "rotation": 0,
@@ -496,7 +496,7 @@
     },
     {
       "id": "sl_E",
-      "type": "dashboardSlider",
+      "type": "Slider",
       "x": 580,
       "y": 890,
       "rotation": 0,
@@ -526,7 +526,7 @@
     },
     {
       "id": "sl_R",
-      "type": "dashboardSlider",
+      "type": "Slider",
       "x": 830,
       "y": 890,
       "rotation": 0,
@@ -572,7 +572,7 @@
     },
     {
       "id": "lampPhase",
-      "type": "dashboardLamp",
+      "type": "Lamp",
       "x": 1140,
       "y": 890,
       "rotation": 0,
@@ -619,7 +619,7 @@
     },
     {
       "id": "imgLung",
-      "type": "dashboardMultiStateImage",
+      "type": "MultiStateImage",
       "x": 1320,
       "y": 860,
       "rotation": 0,
@@ -673,7 +673,7 @@
     },
     {
       "id": "ph",
-      "type": "pulse",
+      "type": "DiscretePulseGenerator",
       "x": 1560,
       "y": 900,
       "rotation": 0,
@@ -687,7 +687,7 @@
     },
     {
       "id": "tph",
-      "type": "terminator",
+      "type": "Terminator",
       "x": 1760,
       "y": 920,
       "rotation": 0,
@@ -1113,7 +1113,7 @@
     }
   ],
   "variables": "",
-  "runtime": "240",
+  "runtime": 240,
   "sampleTime": 0.005,
   "autoRoute": true,
   "locked": true,

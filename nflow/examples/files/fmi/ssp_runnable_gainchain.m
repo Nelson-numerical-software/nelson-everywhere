@@ -20,17 +20,19 @@
 % Import wires each component FMU to a block and exposes 'b' as a To Workspace
 % output; simulating yields b = 3 * 2 = 6.
 %
-% Note: the produced .fmu carries a platform-specific binary (e.g. win64), so the
-% GainChain.ssp shipped next to this script only simulates on the platform it was
-% built on; this script rebuilds native FMUs in tempdir() for the current platform.
+% Note: the produced .fmu carries a binary for the platform it is built on. The
+% GainChain.ssp shipped next to this script carries the binaries for Windows
+% x86_64 and ARM64 with the C sources, from which the FMUs build on another
+% platform (a C compiler is needed); this script rebuilds native FMUs in
+% tempdir() for the current platform.
 %=============================================================================
 work = tempdir();
 
 % --- Component A: a constant source exposing its output as connector 'a' ------
-srcConst = struct('id', 'k', 'type', 'constant', 'inputs', 0, 'outputs', 1, ...
+srcConst = struct('id', 'k', 'type', 'Constant', 'inputs', 0, 'outputs', 1, ...
   'x', 80, 'y', 80, 'params', struct('Value', 3));
-srcOut = struct('id', 'aout', 'type', 'labelSink', 'inputs', 1, 'outputs', 0, ...
-  'x', 320, 'y', 80, 'params', struct('GotoTag', 'a', 'ShowNode', true));
+srcOut = struct('id', 'aout', 'type', 'Outport', 'inputs', 1, 'outputs', 0, ...
+  'x', 320, 'y', 80, 'params', struct('name', 'a'));
 sourceModel = struct('blocks', {{srcConst, srcOut}}, ...
   'connections', {{struct('from', 'k', 'fromIndex', 0, 'to', 'aout', 'toIndex', 0)}}, ...
   'sampleTime', 0.1, 'duration', 1.0, 'solver', 'discrete', 'variables', struct());
@@ -38,12 +40,12 @@ sourcePath = [work, filesep, 'Source.nflow'];
 fid = fopen(sourcePath, 'wt'); fwrite(fid, jsonencode(sourceModel)); fclose(fid);
 
 % --- Component B: gain x2 from connector 'a' to connector 'b' ------------------
-gainIn = struct('id', 'ain', 'type', 'labelSource', 'inputs', 0, 'outputs', 1, ...
-  'x', 80, 'y', 80, 'params', struct('GotoTag', 'a', 'ShowNode', true));
-gainBlk = struct('id', 'g', 'type', 'gain', 'inputs', 1, 'outputs', 1, ...
+gainIn = struct('id', 'ain', 'type', 'Inport', 'inputs', 0, 'outputs', 1, ...
+  'x', 80, 'y', 80, 'params', struct('name', 'a'));
+gainBlk = struct('id', 'g', 'type', 'Gain', 'inputs', 1, 'outputs', 1, ...
   'x', 260, 'y', 80, 'params', struct('Gain', 2));
-gainOut = struct('id', 'bout', 'type', 'labelSink', 'inputs', 1, 'outputs', 0, ...
-  'x', 440, 'y', 80, 'params', struct('GotoTag', 'b', 'ShowNode', true));
+gainOut = struct('id', 'bout', 'type', 'Outport', 'inputs', 1, 'outputs', 0, ...
+  'x', 440, 'y', 80, 'params', struct('name', 'b'));
 gainModel = struct('blocks', {{gainIn, gainBlk, gainOut}}, ...
   'connections', {{struct('from', 'ain', 'fromIndex', 0, 'to', 'g', 'toIndex', 0), ...
                    struct('from', 'g', 'fromIndex', 0, 'to', 'bout', 'toIndex', 0)}}, ...
@@ -57,11 +59,11 @@ connections = struct('startElement', {'Source', 'Gain'}, 'startConnector', {'a',
   'endElement', {'Gain', ''}, 'endConnector', {'a', 'b'});
 % Generate into the temporary directory: the module folder may be read-only.
 sspPath = fullfile(work, 'GainChain.ssp');
-NFlow.sspExport(sspPath, components, connections);
+NFlow.ssp.compose(sspPath, components, connections);
 disp(['generated : ', sspPath]);
 
 % --- Prove it: open (import) and simulate -------------------------------------
-nflowPath = NFlow.sspImport(sspPath, tempdir());
+nflowPath = NFlow.ssp.import(sspPath, tempdir());
 out = sim(nflowPath);
 b = out.logsout(1).values;
 fprintf('simulated : %s(end) = %g  (expected 6)\n', out.logsout(1).name, b(end));

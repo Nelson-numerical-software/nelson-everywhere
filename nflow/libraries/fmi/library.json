@@ -2,7 +2,7 @@
   "id": "builtin.fmi",
   "title": "FMI",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-08-01",
@@ -36,6 +36,17 @@
         "file": "",
         "modelName": ""
       },
+      "paramSpecs": {
+        "source": {
+          "kind": "string"
+        },
+        "file": {
+          "kind": "string"
+        },
+        "modelName": {
+          "kind": "string"
+        }
+      },
       "render": {
         "type": "image",
         "src": "modelica.svg"
@@ -61,7 +72,16 @@
         }
       ],
       "defaultParams": {
-        "path": ""
+        "path": "",
+        "SampleTime": -1
+      },
+      "paramSpecs": {
+        "path": {
+          "kind": "string"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "image",
@@ -91,6 +111,11 @@
       ],
       "defaultParams": {
         "path": ""
+      },
+      "paramSpecs": {
+        "path": {
+          "kind": "string"
+        }
       },
       "render": {
         "type": "image",

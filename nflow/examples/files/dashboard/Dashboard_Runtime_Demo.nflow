@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-08-08",
@@ -12,7 +12,7 @@
   "blocks": [
     {
       "id": "source",
-      "type": "constant",
+      "type": "Constant",
       "x": 60,
       "y": 60,
       "rotation": 0,
@@ -23,7 +23,7 @@
     },
     {
       "id": "gain",
-      "type": "gain",
+      "type": "Gain",
       "x": 220,
       "y": 60,
       "rotation": 0,
@@ -33,7 +33,7 @@
     },
     {
       "id": "numeric_sink",
-      "type": "display",
+      "type": "Display",
       "x": 400,
       "y": 70,
       "rotation": 0,
@@ -48,7 +48,7 @@
     },
     {
       "id": "dashboard_display",
-      "type": "dashboardDisplay",
+      "type": "DashboardDisplay",
       "x": 120,
       "y": 220,
       "rotation": 0,
@@ -78,7 +78,7 @@
     },
     {
       "id": "gain_slider",
-      "type": "dashboardSlider",
+      "type": "Slider",
       "x": 400,
       "y": 225,
       "rotation": 0,

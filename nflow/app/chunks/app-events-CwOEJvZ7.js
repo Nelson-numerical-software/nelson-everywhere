@@ -1,0 +1,1 @@
+function e(e,...t){typeof document<`u`&&document.dispatchEvent(new CustomEvent(e,{detail:t[0]}))}function t(e,t,n){if(typeof document>`u`)return()=>void 0;let r=e=>t(e.detail??void 0);return document.addEventListener(e,r,n),()=>document.removeEventListener(e,r)}export{t as n,e as t};

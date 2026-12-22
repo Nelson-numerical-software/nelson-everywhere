@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "createdBy": "Allan CORNET",
@@ -13,7 +13,7 @@
   "blocks": [
     {
       "id": "r1",
-      "type": "step",
+      "type": "Step",
       "x": 80,
       "y": 300,
       "rotation": 0,
@@ -23,7 +23,7 @@
     },
     {
       "id": "p_under",
-      "type": "tf",
+      "type": "TransferFcn",
       "x": 340,
       "y": 140,
       "rotation": 0,
@@ -40,7 +40,7 @@
     },
     {
       "id": "p_over",
-      "type": "tf",
+      "type": "TransferFcn",
       "x": 340,
       "y": 300,
       "rotation": 0,
@@ -57,7 +57,7 @@
     },
     {
       "id": "p_res",
-      "type": "tf",
+      "type": "TransferFcn",
       "x": 340,
       "y": 460,
       "rotation": 0,
@@ -74,7 +74,7 @@
     },
     {
       "id": "sc",
-      "type": "scope",
+      "type": "Scope",
       "x": 620,
       "y": 280,
       "rotation": 0,

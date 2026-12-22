@@ -13,9 +13,9 @@
 % sends an event to Nelson, Nelson converts and writes Data back, and the page
 % redraws from what it receives. Neither side polls the other.
 %=============================================================================
-if ~any(strcmp(getnelsonmode(), {'GUI', 'WASM_TERMINAL'}))
+if ~any(strcmp(getnelsonmode(), {'WEB_GUI', 'WASM_TERMINAL'}))
   error('Nelson:uihtml:webviewDesktopRequired', ...
-    _('uihtml requires the graphical or WebAssembly desktop. See help uihtml.'));
+    _('uihtml requires the WebView or WebAssembly desktop. See help uihtml.'));
 end
 %=============================================================================
 page = strjoin({...

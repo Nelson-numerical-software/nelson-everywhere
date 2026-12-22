@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-09-27",
@@ -96,7 +96,7 @@
     },
     {
       "id": "twV",
-      "type": "toWorkspace",
+      "type": "ToWorkspace",
       "params": {
         "VariableName": "vc",
         "SaveFormat": "Array",
@@ -111,7 +111,7 @@
     },
     {
       "id": "twI",
-      "type": "toWorkspace",
+      "type": "ToWorkspace",
       "params": {
         "VariableName": "il",
         "SaveFormat": "Array",
@@ -126,7 +126,7 @@
     },
     {
       "id": "sc",
-      "type": "scope",
+      "type": "Scope",
       "params": {
         "TMin": "",
         "TMax": "",

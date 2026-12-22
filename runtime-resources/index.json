@@ -94,7 +94,7 @@
             "runtime-resources/modules/i18n/tests/test_i18nHelpers.m",
             "runtime-resources/modules/i18n/tests/test_poheader.m"
           ],
-          "bytes": 7486
+          "bytes": 7487
         }
       }
     },
@@ -677,10 +677,12 @@
             "runtime-resources/modules/operators/tests/test_horzcat.m",
             "runtime-resources/modules/operators/tests/test_integer_double_arithmetic.m",
             "runtime-resources/modules/operators/tests/test_integer_double_power.m",
+            "runtime-resources/modules/operators/tests/test_integer64_double_division_boundary.m",
             "runtime-resources/modules/operators/tests/test_integer64_double_exact.m",
             "runtime-resources/modules/operators/tests/test_ismember.m",
             "runtime-resources/modules/operators/tests/test_ldivide.m",
             "runtime-resources/modules/operators/tests/test_le.m",
+            "runtime-resources/modules/operators/tests/test_logical_reduction_empty_axes.m",
             "runtime-resources/modules/operators/tests/test_lt.m",
             "runtime-resources/modules/operators/tests/test_minus.m",
             "runtime-resources/modules/operators/tests/test_mldivide_diagonal.m",
@@ -700,6 +702,8 @@
             "runtime-resources/modules/operators/tests/test_mrdivide_rcond_norm.m",
             "runtime-resources/modules/operators/tests/test_mrdivide_square.m",
             "runtime-resources/modules/operators/tests/test_mrdivide.m",
+            "runtime-resources/modules/operators/tests/test_mtimes_inner_product.m",
+            "runtime-resources/modules/operators/tests/test_mtimes_single_accumulation.m",
             "runtime-resources/modules/operators/tests/test_mtimes.m",
             "runtime-resources/modules/operators/tests/test_multiplication.m",
             "runtime-resources/modules/operators/tests/test_ne.m",
@@ -734,7 +738,7 @@
             "runtime-resources/modules/operators/tests/VertcatOrderHandleFixture.m",
             "runtime-resources/modules/operators/tests/VertcatOrderValueFixture.m"
           ],
-          "bytes": 393972
+          "bytes": 404823
         }
       }
     },
@@ -816,6 +820,7 @@
             "runtime-resources/modules/elementary_functions/tests/test_dec2base_signed.m",
             "runtime-resources/modules/elementary_functions/tests/test_dec2base.m",
             "runtime-resources/modules/elementary_functions/tests/test_dec2bin.m",
+            "runtime-resources/modules/elementary_functions/tests/test_dec2hex_digits_cache.m",
             "runtime-resources/modules/elementary_functions/tests/test_dec2hex.m",
             "runtime-resources/modules/elementary_functions/tests/test_empty_complex_result_real.m",
             "runtime-resources/modules/elementary_functions/tests/test_empty_matrix.m",
@@ -826,6 +831,7 @@
             "runtime-resources/modules/elementary_functions/tests/test_factorial_integer.m",
             "runtime-resources/modules/elementary_functions/tests/test_factorial.m",
             "runtime-resources/modules/elementary_functions/tests/test_filter_extended.m",
+            "runtime-resources/modules/elementary_functions/tests/test_filter_single_class.m",
             "runtime-resources/modules/elementary_functions/tests/test_filter.m",
             "runtime-resources/modules/elementary_functions/tests/test_find_empty_errors.m",
             "runtime-resources/modules/elementary_functions/tests/test_find.m",
@@ -905,6 +911,7 @@
             "runtime-resources/modules/elementary_functions/tests/test_nextpow2_fixes.m",
             "runtime-resources/modules/elementary_functions/tests/test_nextpow2.m",
             "runtime-resources/modules/elementary_functions/tests/test_norm_fixes.m",
+            "runtime-resources/modules/elementary_functions/tests/test_norm_single_accumulation.m",
             "runtime-resources/modules/elementary_functions/tests/test_norm.m",
             "runtime-resources/modules/elementary_functions/tests/test_normest.m",
             "runtime-resources/modules/elementary_functions/tests/test_nthroot_fixes.m",
@@ -966,7 +973,7 @@
             "runtime-resources/modules/elementary_functions/tests/test_vander.m",
             "runtime-resources/modules/elementary_functions/tests/test_wilkinson.m"
           ],
-          "bytes": 464973
+          "bytes": 474004
         },
         "examples": {
           "file": "runtime-resources/bundles/elementary_functions-examples.nlpack",
@@ -1901,7 +1908,7 @@
             "runtime-resources/modules/interpreter/tests/vm_semantic_parity_evalin_caller.m",
             "runtime-resources/modules/interpreter/tests/vm_semantic_parity_sum.m"
           ],
-          "bytes": 1697814
+          "bytes": 1697808
         }
       }
     },
@@ -1939,6 +1946,7 @@
             "runtime-resources/modules/modules_manager/tests/test_nmm_init.m",
             "runtime-resources/modules/modules_manager/tests/test_nmm_install_missing_archive.m",
             "runtime-resources/modules/modules_manager/tests/test_nmm_list_local.m",
+            "runtime-resources/modules/modules_manager/tests/test_nmm_load_order.m",
             "runtime-resources/modules/modules_manager/tests/test_nmm_pack_include_exclude.m",
             "runtime-resources/modules/modules_manager/tests/test_nmm_pack_requires_help.m",
             "runtime-resources/modules/modules_manager/tests/test_nmm_pack_target.m",
@@ -1963,7 +1971,7 @@
             "runtime-resources/modules/modules_manager/tests/test_toolboxdir.m",
             "runtime-resources/modules/modules_manager/tests/test_usermodulesdir.m"
           ],
-          "bytes": 1527166
+          "bytes": 1532618
         },
         "examples": {
           "file": "runtime-resources/bundles/modules_manager-examples.nlpack",
@@ -2350,6 +2358,7 @@
             "runtime-resources/modules/time/tests/test_duration_compare_days.m",
             "runtime-resources/modules/time/tests/test_duration_concat_nan_cat.m",
             "runtime-resources/modules/time/tests/test_duration_concat_numeric.m",
+            "runtime-resources/modules/time/tests/test_duration_plus_datetime.m",
             "runtime-resources/modules/time/tests/test_duration_setops.m",
             "runtime-resources/modules/time/tests/test_duration_string_missing.m",
             "runtime-resources/modules/time/tests/test_duration_text_significant_digits.m",
@@ -2407,7 +2416,6 @@
             "runtime-resources/modules/time/tests/test_timer_busy_mode.m",
             "runtime-resources/modules/time/tests/test_timer_callbacks.m",
             "runtime-resources/modules/time/tests/test_timer_lifetime.m",
-            "runtime-resources/modules/time/tests/test_timer_scheduling.m",
             "runtime-resources/modules/time/tests/test_timer_startat.m",
             "runtime-resources/modules/time/tests/test_timer.m",
             "runtime-resources/modules/time/tests/test_timerfind.m",
@@ -2439,7 +2447,7 @@
             "runtime-resources/modules/time/tests/test_ymd.m",
             "runtime-resources/modules/time/tests/test_yyyymmdd.m"
           ],
-          "bytes": 319671
+          "bytes": 316988
         },
         "examples": {
           "file": "runtime-resources/bundles/time-examples.nlpack",
@@ -2767,6 +2775,8 @@
             "runtime-resources/modules/linear_algebra/tests/test_diff.m",
             "runtime-resources/modules/linear_algebra/tests/test_eig_generalized.m",
             "runtime-resources/modules/linear_algebra/tests/test_eig.m",
+            "runtime-resources/modules/linear_algebra/tests/test_eigs_not_converged.m",
+            "runtime-resources/modules/linear_algebra/tests/test_eigs_options.m",
             "runtime-resources/modules/linear_algebra/tests/test_eigs.m",
             "runtime-resources/modules/linear_algebra/tests/test_expm.m",
             "runtime-resources/modules/linear_algebra/tests/test_gallery_examples.m",
@@ -2835,11 +2845,13 @@
             "runtime-resources/modules/linear_algebra/tests/test_rref.m",
             "runtime-resources/modules/linear_algebra/tests/test_rsf2csf.m",
             "runtime-resources/modules/linear_algebra/tests/test_schur.m",
+            "runtime-resources/modules/linear_algebra/tests/test_single_accumulation.m",
             "runtime-resources/modules/linear_algebra/tests/test_sparse_arpack.m",
             "runtime-resources/modules/linear_algebra/tests/test_sqrtm.m",
             "runtime-resources/modules/linear_algebra/tests/test_subspace.m",
             "runtime-resources/modules/linear_algebra/tests/test_svd.m",
             "runtime-resources/modules/linear_algebra/tests/test_svds_full_matrices.m",
+            "runtime-resources/modules/linear_algebra/tests/test_svds_options.m",
             "runtime-resources/modules/linear_algebra/tests/test_svds.m",
             "runtime-resources/modules/linear_algebra/tests/test_tensorprod.m",
             "runtime-resources/modules/linear_algebra/tests/test_tfqmr.m",
@@ -2848,7 +2860,7 @@
             "runtime-resources/modules/linear_algebra/tests/test_trapz.m",
             "runtime-resources/modules/linear_algebra/tests/test_vecnorm.m"
           ],
-          "bytes": 459366
+          "bytes": 486800
         },
         "examples": {
           "file": "runtime-resources/bundles/linear_algebra-examples.nlpack",
@@ -2966,7 +2978,7 @@
             "runtime-resources/modules/os_functions/tests/test_winopen.m",
             "runtime-resources/modules/os_functions/tests/test_winqueryreg.m"
           ],
-          "bytes": 42240
+          "bytes": 42431
         }
       }
     },
@@ -3320,6 +3332,7 @@
             "runtime-resources/modules/dictionary/tests/bench_plan_containers_map_warm_construction.m",
             "runtime-resources/modules/dictionary/tests/test_audit_fixes.m",
             "runtime-resources/modules/dictionary/tests/test_configureDictionary.m",
+            "runtime-resources/modules/dictionary/tests/test_containers_map_empty_key.m",
             "runtime-resources/modules/dictionary/tests/test_containers_map_fixes.m",
             "runtime-resources/modules/dictionary/tests/test_containers_map_native_fast_paths.m",
             "runtime-resources/modules/dictionary/tests/test_containers_map_numeric_keys.m",
@@ -3348,7 +3361,7 @@
             "runtime-resources/modules/dictionary/tests/test_writedictionary_readdictionary.m",
             "runtime-resources/modules/dictionary/tests/test_writedictionary.m"
           ],
-          "bytes": 77223
+          "bytes": 80802
         },
         "examples": {
           "file": "runtime-resources/bundles/dictionary-examples.nlpack",
@@ -3623,6 +3636,7 @@
             "runtime-resources/modules/categorical/tests/test_categorical_empty.m",
             "runtime-resources/modules/categorical/tests/test_categorical_examples.m",
             "runtime-resources/modules/categorical/tests/test_categorical_help_xml_examples.m",
+            "runtime-resources/modules/categorical/tests/test_categorical_isequal_mixed.m",
             "runtime-resources/modules/categorical/tests/test_categorical_official_reference_examples.m",
             "runtime-resources/modules/categorical/tests/test_categorical_operations.m",
             "runtime-resources/modules/categorical/tests/test_categorical_ordinal_protected.m",
@@ -3652,7 +3666,7 @@
             "runtime-resources/modules/categorical/tests/test_setcats.m",
             "runtime-resources/modules/categorical/tests/test_string_categorical_missing.m"
           ],
-          "bytes": 83922
+          "bytes": 85178
         },
         "examples": {
           "file": "runtime-resources/bundles/categorical-examples.nlpack",
@@ -3683,33 +3697,6 @@
       }
     },
     {
-      "module": "notebook",
-      "tests": true,
-      "examples": true,
-      "help": false,
-      "archives": false,
-      "bundles": {
-        "tests": {
-          "file": "runtime-resources/bundles/notebook-tests.nlpack",
-          "files": [
-            "runtime-resources/modules/notebook/tests/test_gallery_examples.m",
-            "runtime-resources/modules/notebook/tests/test_notebook_edit.m",
-            "runtime-resources/modules/notebook/tests/test_notebook.m"
-          ],
-          "bytes": 4824
-        },
-        "examples": {
-          "file": "runtime-resources/bundles/notebook-examples.nlpack",
-          "files": [
-            "runtime-resources/modules/notebook/examples/index.json",
-            "runtime-resources/modules/notebook/examples/interactive_signals.nlx",
-            "runtime-resources/modules/notebook/examples/notebook_showcase.nlx"
-          ],
-          "bytes": 335013
-        }
-      }
-    },
-    {
       "module": "text_editor",
       "tests": true,
       "examples": false,
@@ -3734,7 +3721,36 @@
             "runtime-resources/modules/text_editor/tests/test_editor_stop_on_error.m",
             "runtime-resources/modules/text_editor/tests/test_opentoline.m"
           ],
-          "bytes": 27525
+          "bytes": 24431
+        }
+      }
+    },
+    {
+      "module": "notebook",
+      "tests": true,
+      "examples": true,
+      "help": false,
+      "archives": false,
+      "bundles": {
+        "tests": {
+          "file": "runtime-resources/bundles/notebook-tests.nlpack",
+          "files": [
+            "runtime-resources/modules/notebook/tests/test_gallery_examples.m",
+            "runtime-resources/modules/notebook/tests/test_notebook_edit.m",
+            "runtime-resources/modules/notebook/tests/test_notebook_examples.m",
+            "runtime-resources/modules/notebook/tests/test_notebook.m"
+          ],
+          "bytes": 8554
+        },
+        "examples": {
+          "file": "runtime-resources/bundles/notebook-examples.nlpack",
+          "files": [
+            "runtime-resources/modules/notebook/examples/index.json",
+            "runtime-resources/modules/notebook/examples/interactive_signals.nlx",
+            "runtime-resources/modules/notebook/examples/notebook_controls.nlx",
+            "runtime-resources/modules/notebook/examples/notebook_showcase.nlx"
+          ],
+          "bytes": 663201
         }
       }
     },
@@ -3795,11 +3811,12 @@
             "runtime-resources/modules/engine/tests/test_argv.m",
             "runtime-resources/modules/engine/tests/test_command_line_options_adv_cli_mode_selector.m",
             "runtime-resources/modules/engine/tests/test_command_line_options_adv_mode_selector.m",
+            "runtime-resources/modules/engine/tests/test_command_line_options_adv_webview.m",
             "runtime-resources/modules/engine/tests/test_command_line_options_argv_dash_option.m",
             "runtime-resources/modules/engine/tests/test_command_line_options_argv_edges.m",
             "runtime-resources/modules/engine/tests/test_command_line_options_argv_empty.m",
             "runtime-resources/modules/engine/tests/test_command_line_options_argv.m",
-            "runtime-resources/modules/engine/tests/test_command_line_options_cli_gui_selector.m",
+            "runtime-resources/modules/engine/tests/test_command_line_options_cli_webview_selector.m",
             "runtime-resources/modules/engine/tests/test_command_line_options_errors.m",
             "runtime-resources/modules/engine/tests/test_command_line_options_execute_short_equals.m",
             "runtime-resources/modules/engine/tests/test_command_line_options_gui_errors.m",
@@ -3828,9 +3845,10 @@
             "runtime-resources/modules/engine/tests/test_optional_web_backend.ps1",
             "runtime-resources/modules/engine/tests/test_timeout_option.m",
             "runtime-resources/modules/engine/tests/test_timeout_qt_figures.m",
+            "runtime-resources/modules/engine/tests/test_user_module_startup_variables.m",
             "runtime-resources/modules/engine/tests/test_windowed_evaluator_stack.m"
           ],
-          "bytes": 72855
+          "bytes": 76611
         }
       }
     },
@@ -4018,6 +4036,7 @@
             "runtime-resources/modules/special_functions/tests/bench_beta.m",
             "runtime-resources/modules/special_functions/tests/bench_betainc.m",
             "runtime-resources/modules/special_functions/tests/bench_betaln.m",
+            "runtime-resources/modules/special_functions/tests/bench_cross.m",
             "runtime-resources/modules/special_functions/tests/bench_erf.m",
             "runtime-resources/modules/special_functions/tests/bench_gamma.m",
             "runtime-resources/modules/special_functions/tests/bench_gammainc.m",
@@ -4044,6 +4063,7 @@
             "runtime-resources/modules/special_functions/tests/test_betaln.m",
             "runtime-resources/modules/special_functions/tests/test_cross.m",
             "runtime-resources/modules/special_functions/tests/test_dot_fixes.m",
+            "runtime-resources/modules/special_functions/tests/test_dot_single_accumulation.m",
             "runtime-resources/modules/special_functions/tests/test_dot_size_check.m",
             "runtime-resources/modules/special_functions/tests/test_dot.m",
             "runtime-resources/modules/special_functions/tests/test_erf_edge_values.m",
@@ -4099,7 +4119,7 @@
             "runtime-resources/modules/special_functions/tests/test_spline.m",
             "runtime-resources/modules/special_functions/tests/test_ulam_spiral.m"
           ],
-          "bytes": 220864
+          "bytes": 232283
         },
         "examples": {
           "file": "runtime-resources/bundles/special_functions-examples.nlpack",
@@ -4221,16 +4241,10 @@
             "runtime-resources/modules/graphics/tests/bench_fill.m",
             "runtime-resources/modules/graphics/tests/bench_image_cdata_animation.m",
             "runtime-resources/modules/graphics/tests/bench_imshow.m",
-            "runtime-resources/modules/graphics/tests/bench_mesh_large.m",
             "runtime-resources/modules/graphics/tests/bench_patch.m",
-            "runtime-resources/modules/graphics/tests/bench_plot_large.m",
             "runtime-resources/modules/graphics/tests/bench_polarplot.m",
             "runtime-resources/modules/graphics/tests/bench_scatter_2.m",
             "runtime-resources/modules/graphics/tests/bench_scatter.m",
-            "runtime-resources/modules/graphics/tests/bench_surf_colormap_change.m",
-            "runtime-resources/modules/graphics/tests/bench_surf_large.m",
-            "runtime-resources/modules/graphics/tests/bench_surf_view_rotation.m",
-            "runtime-resources/modules/graphics/tests/bench_surf_zdata_animation.m",
             "runtime-resources/modules/graphics/tests/bench_surface_lighting.m",
             "runtime-resources/modules/graphics/tests/bug_audit_property_type_downcast.m",
             "runtime-resources/modules/graphics/tests/bug_github_issue_1080.m",
@@ -4273,8 +4287,8 @@
             "runtime-resources/modules/graphics/tests/images/winter-fox-64x64-rgba32.png",
             "runtime-resources/modules/graphics/tests/render_assert_not_blank.m",
             "runtime-resources/modules/graphics/tests/render_compare_images.m",
-            "runtime-resources/modules/graphics/tests/render_scene_catalog.m",
             "runtime-resources/modules/graphics/tests/skip_if_display_cannot_place_figures.m",
+            "runtime-resources/modules/graphics/tests/skip_if_no_graphics_renderer.m",
             "runtime-resources/modules/graphics/tests/skip_if_portable_graphics_backend.m",
             "runtime-resources/modules/graphics/tests/test_abstract_particle_vortex.m",
             "runtime-resources/modules/graphics/tests/test_abyss.m",
@@ -4332,7 +4346,6 @@
             "runtime-resources/modules/graphics/tests/test_axes_camera_perspective.m",
             "runtime-resources/modules/graphics/tests/test_axes_children_replaced_by_image_surface.m",
             "runtime-resources/modules/graphics/tests/test_axes_clipping_off_overflow.m",
-            "runtime-resources/modules/graphics/tests/test_axes_color_none.m",
             "runtime-resources/modules/graphics/tests/test_axes_container_parent.m",
             "runtime-resources/modules/graphics/tests/test_axes_default_margins_units.m",
             "runtime-resources/modules/graphics/tests/test_axes_deferred_limits.m",
@@ -4561,7 +4574,6 @@
             "runtime-resources/modules/graphics/tests/test_delete_figure_stale_handle.m",
             "runtime-resources/modules/graphics/tests/test_delete.m",
             "runtime-resources/modules/graphics/tests/test_deleted_handle_not_reused.m",
-            "runtime-resources/modules/graphics/tests/test_dialog.m",
             "runtime-resources/modules/graphics/tests/test_disableDefaultInteractivity.m",
             "runtime-resources/modules/graphics/tests/test_donutchart_center_label_autosize.m",
             "runtime-resources/modules/graphics/tests/test_donutchart_data_modes.m",
@@ -4576,7 +4588,6 @@
             "runtime-resources/modules/graphics/tests/test_dynamic_surface_lighting.m",
             "runtime-resources/modules/graphics/tests/test_ellipsoid.m",
             "runtime-resources/modules/graphics/tests/test_errorbar.m",
-            "runtime-resources/modules/graphics/tests/test_errordlg.m",
             "runtime-resources/modules/graphics/tests/test_essential_plot_types_example.m",
             "runtime-resources/modules/graphics/tests/test_examples_1.m",
             "runtime-resources/modules/graphics/tests/test_examples_2.m",
@@ -4613,7 +4624,6 @@
             "runtime-resources/modules/graphics/tests/test_figure_native_actions.m",
             "runtime-resources/modules/graphics/tests/test_figure_native_placement.m",
             "runtime-resources/modules/graphics/tests/test_figure_pick_object.m",
-            "runtime-resources/modules/graphics/tests/test_figure_picture_without_display.m",
             "runtime-resources/modules/graphics/tests/test_figure_position_readback.m",
             "runtime-resources/modules/graphics/tests/test_figure_properties.m",
             "runtime-resources/modules/graphics/tests/test_figure_resize_pixel_ui_anchor.m",
@@ -4683,7 +4693,9 @@
             "runtime-resources/modules/graphics/tests/test_getframe.m",
             "runtime-resources/modules/graphics/tests/test_getpixelposition.m",
             "runtime-resources/modules/graphics/tests/test_gobjects.m",
+            "runtime-resources/modules/graphics/tests/test_graphics_empty_subset_class.m",
             "runtime-resources/modules/graphics/tests/test_graphics_help_examples_have_images.m",
+            "runtime-resources/modules/graphics/tests/test_graphics_indexed_assign_class.m",
             "runtime-resources/modules/graphics/tests/test_graphics_object_display.m",
             "runtime-resources/modules/graphics/tests/test_graphics_property_actions_axes_children.m",
             "runtime-resources/modules/graphics/tests/test_graphics_property_actions_axes_nextplot.m",
@@ -4711,11 +4723,9 @@
             "runtime-resources/modules/graphics/tests/test_heatmap_parent.m",
             "runtime-resources/modules/graphics/tests/test_heatmap_reactive.m",
             "runtime-resources/modules/graphics/tests/test_heatmap.m",
-            "runtime-resources/modules/graphics/tests/test_helpdlg.m",
             "runtime-resources/modules/graphics/tests/test_hggroup.m",
             "runtime-resources/modules/graphics/tests/test_hgtransform_parent_wrappers.m",
             "runtime-resources/modules/graphics/tests/test_hgtransform.m",
-            "runtime-resources/modules/graphics/tests/test_hidden_figures_getframe_loop.m",
             "runtime-resources/modules/graphics/tests/test_hist_binning_rules.m",
             "runtime-resources/modules/graphics/tests/test_hist_default_style.m",
             "runtime-resources/modules/graphics/tests/test_hist_designated_target.m",
@@ -4807,7 +4817,6 @@
             "runtime-resources/modules/graphics/tests/test_movie_frame_orientation.m",
             "runtime-resources/modules/graphics/tests/test_movie_hidden_surface.m",
             "runtime-resources/modules/graphics/tests/test_movie_visible_surface.m",
-            "runtime-resources/modules/graphics/tests/test_msgbox.m",
             "runtime-resources/modules/graphics/tests/test_nebula.m",
             "runtime-resources/modules/graphics/tests/test_newplot_axes_theme_properties.m",
             "runtime-resources/modules/graphics/tests/test_newplot_box_nextplot.m",
@@ -4851,7 +4860,6 @@
             "runtime-resources/modules/graphics/tests/test_patch_facecolor_none.m",
             "runtime-resources/modules/graphics/tests/test_patch_faces_vertices_constructor.m",
             "runtime-resources/modules/graphics/tests/test_patch_geometry_assertions.m",
-            "runtime-resources/modules/graphics/tests/test_patch_gouraud_vertex_normals.m",
             "runtime-resources/modules/graphics/tests/test_patch_hgtransform_parent.m",
             "runtime-resources/modules/graphics/tests/test_patch_hold_faces.m",
             "runtime-resources/modules/graphics/tests/test_patch_indexed_faces_cdata.m",
@@ -4994,6 +5002,8 @@
             "runtime-resources/modules/graphics/tests/test_render_example_surface_view.m",
             "runtime-resources/modules/graphics/tests/test_render_example_text_labels.m",
             "runtime-resources/modules/graphics/tests/test_render_example_uicontrol_scene.m",
+            "runtime-resources/modules/graphics/tests/test_rendererinfo_web_client.m",
+            "runtime-resources/modules/graphics/tests/test_rendererinfo.m",
             "runtime-resources/modules/graphics/tests/test_retro_raycaster.m",
             "runtime-resources/modules/graphics/tests/test_rgbplot.m",
             "runtime-resources/modules/graphics/tests/test_ribbon.m",
@@ -5219,7 +5229,6 @@
             "runtime-resources/modules/graphics/tests/test_typed_object_properties.m",
             "runtime-resources/modules/graphics/tests/test_ui_component_units.m",
             "runtime-resources/modules/graphics/tests/test_ui_components_pipe_literal.m",
-            "runtime-resources/modules/graphics/tests/test_ui_lifecycle_stress.m",
             "runtime-resources/modules/graphics/tests/test_ui_parent_setter.m",
             "runtime-resources/modules/graphics/tests/test_uiaxes_font_units.m",
             "runtime-resources/modules/graphics/tests/test_uiaxes_inner_position.m",
@@ -5299,7 +5308,6 @@
             "runtime-resources/modules/graphics/tests/test_uipanel_content_area_units.m",
             "runtime-resources/modules/graphics/tests/test_uipanel_inner_position.m",
             "runtime-resources/modules/graphics/tests/test_uipanel.m",
-            "runtime-resources/modules/graphics/tests/test_uiprogressdlg.m",
             "runtime-resources/modules/graphics/tests/test_uiradiobutton.m",
             "runtime-resources/modules/graphics/tests/test_uislider_fixed_thickness.m",
             "runtime-resources/modules/graphics/tests/test_uislider_manual_ticks.m",
@@ -5338,19 +5346,12 @@
             "runtime-resources/modules/graphics/tests/test_viscircles.m",
             "runtime-resources/modules/graphics/tests/test_visible_multi_axes_surface_repaint.m",
             "runtime-resources/modules/graphics/tests/test_visual_geometry.m",
-            "runtime-resources/modules/graphics/tests/test_waitbar.m",
             "runtime-resources/modules/graphics/tests/test_waitfor.m",
             "runtime-resources/modules/graphics/tests/test_waitforbuttonpress.m",
-            "runtime-resources/modules/graphics/tests/test_warndlg.m",
             "runtime-resources/modules/graphics/tests/test_waterfall.m",
-            "runtime-resources/modules/graphics/tests/test_web_alpha_crossing_planes.m",
-            "runtime-resources/modules/graphics/tests/test_web_alpha_nested_spheres.m",
-            "runtime-resources/modules/graphics/tests/test_web_alpha_opaque_crossing.m",
-            "runtime-resources/modules/graphics/tests/test_web_axes_camera.m",
             "runtime-resources/modules/graphics/tests/test_web_display_list_target_axes_view.m",
             "runtime-resources/modules/graphics/tests/test_web_figure_3d_scales.m",
             "runtime-resources/modules/graphics/tests/test_web_figure_action_current_axes.m",
-            "runtime-resources/modules/graphics/tests/test_web_figure_action_frame.m",
             "runtime-resources/modules/graphics/tests/test_web_figure_area_is_2d.m",
             "runtime-resources/modules/graphics/tests/test_web_figure_callbacks_deferred.m",
             "runtime-resources/modules/graphics/tests/test_web_figure_deferred_action.m",
@@ -5373,23 +5374,7 @@
             "runtime-resources/modules/graphics/tests/test_web_figure_size_changed_fcn.m",
             "runtime-resources/modules/graphics/tests/test_web_figure_tiled_navigation.m",
             "runtime-resources/modules/graphics/tests/test_web_figure_toolbar_none.m",
-            "runtime-resources/modules/graphics/tests/test_web_frame_axes_rows.m",
-            "runtime-resources/modules/graphics/tests/test_web_frame_binary.m",
-            "runtime-resources/modules/graphics/tests/test_web_frame_children_3d.m",
-            "runtime-resources/modules/graphics/tests/test_web_frame_colormap_only.m",
-            "runtime-resources/modules/graphics/tests/test_web_frame_contourf_mesh.m",
-            "runtime-resources/modules/graphics/tests/test_web_frame_flat_order.m",
-            "runtime-resources/modules/graphics/tests/test_web_frame_line_batch.m",
-            "runtime-resources/modules/graphics/tests/test_web_frame_line_decimation.m",
-            "runtime-resources/modules/graphics/tests/test_web_frame_live_flat_margin.m",
-            "runtime-resources/modules/graphics/tests/test_web_frame_mesh_clip.m",
-            "runtime-resources/modules/graphics/tests/test_web_frame_partial_patch.m",
-            "runtime-resources/modules/graphics/tests/test_web_frame_partial_zdata.m",
-            "runtime-resources/modules/graphics/tests/test_web_frame_reused_blobs.m",
-            "runtime-resources/modules/graphics/tests/test_web_frame_surface_styles.m",
             "runtime-resources/modules/graphics/tests/test_web_image_reversed_ydata.m",
-            "runtime-resources/modules/graphics/tests/test_web_lit_patch_no_cracks.m",
-            "runtime-resources/modules/graphics/tests/test_web_surface_reversed_axis_limits.m",
             "runtime-resources/modules/graphics/tests/test_web_ui_pixel_layout.m",
             "runtime-resources/modules/graphics/tests/test_white.m",
             "runtime-resources/modules/graphics/tests/test_window_key_callbacks_interactive.m",
@@ -5420,7 +5405,7 @@
             "runtime-resources/modules/graphics/tests/test_zticks.m",
             "runtime-resources/modules/graphics/tests/web_size_changed_fcn_scenario.m"
           ],
-          "bytes": 7847291
+          "bytes": 7751915
         },
         "examples": {
           "file": "runtime-resources/bundles/graphics-examples.nlpack",
@@ -5517,7 +5502,7 @@
             "runtime-resources/modules/graphics/examples/ventilator/ventilator_gui.m",
             "runtime-resources/modules/graphics/examples/vibrating_membrane.m"
           ],
-          "bytes": 6586491
+          "bytes": 6584861
         }
       }
     },
@@ -5606,7 +5591,7 @@
             "runtime-resources/modules/graphics_io/tests/test_saveas_wordcloud_svg_matches_png.m",
             "runtime-resources/modules/graphics_io/tests/test_web_figure_export.m"
           ],
-          "bytes": 121237
+          "bytes": 121742
         },
         "examples": {
           "file": "runtime-resources/bundles/graphics_io-examples.nlpack",
@@ -5632,36 +5617,57 @@
           "files": [
             "runtime-resources/modules/nflow_blocks/tests/bug_audit_lookup_dynamic_table_clamp.m",
             "runtime-resources/modules/nflow_blocks/tests/cpp/algebraic_scc_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/block_type_renames_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/CMakeLists.txt",
             "runtime-resources/modules/nflow_blocks/tests/cpp/cond_lowering_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/continuous_discrete_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/DeadZoneDynamic_block_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/discrete_core_blocks_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/DiscreteDerivative_block_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/DiscreteFilter_block_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/DiscreteFir_block_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/DiscreteZeroPole_block_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/expr_engine_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/fmu_cs_terminate_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/fmu_me_block_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/Gain_block_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/I610_blocks_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/json_serialization_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/lookup_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/main.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/mask_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/math_logic_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/mechanical_island_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/Memory_block_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/nonlinear_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/physical_island_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/PID1dof_block_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/planar_island_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/plugin_codegen_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/port_blocks_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/progress_delta_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/registry_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/rhs_purity_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/SaturationDynamic_block_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/signal_layout_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/sink_subsystem_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/SinPulse_sampled_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/solver_backend_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/solver_methods_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/source_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/state_layout_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/string_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/test_dynamic_library_stubs.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/test_helpers.cpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/test_helpers.hpp",
             "runtime-resources/modules/nflow_blocks/tests/cpp/third_party/doctest/doctest.h",
             "runtime-resources/modules/nflow_blocks/tests/cpp/workspace_bridge_tests.cpp",
+            "runtime-resources/modules/nflow_blocks/tests/cpp/ZeroPole_block_tests.cpp",
             "runtime-resources/modules/nflow_blocks/tests/nflow_blocks_assert_acausal_help_catalog.m",
             "runtime-resources/modules/nflow_blocks/tests/nflow_blocks_assert_acausal_icon_catalog.m",
             "runtime-resources/modules/nflow_blocks/tests/nflow_blocks_assert_planar_icon_catalog.m",
+            "runtime-resources/modules/nflow_blocks/tests/nflow_blocks_block_diagram.m",
+            "runtime-resources/modules/nflow_blocks/tests/nflow_blocks_run_diagram.m",
             "runtime-resources/modules/nflow_blocks/tests/nflow_blocks_write_json.m",
             "runtime-resources/modules/nflow_blocks/tests/test_dlgetnflowincludes.m",
             "runtime-resources/modules/nflow_blocks/tests/test_dlgetnflowlibraries.m",
@@ -5722,6 +5728,23 @@
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_bit_set_clear.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_bitwise_operator.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_bjt.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_Assertion.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_DeadZoneDynamic.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_Delay.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_DiscreteDerivative.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_DiscreteFilter.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_DiscreteFir.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_DiscreteIntegrator.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_DiscreteZeroPole.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_Gain_vector.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_Memory.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_PID1dof.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_PolarCartesian.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_RateLimiterDynamic.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_SaturationDynamic.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_Step.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_TappedDelayLine.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_block_ZeroPole.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_brake.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_bus_assignment.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_causal_generate_icon.m",
@@ -5771,16 +5794,18 @@
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_repeating_sequence_stair.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_shift_arithmetic.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_signal_generator.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_sin_pulse_sample_based.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_speed_forces.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_spring_damper.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_stop_simulation.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_subsystem_relop.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_tier3.m",
+            "runtime-resources/modules/nflow_blocks/tests/test_nflow_unit_conversion.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_wasm_fmu_cs.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_waveform_sources.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_zdiode.m"
           ],
-          "bytes": 664908
+          "bytes": 919664
         },
         "examples": {
           "file": "runtime-resources/bundles/nflow_blocks-examples.nlpack",
@@ -5902,7 +5927,7 @@
             "runtime-resources/modules/nflow_blocks/examples/workspace/Nelson_Function_Demo.nflow",
             "runtime-resources/modules/nflow_blocks/examples/workspace/To_Workspace_Demo.nflow"
           ],
-          "bytes": 275796
+          "bytes": 306771
         }
       }
     },
@@ -5971,6 +5996,12 @@
             "runtime-resources/modules/nflow_engine/tests/golden_format/golden_solver_varstep.nflow",
             "runtime-resources/modules/nflow_engine/tests/golden_format/golden_subsystem.nflow",
             "runtime-resources/modules/nflow_engine/tests/golden_format/golden_typed_params.nflow",
+            "runtime-resources/modules/nflow_engine/tests/golden_format/golden_v1_discrete_blocks.nflow",
+            "runtime-resources/modules/nflow_engine/tests/golden_format/golden_v1_model_reference.nflow",
+            "runtime-resources/modules/nflow_engine/tests/golden_format/golden_v1_referenced_gain.nflow",
+            "runtime-resources/modules/nflow_engine/tests/golden_format/golden_v1_solver_config.nflow",
+            "runtime-resources/modules/nflow_engine/tests/golden_format/golden_v1_structure.nflow",
+            "runtime-resources/modules/nflow_engine/tests/golden_format/README.md",
             "runtime-resources/modules/nflow_engine/tests/highpass_washout.csv",
             "runtime-resources/modules/nflow_engine/tests/highpass_washout.nflow",
             "runtime-resources/modules/nflow_engine/tests/if_then_else.csv",
@@ -5989,6 +6020,7 @@
             "runtime-resources/modules/nflow_engine/tests/nflow_exportfmu_gain_model.m",
             "runtime-resources/modules/nflow_engine/tests/nflow_nested_dashboard_model.m",
             "runtime-resources/modules/nflow_engine/tests/nflow_scoping_derivative_diagrams.m",
+            "runtime-resources/modules/nflow_engine/tests/nflow_snapshot_models.m",
             "runtime-resources/modules/nflow_engine/tests/nflow_structural_dashboard_model.m",
             "runtime-resources/modules/nflow_engine/tests/overdamped_plant.csv",
             "runtime-resources/modules/nflow_engine/tests/overdamped_plant.nflow",
@@ -6043,6 +6075,7 @@
             "runtime-resources/modules/nflow_engine/tests/test_nf_codegenerate_cond_trigger.m",
             "runtime-resources/modules/nflow_engine/tests/test_nf_codegenerate_conditional_reject.m",
             "runtime-resources/modules/nflow_engine/tests/test_nf_codegenerate_constraint_reject.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nf_codegenerate_coulomb_friction.m",
             "runtime-resources/modules/nflow_engine/tests/test_nf_codegenerate_datastore.m",
             "runtime-resources/modules/nflow_engine/tests/test_nf_codegenerate_feedback.m",
             "runtime-resources/modules/nflow_engine/tests/test_nf_codegenerate_filesink.m",
@@ -6076,6 +6109,7 @@
             "runtime-resources/modules/nflow_engine/tests/test_nf_codegenerate_small_int.m",
             "runtime-resources/modules/nflow_engine/tests/test_nf_codegenerate_source.m",
             "runtime-resources/modules/nflow_engine/tests/test_nf_codegenerate_spline.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nf_codegenerate_standard_spelling.m",
             "runtime-resources/modules/nflow_engine/tests/test_nf_codegenerate_statespace_mimo_ode4.m",
             "runtime-resources/modules/nflow_engine/tests/test_nf_codegenerate_statespace_mimo.m",
             "runtime-resources/modules/nflow_engine/tests/test_nf_codegenerate_statespace_siso.m",
@@ -6092,14 +6126,18 @@
             "runtime-resources/modules/nflow_engine/tests/test_nflow_algebraic_loop_newton.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_algebraic_loop_under_solver.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_algebraic_loop.m",
-            "runtime-resources/modules/nflow_engine/tests/test_nflow_atan2.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_block_id_control_chars.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_block_param_names.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_block_type_renames.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_bus_signal_names.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_bus_signals.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_codegen_acausal_expand.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_codegen_array_variables.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_codegen_help.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_codegen_numeric_basic_dp45.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_codegen_numeric_basic_ode1be_ode23.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_codegen_numeric_basic_rk_generic_high.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_codegen_numeric_basic_rk_generic.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_codegen_numeric_basic_rk4.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_codegen_numeric_basic.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_codegen_numeric_families_basic.m",
@@ -6121,6 +6159,7 @@
             "runtime-resources/modules/nflow_engine/tests/test_nflow_codegen_numeric_feedback.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_codegen_pwm_buck.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_codegen_support.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_commented_structural.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_commented.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_complex_codegen.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_complex_signals.m",
@@ -6140,8 +6179,8 @@
             "runtime-resources/modules/nflow_engine/tests/test_nflow_exportfmu_conditional_reject.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_exportfmu_stop.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_exportfmu.m",
-            "runtime-resources/modules/nflow_engine/tests/test_nflow_expression.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_extract_bits_scaling.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_Fcn.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_feedthrough_output_ordering.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_fmu_export_multirate_reject.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_fmu_export_varstep_reject.m",
@@ -6149,7 +6188,9 @@
             "runtime-resources/modules/nflow_engine/tests/test_nflow_foreach_gated.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_foreach.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_format_retroread.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_format_retrosim.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_fromWorkspace.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_frozen_goldens.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_function_call_solver.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_function_call_split.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_function_call.m",
@@ -6157,27 +6198,34 @@
             "runtime-resources/modules/nflow_engine/tests/test_nflow_gcs_gcb.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_getfullname.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_getnflowblockhandle.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_goto_from_diagnostics.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_hierarchical_edit.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_if.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_importers.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_int64_codegen.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_int64_signals.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_integrator_external_reset.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_introspection.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_island_solver_modes.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_iterator.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_key_order.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_layout.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_library_format.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_librarypath.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_linmod_island_reduce.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_linmod.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_logsout.m",
-            "runtime-resources/modules/nflow_engine/tests/test_nflow_lookup1d.m",
-            "runtime-resources/modules/nflow_engine/tests/test_nflow_lookup2d.m",
-            "runtime-resources/modules/nflow_engine/tests/test_nflow_lookupnd.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_Lookup_1D.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_Lookup_2D.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_Lookup_3D.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_mask_format.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_mask.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_mathfunction_unknown.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_mathfunction.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_merge.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_model_file_not_found.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_model_parameters.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_model_reference.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_model_trajectories.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_multiport_switch.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_multirate_feedthrough.m",
@@ -6188,10 +6236,13 @@
             "runtime-resources/modules/nflow_engine/tests/test_nflow_ode45_maxstep.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_ode45_tolerance.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_ode45.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_operator_lists.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_param_shape.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_parameter_names_nothing.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_pid_derivative_under_solver.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_pid_filter_coefficient.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_port_count_from_connections.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_port_numbers.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_prepare_model_json.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_product_matrix_codegen.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_product_matrix_complex_codegen.m",
@@ -6210,26 +6261,35 @@
             "runtime-resources/modules/nflow_engine/tests/test_nflow_resettable_subsystem.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_rounding_function.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_run_configuration_refused.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_sample_time.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_saturating_integrator.m",
-            "runtime-resources/modules/nflow_engine/tests/test_nflow_sign.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_Signum.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_sim_loaded_model.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_sim_solver.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_sim_trajectories.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_sim_variables_order.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_sim.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_solver_composite.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_solver_config_keys.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_solver_config_params.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_solver_config.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_solver_feedthrough_continuous.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_solver_names.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_solver_without_continuous_state.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_sqrt.m",
-            "runtime-resources/modules/nflow_engine/tests/test_nflow_ssp_info.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_standard_spelling_hints.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_start_time.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_statespace_initial_condition.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_statespace_nested_matrices.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_stopfcn.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_string_signals.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_subsystem_inner_layout_error.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_subsystem_self_scheduled_rate.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_subsystem_solver_zerocrossing.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_subsystem_solver.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_subsystem_typed.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_switchcase.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_timing_numeric.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_toWorkspace.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_trig_function.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_triggered_continuous_reject.m",
@@ -6237,9 +6297,13 @@
             "runtime-resources/modules/nflow_engine/tests/test_nflow_triggered_subsystem_edges.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_triggered_subsystem.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_triggered_zc.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_Trigonometry_atan2.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_trim.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_typed_params.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_typed_signals.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_validate_library.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_validate.m",
+            "runtime-resources/modules/nflow_engine/tests/test_nflow_variant_subsystem.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_vector_codegen.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_vector_signals.m",
             "runtime-resources/modules/nflow_engine/tests/test_nflow_vectormath.m",
@@ -6251,7 +6315,7 @@
             "runtime-resources/modules/nflow_engine/tests/trig_cos_ramp.csv",
             "runtime-resources/modules/nflow_engine/tests/trig_cos_ramp.nflow"
           ],
-          "bytes": 1486288
+          "bytes": 1690376
         }
       }
     },
@@ -6265,13 +6329,20 @@
         "tests": {
           "file": "runtime-resources/bundles/nflow_fmi-tests.nlpack",
           "files": [
+            "runtime-resources/modules/nflow_fmi/tests/fixtures/clocked/modelDescription.xml",
+            "runtime-resources/modules/nflow_fmi/tests/fixtures/clocked/sources/buildDescription.xml",
+            "runtime-resources/modules/nflow_fmi/tests/fixtures/clocked/sources/clocked.c",
+            "runtime-resources/modules/nflow_fmi/tests/fixtures/strfmu/modelDescription.xml",
+            "runtime-resources/modules/nflow_fmi/tests/fixtures/strfmu/sources/strfmu.c",
             "runtime-resources/modules/nflow_fmi/tests/nflow_fmi_skip_bundled_fmi2_runtime.m",
             "runtime-resources/modules/nflow_fmi/tests/nflow_fmi_skip_no_toolchain.m",
             "runtime-resources/modules/nflow_fmi/tests/nflow_modelica_example_run.m",
+            "runtime-resources/modules/nflow_fmi/tests/test_fmubuild.m",
             "runtime-resources/modules/nflow_fmi/tests/test_gallery_examples.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmi_available.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmi_block.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmi_cosim.m",
+            "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmi_coupling_newton.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmi_coupling_uncoupled.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmi_coupling.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmi_demos.m",
@@ -6283,20 +6354,26 @@
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmi2_cosim.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmi2_info.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmi2_me.m",
+            "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_clocks.m",
+            "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_coordinated_init.m",
+            "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_cs_continuous_solver.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_filesource.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_fromworkspace_var.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_input_drive_feedback.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_input_drive.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_input_state.m",
+            "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_int64_exact.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_ode45_roundtrip_discontinuous_loop.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_ode45_roundtrip_oscillator.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_ode45_roundtrip_saturation.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_ode45_roundtrip.m",
+            "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_relative_path.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_roundtrip_int64.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_roundtrip_pid.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_roundtrip_uint64.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_roundtrip.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_state_export.m",
+            "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_string_ports.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_substep.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_fmu_to_block.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_modelica_block.m",
@@ -6319,9 +6396,10 @@
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_ssp_import.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_ssp_parameters.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_ssp_runnable.m",
+            "runtime-resources/modules/nflow_fmi/tests/test_nflow_ssp2_examples.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_wasm_module.m"
           ],
-          "bytes": 173486
+          "bytes": 269502
         },
         "examples": {
           "file": "runtime-resources/bundles/nflow_fmi-examples.nlpack",
@@ -6349,13 +6427,20 @@
             "runtime-resources/modules/nflow_fmi/examples/modelica/RLC_MultiOutput.mo",
             "runtime-resources/modules/nflow_fmi/examples/modelica/RLC.mo",
             "runtime-resources/modules/nflow_fmi/examples/modelica/Thermal.mo",
+            "runtime-resources/modules/nflow_fmi/examples/README.md",
+            "runtime-resources/modules/nflow_fmi/examples/ReferenceFmus.ssd",
+            "runtime-resources/modules/nflow_fmi/examples/ReferenceFmus.ssv",
             "runtime-resources/modules/nflow_fmi/examples/Resource.fmu",
+            "runtime-resources/modules/nflow_fmi/examples/SignalConditioning.ssd",
             "runtime-resources/modules/nflow_fmi/examples/ssp_controlled_drivetrain.m",
             "runtime-resources/modules/nflow_fmi/examples/ssp_export_diagram.m",
             "runtime-resources/modules/nflow_fmi/examples/ssp_runnable_gainchain.m",
+            "runtime-resources/modules/nflow_fmi/examples/ssp2_reference_fmus.m",
+            "runtime-resources/modules/nflow_fmi/examples/ssp2_signal_conditioning.m",
             "runtime-resources/modules/nflow_fmi/examples/Stair.fmu",
             "runtime-resources/modules/nflow_fmi/examples/statespace_fmu.nflow",
             "runtime-resources/modules/nflow_fmi/examples/StateSpace.fmu",
+            "runtime-resources/modules/nflow_fmi/examples/tools/add_aarch64_windows_binaries.py",
             "runtime-resources/modules/nflow_fmi/examples/VanDerPol_fmi2.fmu",
             "runtime-resources/modules/nflow_fmi/examples/vanderpol_fmu.nflow",
             "runtime-resources/modules/nflow_fmi/examples/vanderpol_me_fmu.nflow",
@@ -6374,7 +6459,86 @@
             "runtime-resources/modules/nflow_fmi/examples/wasm/README.md",
             "runtime-resources/modules/nflow_fmi/examples/wasm/reference-fmus-build-manifest.json"
           ],
-          "bytes": 3426876
+          "bytes": 4346464
+        }
+      }
+    },
+    {
+      "module": "nflow_ssp",
+      "tests": true,
+      "examples": false,
+      "help": false,
+      "archives": false,
+      "bundles": {
+        "tests": {
+          "file": "runtime-resources/bundles/nflow_ssp-tests.nlpack",
+          "files": [
+            "runtime-resources/modules/nflow_ssp/tests/corpus/ecos/dp_ship/SystemStructure.ssd",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/ecos/LICENSE",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/ecos/quarter_truck/ssv/initialValues_chassis.ssv",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/ecos/quarter_truck/ssv/initialValues_wheel.ssv",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/ecos/quarter_truck/SystemStructure.ssd",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/fmu_manipulation_toolbox/bouncing_resources/resources/bb_position.fmu",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/fmu_manipulation_toolbox/bouncing_resources/resources/bb_velocity.fmu",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/fmu_manipulation_toolbox/bouncing_resources/SystemStructure.ssd",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/fmu_manipulation_toolbox/bouncing.nflow",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/fmu_manipulation_toolbox/bouncing.ssp",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/fmu_manipulation_toolbox/LICENSE.txt",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/libcosim/demo/no_algorithm_element/SystemStructure.ssd",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/libcosim/demo/proxy/SystemStructure.ssd",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/libcosim/demo/SystemStructure.ssd",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/libcosim/LICENSE",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/libcosim/linear_transformation/initial_values.ssv",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/libcosim/linear_transformation/initial_values2.ssv",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/libcosim/linear_transformation/SystemStructure.ssd",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/pyssp_standard/embrace/resources/ECS_HW.ssm",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/pyssp_standard/embrace/resources/RAPID_Systems_2020-12-07_Test_1_ssv.ssv",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/pyssp_standard/embrace/resources/RAPID_Systems_2021-03-29_Test_1.ssv",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/pyssp_standard/embrace/SystemStructure.ssd",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/pyssp_standard/LICENSE",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/README.md",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/reference_fmus/BouncingBall_out.csv",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/reference_fmus/LICENSE",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/reference_fmus/Stair_out.csv",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/reference_fmus/VanDerPol_out.csv",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/ssp4sim/embrace_scen/resources/init_values.ssm",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/ssp4sim/embrace_scen/resources/init_values.ssv",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/ssp4sim/embrace_scen/SystemStructure.ssd",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/ssp4sim/LICENSE",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/ssp4sim/references/SystemStructure_short.ssd",
+            "runtime-resources/modules/nflow_ssp/tests/corpus/ssp4sim/references/SystemStructure.ssd",
+            "runtime-resources/modules/nflow_ssp/tests/crossvalidation/nflow_xval_export.m",
+            "runtime-resources/modules/nflow_ssp/tests/crossvalidation/README.md",
+            "runtime-resources/modules/nflow_ssp/tests/crossvalidation/xval_compare.py",
+            "runtime-resources/modules/nflow_ssp/tests/crossvalidation/xval_fmi3.py",
+            "runtime-resources/modules/nflow_ssp/tests/crossvalidation/xval_fmpy.py",
+            "runtime-resources/modules/nflow_ssp/tests/data/v2_lossy.ssd",
+            "runtime-resources/modules/nflow_ssp/tests/data/v2_mappable.ssd",
+            "runtime-resources/modules/nflow_ssp/tests/fixtures/calcparam/modelDescription.xml",
+            "runtime-resources/modules/nflow_ssp/tests/fixtures/calcparam/sources/calc.c",
+            "runtime-resources/modules/nflow_ssp/tests/test_ssp_crossvalidation.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_ssp_info.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_ssp_ssv.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspexport_fmu.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspexport_interop.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspexport_metadata.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspexport_native.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspexport.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspimport_audit.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspimport_calcparam.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspimport_dictionary.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspimport_fmu.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspimport_fmubuild.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspimport_modelica.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspimport_reference_fmus.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspimport_variants.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspimport.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspread.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspvalidate.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspwrite_roundtrip.m",
+            "runtime-resources/modules/nflow_ssp/tests/test_sspwrite_versions.m"
+          ],
+          "bytes": 626094
         }
       }
     },
@@ -6532,6 +6696,7 @@
             "runtime-resources/modules/data_analysis/tests/test_movstd.m",
             "runtime-resources/modules/data_analysis/tests/test_movsum.m",
             "runtime-resources/modules/data_analysis/tests/test_movvar.m",
+            "runtime-resources/modules/data_analysis/tests/test_normalize_single_class.m",
             "runtime-resources/modules/data_analysis/tests/test_normalize.m",
             "runtime-resources/modules/data_analysis/tests/test_numunique.m",
             "runtime-resources/modules/data_analysis/tests/test_paddata.m",
@@ -6544,6 +6709,7 @@
             "runtime-resources/modules/data_analysis/tests/test_setops_arrays.m",
             "runtime-resources/modules/data_analysis/tests/test_setops_exact_equality.m",
             "runtime-resources/modules/data_analysis/tests/test_setxor.m",
+            "runtime-resources/modules/data_analysis/tests/test_single_accumulation_others.m",
             "runtime-resources/modules/data_analysis/tests/test_smoothdata.m",
             "runtime-resources/modules/data_analysis/tests/test_sort_cell.m",
             "runtime-resources/modules/data_analysis/tests/test_sort_complex.m",
@@ -6563,6 +6729,7 @@
             "runtime-resources/modules/data_analysis/tests/test_splitapply.m",
             "runtime-resources/modules/data_analysis/tests/test_standardizeMissing.m",
             "runtime-resources/modules/data_analysis/tests/test_subspace.m",
+            "runtime-resources/modules/data_analysis/tests/test_sum_cumsum_single_accumulation.m",
             "runtime-resources/modules/data_analysis/tests/test_sum_fixes.m",
             "runtime-resources/modules/data_analysis/tests/test_sum_native_integer_lanes.m",
             "runtime-resources/modules/data_analysis/tests/test_sum_prod_cum_empty.m",
@@ -6585,7 +6752,7 @@
             "runtime-resources/modules/data_analysis/tests/test_unique.m",
             "runtime-resources/modules/data_analysis/tests/test_uniquetol.m"
           ],
-          "bytes": 416277
+          "bytes": 430347
         },
         "examples": {
           "file": "runtime-resources/bundles/data_analysis-examples.nlpack",
@@ -7020,7 +7187,7 @@
             "runtime-resources/modules/ode_solvers/tests/test_odextend.m",
             "runtime-resources/modules/ode_solvers/tests/test_rigid_triple_pendulum.m"
           ],
-          "bytes": 251128
+          "bytes": 251538
         },
         "examples": {
           "file": "runtime-resources/bundles/ode_solvers-examples.nlpack",
@@ -7502,6 +7669,7 @@
             "runtime-resources/modules/statistics/tests/test_signrank.m",
             "runtime-resources/modules/statistics/tests/test_signtest.m",
             "runtime-resources/modules/statistics/tests/test_silhouette.m",
+            "runtime-resources/modules/statistics/tests/test_single_class_preserved.m",
             "runtime-resources/modules/statistics/tests/test_skewness.m",
             "runtime-resources/modules/statistics/tests/test_spectralcluster.m",
             "runtime-resources/modules/statistics/tests/test_squareform.m",
@@ -7539,6 +7707,7 @@
             "runtime-resources/modules/statistics/tests/test_var_mean_output.m",
             "runtime-resources/modules/statistics/tests/test_var_std_integer.m",
             "runtime-resources/modules/statistics/tests/test_var_std_options.m",
+            "runtime-resources/modules/statistics/tests/test_var_std_single_accumulation.m",
             "runtime-resources/modules/statistics/tests/test_var_weighted.m",
             "runtime-resources/modules/statistics/tests/test_var.m",
             "runtime-resources/modules/statistics/tests/test_vartest.m",
@@ -7554,7 +7723,7 @@
             "runtime-resources/modules/statistics/tests/test_zscore.m",
             "runtime-resources/modules/statistics/tests/test_ztest.m"
           ],
-          "bytes": 1037840
+          "bytes": 1046527
         },
         "examples": {
           "file": "runtime-resources/bundles/statistics-examples.nlpack",
@@ -7712,7 +7881,7 @@
             "runtime-resources/modules/image_processing/tests/test_worldToIntrinsic.m",
             "runtime-resources/modules/image_processing/tests/test_worldToSubscript.m"
           ],
-          "bytes": 348572
+          "bytes": 348480
         },
         "examples": {
           "file": "runtime-resources/bundles/image_processing-examples.nlpack",
@@ -7821,6 +7990,7 @@
             "runtime-resources/modules/fftw/tests/bench_fft.m",
             "runtime-resources/modules/fftw/tests/bug_fft_ifft_audit.m",
             "runtime-resources/modules/fftw/tests/test_fft_compression.m",
+            "runtime-resources/modules/fftw/tests/test_fft_gateway_reload.m",
             "runtime-resources/modules/fftw/tests/test_fft.m",
             "runtime-resources/modules/fftw/tests/test_fft2.m",
             "runtime-resources/modules/fftw/tests/test_fftn.m",
@@ -7834,7 +8004,7 @@
             "runtime-resources/modules/fftw/tests/test_ifftshift.m",
             "runtime-resources/modules/fftw/tests/test_two_dimensional_fft.m"
           ],
-          "bytes": 21022
+          "bytes": 22563
         },
         "examples": {
           "file": "runtime-resources/bundles/fftw-examples.nlpack",
@@ -7990,6 +8160,7 @@
             "runtime-resources/modules/signal_processing/tests/test_windows_compat_errors.m",
             "runtime-resources/modules/signal_processing/tests/test_windows_limits.m",
             "runtime-resources/modules/signal_processing/tests/test_xcorr_matrix.m",
+            "runtime-resources/modules/signal_processing/tests/test_xcorr_single_class.m",
             "runtime-resources/modules/signal_processing/tests/test_xcorr_vector.m",
             "runtime-resources/modules/signal_processing/tests/test_xcorr2.m",
             "runtime-resources/modules/signal_processing/tests/test_xcov_matrix.m",
@@ -7997,7 +8168,7 @@
             "runtime-resources/modules/signal_processing/tests/test_zp2sos.m",
             "runtime-resources/modules/signal_processing/tests/test_zp2tf.m"
           ],
-          "bytes": 201731
+          "bytes": 203734
         },
         "examples": {
           "file": "runtime-resources/bundles/signal_processing-examples.nlpack",
@@ -8149,7 +8320,7 @@
             "runtime-resources/modules/hdf5/tests/test_whonh5.m",
             "runtime-resources/modules/hdf5/tests/test_whosnh5.m"
           ],
-          "bytes": 740759
+          "bytes": 740589
         },
         "examples": {
           "file": "runtime-resources/bundles/hdf5-examples.nlpack",
@@ -8432,7 +8603,7 @@
             "runtime-resources/modules/matio/tests/test_whomat.m",
             "runtime-resources/modules/matio/tests/test_whosmat.m"
           ],
-          "bytes": 127602
+          "bytes": 127431
         },
         "examples": {
           "file": "runtime-resources/bundles/matio-examples.nlpack",
@@ -8595,7 +8766,7 @@
             "runtime-resources/modules/help_tools/tests/xml_nested_no_chapter/broken/orphan.xml",
             "runtime-resources/modules/help_tools/tests/xml_nested_no_chapter/chapter.xml"
           ],
-          "bytes": 102330
+          "bytes": 101179
         },
         "help": {
           "file": "runtime-resources/bundles/help_tools-help.nlpack",
@@ -8603,7 +8774,7 @@
             "runtime-resources/modules/help_tools/help/nelson_help_en_US.json",
             "runtime-resources/modules/help_tools/help/nelson_help_fr_FR.json"
           ],
-          "bytes": 7096371
+          "bytes": 7543583
         },
         "archives": [
           {
@@ -8835,14 +9006,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.engine.help.en_US.nhz"
             ],
-            "bytes": 49212
+            "bytes": 49349
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.engine.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.engine.help.fr_FR.nhz"
             ],
-            "bytes": 50072
+            "bytes": 50201
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.error_manager.help.en_US.nhz.nlpack",
@@ -8961,42 +9132,42 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.graphics_io.help.en_US.nhz"
             ],
-            "bytes": 397354
+            "bytes": 397096
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics_io.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.graphics_io.help.fr_FR.nhz"
             ],
-            "bytes": 398159
+            "bytes": 397853
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.graphics.help.en_US.nhz"
             ],
-            "bytes": 26754053
+            "bytes": 26714645
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.graphics.help.fr_FR.nhz"
             ],
-            "bytes": 26788960
+            "bytes": 26749199
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.handle.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.handle.help.en_US.nhz"
             ],
-            "bytes": 105600
+            "bytes": 105637
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.handle.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.handle.help.fr_FR.nhz"
             ],
-            "bytes": 108995
+            "bytes": 109037
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.hdf5.help.en_US.nhz.nlpack",
@@ -9017,14 +9188,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.help_tools.help.en_US.nhz"
             ],
-            "bytes": 106665
+            "bytes": 106500
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.help_tools.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.help_tools.help.fr_FR.nhz"
             ],
-            "bytes": 108989
+            "bytes": 108802
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.history_manager.help.en_US.nhz.nlpack",
@@ -9115,14 +9286,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.linear_algebra.help.en_US.nhz"
             ],
-            "bytes": 181580
+            "bytes": 183254
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.linear_algebra.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.linear_algebra.help.fr_FR.nhz"
             ],
-            "bytes": 187314
+            "bytes": 189142
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.localization.help.en_US.nhz.nlpack",
@@ -9157,14 +9328,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.en_US.nhz"
             ],
-            "bytes": 931108
+            "bytes": 938673
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz"
             ],
-            "bytes": 963046
+            "bytes": 970961
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.matio.help.en_US.nhz.nlpack",
@@ -9227,56 +9398,70 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_blocks.help.en_US.nhz"
             ],
-            "bytes": 1480619
+            "bytes": 1660329
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_blocks.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_blocks.help.fr_FR.nhz"
             ],
-            "bytes": 1516243
+            "bytes": 1700779
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_engine.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_engine.help.en_US.nhz"
             ],
-            "bytes": 107348
+            "bytes": 132138
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_engine.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_engine.help.fr_FR.nhz"
             ],
-            "bytes": 110687
+            "bytes": 137055
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_fmi.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_fmi.help.en_US.nhz"
             ],
-            "bytes": 51215
+            "bytes": 54545
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_fmi.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_fmi.help.fr_FR.nhz"
             ],
-            "bytes": 52764
+            "bytes": 56245
+          },
+          {
+            "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_ssp.help.en_US.nhz.nlpack",
+            "files": [
+              "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_ssp.help.en_US.nhz"
+            ],
+            "bytes": 59864
+          },
+          {
+            "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_ssp.help.fr_FR.nhz.nlpack",
+            "files": [
+              "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_ssp.help.fr_FR.nhz"
+            ],
+            "bytes": 61612
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.notebook.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.notebook.help.en_US.nhz"
             ],
-            "bytes": 187953
+            "bytes": 188443
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.notebook.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.notebook.help.fr_FR.nhz"
             ],
-            "bytes": 188932
+            "bytes": 189512
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.ode_solvers.help.en_US.nhz.nlpack",
@@ -9381,14 +9566,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.preferences.help.en_US.nhz"
             ],
-            "bytes": 48056
+            "bytes": 48072
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.preferences.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.preferences.help.fr_FR.nhz"
             ],
-            "bytes": 49213
+            "bytes": 49230
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.profiler.help.en_US.nhz.nlpack",
@@ -9479,14 +9664,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.special_functions.help.en_US.nhz"
             ],
-            "bytes": 188712
+            "bytes": 188957
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.special_functions.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.special_functions.help.fr_FR.nhz"
             ],
-            "bytes": 189989
+            "bytes": 190259
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.spreadsheet.help.en_US.nhz.nlpack",
@@ -9577,28 +9762,28 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.text_editor.help.en_US.nhz"
             ],
-            "bytes": 187810
+            "bytes": 187825
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.text_editor.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.text_editor.help.fr_FR.nhz"
             ],
-            "bytes": 188520
+            "bytes": 188535
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.time.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.time.help.en_US.nhz"
             ],
-            "bytes": 369295
+            "bytes": 369178
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.time.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.time.help.fr_FR.nhz"
             ],
-            "bytes": 379924
+            "bytes": 379784
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.trigonometric_functions.help.en_US.nhz.nlpack",
@@ -9796,7 +9981,7 @@
             "runtime-resources/modules/spreadsheet/tests/writematrix_5.csv",
             "runtime-resources/modules/spreadsheet/tests/writematrix_6.csv"
           ],
-          "bytes": 184175
+          "bytes": 184413
         },
         "examples": {
           "file": "runtime-resources/bundles/spreadsheet-examples.nlpack",
@@ -9882,7 +10067,7 @@
             "runtime-resources/modules/audio/tests/test_synth_piano_gui.m",
             "runtime-resources/modules/audio/tests/test_synth_piano_i18n.m"
           ],
-          "bytes": 5195486
+          "bytes": 5195413
         },
         "examples": {
           "file": "runtime-resources/bundles/audio-examples.nlpack",
@@ -10069,7 +10254,7 @@
             "runtime-resources/modules/ai/tests/test_mcpserver.m",
             "runtime-resources/modules/ai/tests/test_parsetoolcall.m"
           ],
-          "bytes": 159372
+          "bytes": 159656
         },
         "examples": {
           "file": "runtime-resources/bundles/ai-examples.nlpack",
@@ -10363,9 +10548,10 @@
             "runtime-resources/modules/main/tests/test_nelsonc_structured.ps1",
             "runtime-resources/modules/main/tests/test_nelsonc_version.ps1",
             "runtime-resources/modules/main/tests/test_nelsonc_windowed.ps1",
-            "runtime-resources/modules/main/tests/test_nelsonc.ps1"
+            "runtime-resources/modules/main/tests/test_nelsonc.ps1",
+            "runtime-resources/modules/main/tests/test_qt_runtime_copy.ps1"
           ],
-          "bytes": 216727
+          "bytes": 220950
         }
       }
     },
@@ -10404,23 +10590,23 @@
             "runtime-resources/modules/nflow_gui/tests/b2b/tests/simulation-controls.spec.ts",
             "runtime-resources/modules/nflow_gui/tests/b2b/tests/smoke.spec.ts",
             "runtime-resources/modules/nflow_gui/tests/b2b/tests/wire-drag.spec.ts",
-            "runtime-resources/modules/nflow_gui/tests/continous/test_delay.nflow",
             "runtime-resources/modules/nflow_gui/tests/continous/test_derivative.nflow",
             "runtime-resources/modules/nflow_gui/tests/continous/test_hpf.nflow",
             "runtime-resources/modules/nflow_gui/tests/continous/test_integrator.nflow",
             "runtime-resources/modules/nflow_gui/tests/continous/test_lpf.nflow",
-            "runtime-resources/modules/nflow_gui/tests/continous/test_pid.nflow",
+            "runtime-resources/modules/nflow_gui/tests/continous/test_PID1dof.nflow",
             "runtime-resources/modules/nflow_gui/tests/continous/test_stateSpace.nflow",
-            "runtime-resources/modules/nflow_gui/tests/continous/test_tf.nflow",
+            "runtime-resources/modules/nflow_gui/tests/continous/test_TransferFcn.nflow",
+            "runtime-resources/modules/nflow_gui/tests/continous/test_TransportDelay.nflow",
             "runtime-resources/modules/nflow_gui/tests/cpp/background_worker_pool_tests.cpp",
             "runtime-resources/modules/nflow_gui/tests/cpp/CMakeLists.txt",
             "runtime-resources/modules/nflow_gui/tests/dashboard/dashboard-gallery.nflow",
             "runtime-resources/modules/nflow_gui/tests/dashboard/dashboard-runtime.nflow",
-            "runtime-resources/modules/nflow_gui/tests/discret/test_ddelay.nflow",
-            "runtime-resources/modules/nflow_gui/tests/discret/test_dstateSpace.nflow",
-            "runtime-resources/modules/nflow_gui/tests/discret/test_dtf.nflow",
+            "runtime-resources/modules/nflow_gui/tests/discret/test_Delay.nflow",
+            "runtime-resources/modules/nflow_gui/tests/discret/test_DiscreteStateSpace.nflow",
+            "runtime-resources/modules/nflow_gui/tests/discret/test_DiscreteTransferFcn.nflow",
             "runtime-resources/modules/nflow_gui/tests/discret/test_foh.nflow",
-            "runtime-resources/modules/nflow_gui/tests/discret/test_zoh.nflow",
+            "runtime-resources/modules/nflow_gui/tests/discret/test_ZeroOrderHold.nflow",
             "runtime-resources/modules/nflow_gui/tests/e2e/fixtures/external-ports.nblock",
             "runtime-resources/modules/nflow_gui/tests/e2e/fixtures/simple-diagram.nflow",
             "runtime-resources/modules/nflow_gui/tests/e2e/fixtures/subsystem-empty.nflow",
@@ -10504,107 +10690,107 @@
             "runtime-resources/modules/nflow_gui/tests/invalid/algebraic_loop.nflow",
             "runtime-resources/modules/nflow_gui/tests/invalid/README.md",
             "runtime-resources/modules/nflow_gui/tests/invalid/unconnected_input.nflow",
-            "runtime-resources/modules/nflow_gui/tests/logic/golden/test_and.c",
-            "runtime-resources/modules/nflow_gui/tests/logic/golden/test_not.c",
-            "runtime-resources/modules/nflow_gui/tests/logic/golden/test_or.c",
-            "runtime-resources/modules/nflow_gui/tests/logic/golden/test_xor.c",
-            "runtime-resources/modules/nflow_gui/tests/logic/test_and.nflow",
-            "runtime-resources/modules/nflow_gui/tests/logic/test_not.nflow",
-            "runtime-resources/modules/nflow_gui/tests/logic/test_or.nflow",
-            "runtime-resources/modules/nflow_gui/tests/logic/test_xor.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_abs.c",
+            "runtime-resources/modules/nflow_gui/tests/logic/golden/test_Logic_AND.c",
+            "runtime-resources/modules/nflow_gui/tests/logic/golden/test_Logic_NOT.c",
+            "runtime-resources/modules/nflow_gui/tests/logic/golden/test_Logic_OR.c",
+            "runtime-resources/modules/nflow_gui/tests/logic/golden/test_Logic_XOR.c",
+            "runtime-resources/modules/nflow_gui/tests/logic/test_Logic_AND.nflow",
+            "runtime-resources/modules/nflow_gui/tests/logic/test_Logic_NOT.nflow",
+            "runtime-resources/modules/nflow_gui/tests/logic/test_Logic_OR.nflow",
+            "runtime-resources/modules/nflow_gui/tests/logic/test_Logic_XOR.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Abs.c",
             "runtime-resources/modules/nflow_gui/tests/math/golden/test_crossProduct.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_directLookup.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_dotProduct.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_gain.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_lookup1D.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_lookup2D.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_lookupND.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_mathFunction_mod.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_mathFunction_pow.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_mathFunction.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_max.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_min.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_mult.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_productOfElements.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_roundingFunction.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_sign.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_sqrt.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_sum.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_sumElements.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_trigFunction_atan2.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_trigFunction_sincos.c",
-            "runtime-resources/modules/nflow_gui/tests/math/golden/test_trigFunction.c",
-            "runtime-resources/modules/nflow_gui/tests/math/test_abs.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_DotProduct.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Gain.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Lookup_1D.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Lookup_2D.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Lookup_3D.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_LookupNDDirect.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Math_mod.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Math_pow.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Math.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_MinMax_max.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_MinMax_min.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Product_reduce.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Product.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Rounding.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Signum.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Sqrt.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Sum_reduce.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Sum.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Trigonometry_atan2.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Trigonometry_sincos.c",
+            "runtime-resources/modules/nflow_gui/tests/math/golden/test_Trigonometry.c",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Abs.nflow",
             "runtime-resources/modules/nflow_gui/tests/math/test_crossProduct.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_directLookup.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_dotProduct.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_gain.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_lookup1D.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_lookup2D.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_lookupND.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_mathFunction_mod.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_mathFunction_pow.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_mathFunction.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_max.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_min.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_mult.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_productOfElements.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_roundingFunction.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_sign.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_sqrt.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_sum.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_sumElements.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_trigFunction_atan2.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_trigFunction_sincos.nflow",
-            "runtime-resources/modules/nflow_gui/tests/math/test_trigFunction.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_DotProduct.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Gain.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Lookup_1D.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Lookup_2D.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Lookup_3D.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_LookupNDDirect.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Math_mod.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Math_pow.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Math.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_MinMax_max.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_MinMax_min.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Product_reduce.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Product.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Rounding.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Signum.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Sqrt.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Sum_reduce.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Sum.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Trigonometry_atan2.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Trigonometry_sincos.nflow",
+            "runtime-resources/modules/nflow_gui/tests/math/test_Trigonometry.nflow",
             "runtime-resources/modules/nflow_gui/tests/non-linear/golden/test_backslash.c",
-            "runtime-resources/modules/nflow_gui/tests/non-linear/golden/test_rate.c",
-            "runtime-resources/modules/nflow_gui/tests/non-linear/golden/test_saturation.c",
+            "runtime-resources/modules/nflow_gui/tests/non-linear/golden/test_RateLimiter.c",
+            "runtime-resources/modules/nflow_gui/tests/non-linear/golden/test_Saturate.c",
             "runtime-resources/modules/nflow_gui/tests/non-linear/test_backslash.nflow",
-            "runtime-resources/modules/nflow_gui/tests/non-linear/test_rate.nflow",
-            "runtime-resources/modules/nflow_gui/tests/non-linear/test_saturation.nflow",
-            "runtime-resources/modules/nflow_gui/tests/sinks/golden/test_fileSink.c",
-            "runtime-resources/modules/nflow_gui/tests/sinks/golden/test_labelSink.c",
+            "runtime-resources/modules/nflow_gui/tests/non-linear/test_RateLimiter.nflow",
+            "runtime-resources/modules/nflow_gui/tests/non-linear/test_Saturate.nflow",
+            "runtime-resources/modules/nflow_gui/tests/sinks/golden/test_Goto.c",
+            "runtime-resources/modules/nflow_gui/tests/sinks/golden/test_ToFile.c",
             "runtime-resources/modules/nflow_gui/tests/sinks/golden/test_xyScope.c",
             "runtime-resources/modules/nflow_gui/tests/sinks/test_display.nflow",
-            "runtime-resources/modules/nflow_gui/tests/sinks/test_fileSink.nflow",
-            "runtime-resources/modules/nflow_gui/tests/sinks/test_labelSink.nflow",
+            "runtime-resources/modules/nflow_gui/tests/sinks/test_Goto.nflow",
+            "runtime-resources/modules/nflow_gui/tests/sinks/test_ToFile.nflow",
             "runtime-resources/modules/nflow_gui/tests/sinks/test_toggle.nflow",
             "runtime-resources/modules/nflow_gui/tests/sinks/test_xyScope.nflow",
             "runtime-resources/modules/nflow_gui/tests/source/golden/test_chirp.c",
-            "runtime-resources/modules/nflow_gui/tests/source/golden/test_constant.c",
-            "runtime-resources/modules/nflow_gui/tests/source/golden/test_fileSource.c",
+            "runtime-resources/modules/nflow_gui/tests/source/golden/test_Constant.c",
+            "runtime-resources/modules/nflow_gui/tests/source/golden/test_From.c",
+            "runtime-resources/modules/nflow_gui/tests/source/golden/test_FromFile.c",
             "runtime-resources/modules/nflow_gui/tests/source/golden/test_impulse.c",
-            "runtime-resources/modules/nflow_gui/tests/source/golden/test_labelSource.c",
-            "runtime-resources/modules/nflow_gui/tests/source/golden/test_noise.c",
-            "runtime-resources/modules/nflow_gui/tests/source/golden/test_ramp.c",
-            "runtime-resources/modules/nflow_gui/tests/source/golden/test_sine.c",
-            "runtime-resources/modules/nflow_gui/tests/source/golden/test_step.c",
+            "runtime-resources/modules/nflow_gui/tests/source/golden/test_Ramp.c",
+            "runtime-resources/modules/nflow_gui/tests/source/golden/test_Sin.c",
+            "runtime-resources/modules/nflow_gui/tests/source/golden/test_Step.c",
+            "runtime-resources/modules/nflow_gui/tests/source/golden/test_UniformRandomNumber.c",
             "runtime-resources/modules/nflow_gui/tests/source/test_chirp.nflow",
-            "runtime-resources/modules/nflow_gui/tests/source/test_constant.nflow",
-            "runtime-resources/modules/nflow_gui/tests/source/test_fileSource.nflow",
+            "runtime-resources/modules/nflow_gui/tests/source/test_Constant.nflow",
+            "runtime-resources/modules/nflow_gui/tests/source/test_From.nflow",
+            "runtime-resources/modules/nflow_gui/tests/source/test_FromFile.nflow",
             "runtime-resources/modules/nflow_gui/tests/source/test_impulse.nflow",
-            "runtime-resources/modules/nflow_gui/tests/source/test_labelSource.nflow",
-            "runtime-resources/modules/nflow_gui/tests/source/test_noise.nflow",
-            "runtime-resources/modules/nflow_gui/tests/source/test_ramp.nflow",
-            "runtime-resources/modules/nflow_gui/tests/source/test_sine.nflow",
-            "runtime-resources/modules/nflow_gui/tests/source/test_step.nflow",
+            "runtime-resources/modules/nflow_gui/tests/source/test_Ramp.nflow",
+            "runtime-resources/modules/nflow_gui/tests/source/test_Sin.nflow",
+            "runtime-resources/modules/nflow_gui/tests/source/test_Step.nflow",
+            "runtime-resources/modules/nflow_gui/tests/source/test_UniformRandomNumber.nflow",
             "runtime-resources/modules/nflow_gui/tests/test_nflow_cumprod_build.m",
             "runtime-resources/modules/nflow_gui/tests/test_nflow_examples_catalog.m",
             "runtime-resources/modules/nflow_gui/tests/test_nflow_modelica_info.m",
             "runtime-resources/modules/nflow_gui/tests/test_open_system_ssp.m",
-            "runtime-resources/modules/nflow_gui/tests/userdefined/golden/test_expression.c",
-            "runtime-resources/modules/nflow_gui/tests/userdefined/test_expression.nflow",
-            "runtime-resources/modules/nflow_gui/tests/utility/golden/test_multiportSwitch.c",
-            "runtime-resources/modules/nflow_gui/tests/utility/golden/test_switch.c",
-            "runtime-resources/modules/nflow_gui/tests/utility/test_multiportSwitch.nflow",
+            "runtime-resources/modules/nflow_gui/tests/userdefined/golden/test_Fcn.c",
+            "runtime-resources/modules/nflow_gui/tests/userdefined/test_Fcn.nflow",
+            "runtime-resources/modules/nflow_gui/tests/utility/golden/test_MultiPortSwitch.c",
+            "runtime-resources/modules/nflow_gui/tests/utility/golden/test_Switch.c",
+            "runtime-resources/modules/nflow_gui/tests/utility/test_MultiPortSwitch.nflow",
             "runtime-resources/modules/nflow_gui/tests/utility/test_mux_demux.nflow",
-            "runtime-resources/modules/nflow_gui/tests/utility/test_switch.nflow",
+            "runtime-resources/modules/nflow_gui/tests/utility/test_Switch.nflow",
             "runtime-resources/modules/nflow_gui/tests/wasm/fmu.spec.ts",
             "runtime-resources/modules/nflow_gui/tests/wasm/playwright.config.ts"
           ],
-          "bytes": 680580
+          "bytes": 681994
         }
       }
     }

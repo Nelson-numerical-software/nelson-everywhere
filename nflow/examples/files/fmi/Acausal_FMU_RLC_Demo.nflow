@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-09-16",
@@ -104,7 +104,7 @@
     },
     {
       "id": "scSrc",
-      "type": "scope",
+      "type": "Scope",
       "params": {
         "TMin": "",
         "TMax": "",
@@ -120,7 +120,7 @@
     },
     {
       "id": "scOut",
-      "type": "scope",
+      "type": "Scope",
       "params": {
         "TMin": "",
         "TMax": "",
@@ -136,7 +136,7 @@
     },
     {
       "id": "tw",
-      "type": "toWorkspace",
+      "type": "ToWorkspace",
       "params": {
         "VariableName": "vc"
       },
@@ -148,7 +148,7 @@
     },
     {
       "id": "tw2",
-      "type": "toWorkspace",
+      "type": "ToWorkspace",
       "params": {
         "VariableName": "src"
       },
@@ -196,7 +196,7 @@
   "sampleTime": 0.05,
   "autoRoute": true,
   "locked": false,
-  "variables": {},
+  "variables": "",
   "physicalWires": [
     {
       "pins": [

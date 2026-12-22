@@ -54,6 +54,7 @@
     "nflow_blocks",
     "nflow_engine",
     "nflow_fmi",
+    "nflow_ssp",
     "notebook",
     "ode_solvers",
     "operators",
@@ -119,6 +120,7 @@
     "statistics",
     "virtual-filesystem",
     "web",
+    "web_gui",
     "worker",
     "xml"
   ],

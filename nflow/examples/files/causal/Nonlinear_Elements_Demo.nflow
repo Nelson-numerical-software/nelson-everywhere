@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "createdBy": "Allan CORNET",
@@ -13,19 +13,19 @@
   "blocks": [
     {
       "id": "s1",
-      "type": "sine",
+      "type": "Sin",
       "x": 80,
       "y": 180,
       "rotation": 0,
       "params": {
         "Amplitude": 1.5,
-        "Frequency": 0.25,
+        "Frequency": "2*pi*0.25",
         "Phase": 0
       }
     },
     {
       "id": "sa",
-      "type": "saturation",
+      "type": "Saturate",
       "x": 360,
       "y": 300,
       "rotation": 0,
@@ -36,7 +36,7 @@
     },
     {
       "id": "dz",
-      "type": "deadZone",
+      "type": "DeadZone",
       "x": 360,
       "y": 440,
       "rotation": 0,
@@ -47,7 +47,7 @@
     },
     {
       "id": "sc",
-      "type": "scope",
+      "type": "Scope",
       "x": 640,
       "y": 300,
       "rotation": 0,

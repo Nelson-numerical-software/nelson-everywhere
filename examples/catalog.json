@@ -1008,7 +1008,7 @@
             "interactive"
           ],
           "requirements": [
-            "gui"
+            "web_gui"
           ],
           "file": "/modules/graphics/examples/uihtml_unit_converter.m"
         },
@@ -1023,7 +1023,7 @@
             "animation"
           ],
           "requirements": [
-            "gui"
+            "web_gui"
           ],
           "file": "/modules/graphics/examples/uihtml_wave_packet.m"
         },
@@ -1424,7 +1424,7 @@
             "visualization"
           ],
           "requirements": [
-            "gui"
+            "web_gui"
           ],
           "command": "edit([modulepath('notebook'), '/examples/notebook_showcase.nlx'])"
         },
@@ -1438,9 +1438,23 @@
             "signal"
           ],
           "requirements": [
-            "gui"
+            "web_gui"
           ],
           "command": "edit([modulepath('notebook'), '/examples/interactive_signals.nlx'])"
+        },
+        {
+          "title": "Interactive controls",
+          "description": "A ready-made .nlx document with one section per kind of control - slider, number field, range slider, drop-down, check box, state button, text field, color picker, date picker, file browser, variable selector and run button. Opens in the Notebook editor.",
+          "kind": "command",
+          "tags": [
+            "notebook",
+            "nlx",
+            "visualization"
+          ],
+          "requirements": [
+            "web_gui"
+          ],
+          "command": "edit([modulepath('notebook'), '/examples/notebook_controls.nlx'])"
         }
       ]
     },

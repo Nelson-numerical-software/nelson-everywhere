@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-11-14",
@@ -12,7 +12,7 @@
   "blocks": [
     {
       "id": "pwm",
-      "type": "pulse",
+      "type": "DiscretePulseGenerator",
       "params": {
         "Amplitude": 1,
         "Period": 0.0001,
@@ -115,7 +115,7 @@
     },
     {
       "id": "tw",
-      "type": "toWorkspace",
+      "type": "ToWorkspace",
       "params": {
         "VariableName": "vout"
       },
@@ -127,7 +127,7 @@
     },
     {
       "id": "sc",
-      "type": "scope",
+      "type": "Scope",
       "params": {
         "TMin": "",
         "TMax": "",

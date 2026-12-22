@@ -1363,6 +1363,24 @@
           "blockCount": 0
         },
         {
+          "title": "Ssp2 Reference Fmus",
+          "description": "Import an SSP 2.0 system structure description and simulate it.",
+          "kind": "script",
+          "file": "nflow-example:/fmi/ssp2_reference_fmus.m",
+          "tags": [],
+          "requirements": [],
+          "blockCount": 0
+        },
+        {
+          "title": "Ssp2 Signal Conditioning",
+          "description": "Import an SSP 2.0 description whose connections convert their signals.",
+          "kind": "script",
+          "file": "nflow-example:/fmi/ssp2_signal_conditioning.m",
+          "tags": [],
+          "requirements": [],
+          "blockCount": 0
+        },
+        {
           "title": "StateSpace FMU",
           "description": "StateSpace reference FMU (FMI 3.0 Co-Simulation) demo.",
           "kind": "model",

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Modelica Association Project FMI",
     "created": "2026-10-17",
@@ -12,32 +12,31 @@
   "blocks": [
     {
       "id": "a",
-      "type": "constant",
-      "name": "input_a = 2",
+      "type": "Constant",
       "x": 120,
       "y": 180,
       "inputs": 0,
       "outputs": 1,
       "params": {
-        "Value": 2
+        "Value": 2,
+        "name": "input_a = 2"
       }
     },
     {
       "id": "b",
-      "type": "constant",
-      "name": "input_b = 3",
+      "type": "Constant",
       "x": 120,
       "y": 340,
       "inputs": 0,
       "outputs": 1,
       "params": {
-        "Value": 3
+        "Value": 3,
+        "name": "input_b = 3"
       }
     },
     {
       "id": "fmu",
       "type": "fmu",
-      "name": "Adder (Rust, Wasm)",
       "x": 380,
       "y": 260,
       "inputs": 2,
@@ -66,25 +65,24 @@
         ],
         "outputWidths": [
           1
-        ]
+        ],
+        "name": "Adder (Rust, Wasm)"
       }
     },
     {
       "id": "scope",
-      "type": "scope",
-      "name": "sum = 5",
+      "type": "Scope",
       "x": 650,
       "y": 200,
       "inputs": 1,
       "outputs": 0,
-      "width": 300,
-      "height": 200,
       "params": {
         "width": 300,
         "height": 200,
         "YMin": 0,
         "YMax": 6,
-        "ShowTickLabels": true
+        "ShowTickLabels": true,
+        "name": "sum = 5"
       }
     }
   ],
@@ -108,8 +106,8 @@
       "toIndex": 0
     }
   ],
-  "variables": {},
-  "runtime": "5",
+  "variables": "",
+  "runtime": 5,
   "sampleTime": 0.1,
   "solver": "discrete",
   "autoRoute": true,

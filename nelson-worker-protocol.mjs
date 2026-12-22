@@ -88,6 +88,7 @@ const REQUEST_TYPES = new Set([
   "directory.list",
   "file.write",
   "file.writeBatch",
+  "dialog.reply",
   "init",
   "input.reply",
   "nflow.simulate",
@@ -216,6 +217,22 @@ export function validateWorkerRequest(request) {
         request.code,
         WORKER_LIMITS.maxSourceBytes,
         "Source code"
+      );
+      break;
+    case "dialog.reply":
+      if (!Number.isSafeInteger(request.dialogId) || request.dialogId < 1) {
+        throw new Error("Invalid WebAssembly dialog request id");
+      }
+      if (
+        request.reply !== null &&
+        (typeof request.reply !== "object" || Array.isArray(request.reply))
+      ) {
+        throw new Error("Invalid WebAssembly dialog reply");
+      }
+      assertStringByteLimit(
+        JSON.stringify(request.reply),
+        WORKER_LIMITS.maxSourceBytes,
+        "Dialog reply"
       );
       break;
     case "input.reply":
@@ -365,9 +382,15 @@ export function validateWorkerRequest(request) {
       if (
         !Number.isSafeInteger(request.handle) ||
         request.handle < 0 ||
-        !["press", "motion", "release"].includes(request.action) ||
+        !["press", "motion", "release", "scroll"].includes(request.action) ||
         !Number.isFinite(request.x) ||
-        !Number.isFinite(request.y)
+        !Number.isFinite(request.y) ||
+        (request.verticalScrollCount !== undefined &&
+          !Number.isFinite(request.verticalScrollCount)) ||
+        (request.horizontalScrollCount !== undefined &&
+          !Number.isFinite(request.horizontalScrollCount)) ||
+        (request.selectionType !== undefined &&
+          !["normal", "extend", "alt", "open"].includes(request.selectionType))
       ) {
         throw new Error("Invalid WebAssembly figure mouse event");
       }
@@ -499,16 +522,56 @@ export function validateWorkerRequest(request) {
   return request;
 }
 
-export function evaluationCodeWithFigures(code) {
+// The figure built-ins the worker calls. Nelson 2.1 keeps them in the
+// nelson.graphics.internal package; earlier engines name them __name__.
+export const FIGURE_BUILTIN_NAMES = Object.freeze({
+  displayList: "nelson.graphics.internal.webDisplayList",
+  figureList: "nelson.graphics.internal.webFigureList",
+  figureAction: "nelson.graphics.internal.webFigureAction",
+  figureSize: "nelson.graphics.internal.webFigureSize",
+  figurePan: "nelson.graphics.internal.webFigurePan",
+  figureClose: "nelson.graphics.internal.webFigureClose",
+  figureKeyEvent: "nelson.graphics.internal.webFigureKeyEvent",
+  figureMouseEvent: "nelson.graphics.internal.figureMouseEvent",
+  uicontrolAction: "nelson.graphics.internal.webUicontrolAction",
+  flushCallbacks: "nelson.graphics.internal.webFlushCallbacks",
+});
+
+export const LEGACY_FIGURE_BUILTIN_NAMES = Object.freeze({
+  displayList: "__web_display_list__",
+  figureList: "__web_figure_list__",
+  figureAction: "__web_figure_action__",
+  figureSize: "__web_figure_size__",
+  figurePan: "__web_figure_pan__",
+  figureClose: "__web_figure_close__",
+  figureKeyEvent: "__web_figure_key_event__",
+  figureMouseEvent: "__figure_mouse_event__",
+  uicontrolAction: "__web_uicontrol_action__",
+  flushCallbacks: "__web_flush_callbacks__",
+});
+
+// Run once by the worker: tells which of the two sets the engine has.
+export function figureBuiltinNamesProbe() {
+  const names = FIGURE_BUILTIN_NAMES;
+  return `if isbuiltin('${names.displayList}'), disp('${names.displayList}'); end`;
+}
+
+export function figureBuiltinNamesFrom(stdout) {
+  return String(stdout).includes(FIGURE_BUILTIN_NAMES.displayList)
+    ? FIGURE_BUILTIN_NAMES
+    : LEGACY_FIGURE_BUILTIN_NAMES;
+}
+
+export function evaluationCodeWithFigures(code, names = FIGURE_BUILTIN_NAMES) {
   return [
     String(code),
-    "if isbuiltin('__web_display_list__')",
-    "  if exist('__web_figure_list__', 'file')",
-    `    disp(['${FIGURE_LIST_BEGIN}', jsonencode(__web_figure_list__()), '${FIGURE_LIST_END}']);`,
+    `if isbuiltin('${names.displayList}')`,
+    `  if exist('${names.figureList}', 'file')`,
+    `    disp(['${FIGURE_LIST_BEGIN}', jsonencode(${names.figureList}()), '${FIGURE_LIST_END}']);`,
     "  end",
     "  nelsonWasmFigures = findall(0, 'Type', 'figure');",
     "  for nelsonWasmFigureIndex = 1:numel(nelsonWasmFigures)",
-    "    nelsonWasmDisplayList = __web_display_list__(nelsonWasmFigures(nelsonWasmFigureIndex));",
+    `    nelsonWasmDisplayList = ${names.displayList}(nelsonWasmFigures(nelsonWasmFigureIndex));`,
     "    if ~isempty(nelsonWasmDisplayList)",
     `      disp(['${FIGURE_BEGIN}', nelsonWasmDisplayList, '${FIGURE_END}']);`,
     "    end",

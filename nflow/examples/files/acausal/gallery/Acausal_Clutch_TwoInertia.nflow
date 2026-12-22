@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-09-28",
@@ -58,7 +58,7 @@
     },
     {
       "id": "tw1",
-      "type": "toWorkspace",
+      "type": "ToWorkspace",
       "inputs": 1,
       "outputs": 0,
       "x": 400,
@@ -73,7 +73,7 @@
     },
     {
       "id": "tw2",
-      "type": "toWorkspace",
+      "type": "ToWorkspace",
       "inputs": 1,
       "outputs": 0,
       "x": 400,
@@ -88,7 +88,7 @@
     },
     {
       "id": "sc",
-      "type": "scope",
+      "type": "Scope",
       "x": 400,
       "y": 190,
       "rotation": 0,

@@ -1,7 +1,7 @@
 // Copyright (c) 2016-present Allan CORNET (Nelson)
 // SPDX-License-Identifier: LGPL-3.0-or-later
-import { createPersistentNelsonRunner } from "./nelson-runtime.mjs?build=b2cd54f08d3a";
-import { createWorkspaceStore } from "./nelson-workspace-store.mjs?build=b2cd54f08d3a";
+import { createPersistentNelsonRunner } from "./nelson-runtime.mjs?build=7da890d03971";
+import { createWorkspaceStore } from "./nelson-workspace-store.mjs?build=7da890d03971";
 import {
   createTextOutputBatcher,
   createVisibleOutputFilter,
@@ -9,17 +9,20 @@ import {
   extractFigureFrames,
   extractUiActions,
   FIGURE_BEGIN,
+  FIGURE_BUILTIN_NAMES,
   FIGURE_END,
+  figureBuiltinNamesFrom,
+  figureBuiltinNamesProbe,
   nelsonCharacterExpression,
   validateRuntimeCapabilityManifest,
   validateWorkerRequest,
   versionedSiblingUrl,
-} from "./nelson-worker-protocol.mjs?build=b2cd54f08d3a";
+} from "./nelson-worker-protocol.mjs?build=7da890d03971";
 
 const PROTOCOL_VERSION = 1;
-import { createFmuRegistry } from "./nflow-fmu-runtime.mjs?build=b2cd54f08d3a";
-import { performSyncWebRequest } from "./nelson-web-request.mjs?build=b2cd54f08d3a";
-import { simulateNFlow } from "./nflow-worker.mjs?build=b2cd54f08d3a";
+import { createFmuRegistry } from "./nflow-fmu-runtime.mjs?build=7da890d03971";
+import { performSyncWebRequest } from "./nelson-web-request.mjs?build=7da890d03971";
+import { simulateNFlow } from "./nflow-worker.mjs?build=7da890d03971";
 const fmuRegistry = createFmuRegistry();
 const WORKSPACE_BEGIN = "__WORKSPACE_RESULT_BEGIN__";
 const WORKSPACE_END = "__WORKSPACE_RESULT_END__";
@@ -32,6 +35,8 @@ const FIGURE_ACTION_END = "__FIGURE_ACTION_RESULT_END__";
 const UIHTML_BEGIN = "__UIHTML_RESULT_BEGIN__";
 const UIHTML_END = "__UIHTML_RESULT_END__";
 let runner = null;
+// the names of the figure built-ins in this engine, set by initialize
+let figureNames = FIGURE_BUILTIN_NAMES;
 let timerPumpHandle = null;
 let timerPumpBusy = false;
 let nflowCancelSignal = null;
@@ -41,6 +46,10 @@ let nflowEventLastSeq = 0;
 let nflowCallbackLastSeq = 0;
 let nextInputRequestId = 1;
 const pendingInputRequests = new Map();
+let nextDialogRequestId = 1;
+const pendingDialogRequests = new Map();
+// Module of the run suspended on a dialog: files written meanwhile also go to its file system.
+let dialogModule = null;
 let virtualFiles = new Map();
 let virtualDirectories = new Set();
 let workspaceStore = createWorkspaceStore();
@@ -102,6 +111,16 @@ function publishFigureAttachments(handle, jsonBuffer, attachments = []) {
     },
     transferList
   );
+}
+
+// A figure created or destroyed, posted among its frames: a figure destroyed and
+// another one created under its number by the same command stay two figures.
+function publishFigureLifecycle(handle, created) {
+  self.postMessage({
+    version: PROTOCOL_VERSION,
+    event: "figure.lifecycle",
+    lifecycle: { handle: Number(handle), created: Boolean(created) },
+  });
 }
 
 function publishNFlowPartial(json) {
@@ -217,6 +236,44 @@ function requestInput(prompt) {
   });
 }
 
+// A blocking dialog (uigetfile, uiputfile, uigetdir, ...): the page answers with its
+// dialog.reply payload; "" means that no page shows dialogs.
+async function requestDialog(requestJson, module) {
+  let request;
+  try {
+    request = JSON.parse(String(requestJson ?? ""));
+  } catch {
+    return "";
+  }
+  if (!request || typeof request !== "object") return "";
+  const dialogId = nextDialogRequestId++;
+  try {
+    if (module?.FS) {
+      dialogModule = module;
+      // the dialog lists the files the suspended run has already written
+      await collectVirtualFiles(module);
+    }
+    const reply = await new Promise((resolve) => {
+      pendingDialogRequests.set(dialogId, resolve);
+      self.postMessage({
+        version: PROTOCOL_VERSION,
+        event: "dialog.request",
+        dialog: { id: dialogId, request },
+      });
+    });
+    return reply && typeof reply === "object" ? JSON.stringify(reply) : "";
+  } finally {
+    pendingDialogRequests.delete(dialogId);
+    dialogModule = null;
+  }
+}
+
+function writeDialogModuleFile(path, bytes) {
+  if (!dialogModule?.FS) return;
+  dialogModule.FS.mkdirTree(parentVirtualPath(path));
+  dialogModule.FS.writeFile(path, bytes);
+}
+
 function escapeNelsonCharacterVector(value) {
   return String(value).replaceAll("'", "''");
 }
@@ -287,6 +344,7 @@ async function initialize(
       onNelsonFigureFrame: publishFigure,
       onNelsonFigureFrameBytes: publishFigureBytes,
       onNelsonFigureFrameAttachments: publishFigureAttachments,
+      onNelsonFigureLifecycle: publishFigureLifecycle,
       onNelsonNFlowPartial: publishNFlowPartial,
       onNelsonToolEvent: publishToolEvent,
       onNelsonFmu: fmuRegistry.call,
@@ -300,6 +358,7 @@ async function initialize(
       onNelsonNFlowFetchEvents: fetchPendingNFlowEvents,
       onNelsonPollCommand: pollCooperativeCommand,
       onNelsonInput: requestInput,
+      onNelsonDialog: requestDialog,
       // webread/websave/webwrite: a blocking XMLHttpRequest on this Worker.
       onNelsonWebRequest: performSyncWebRequest,
     },
@@ -320,6 +379,9 @@ async function initialize(
       throw new Error("Installed Nelson modules could not be loaded");
     }
   }
+  figureNames = figureBuiltinNamesFrom(
+    (await evaluateRaw(figureBuiltinNamesProbe())).stdout
+  );
   startTimerPump();
   return { capabilities };
 }
@@ -661,7 +723,7 @@ async function evaluate(code, handlers = {}) {
   const outputFilter = createVisibleOutputFilter(handlers.stdout);
   let result;
   try {
-    result = await evaluateRaw(evaluationCodeWithFigures(String(code)), {
+    result = await evaluateRaw(evaluationCodeWithFigures(String(code), figureNames), {
       stdout: (text) => outputFilter.push(text),
       clear: handlers.clear,
       html: handlers.html,
@@ -996,7 +1058,7 @@ async function setFigureView(
   // and rotation.  Calling the axes-qualified display-list overload directly
   // is not safe while visible axes decorations are being refreshed: that
   // overload can receive a transient handle array and raise
-  // conversionNotSupported.  __web_figure_action__ centralises the visible
+  // conversionNotSupported.  The figure action built-in centralises the visible
   // versus retained (compact) rendering decision in one place.
   const request = {
     action: "view",
@@ -1007,7 +1069,7 @@ async function setFigureView(
     softwareFallback: false,
   };
   const code = [
-    `disp(['${FIGURE_ACTION_BEGIN}', __web_figure_action__(${figureHandle}, ${nelsonCharacterExpression(
+    `disp(['${FIGURE_ACTION_BEGIN}', ${figureNames.figureAction}(${figureHandle}, ${nelsonCharacterExpression(
       JSON.stringify(request)
     )}, true), '${FIGURE_ACTION_END}']);`,
   ].join("\n");
@@ -1034,7 +1096,7 @@ async function evaluateFigureAction(statement, resultExpression) {
     `disp(['${FIGURE_ACTION_BEGIN}', jsonencode(nelsonWasmFigureActionResult), '${FIGURE_ACTION_END}']);`,
     "clear nelsonWasmFigureActionResult nelsonWasmFigureActionOk nelsonWasmFigureMotion;",
   ].join("\n");
-  const result = await evaluateRaw(evaluationCodeWithFigures(code));
+  const result = await evaluateRaw(evaluationCodeWithFigures(code, figureNames));
   const extracted = extractFigureFrames(result.stdout);
   return {
     ...JSON.parse(
@@ -1052,16 +1114,16 @@ async function evaluateFigureAction(statement, resultExpression) {
 
 async function setFigureSize(handle, width, height) {
   return evaluateFigureAction(
-    `nelsonWasmFigureActionOk = __web_figure_size__(${Number(handle)}, ${Number(
+    `nelsonWasmFigureActionOk = ${figureNames.figureSize}(${Number(handle)}, ${Number(
       width
-    )}, ${Number(height)}); __web_flush_callbacks__();`,
+    )}, ${Number(height)}); ${figureNames.flushCallbacks}();`,
     "struct('ok', nelsonWasmFigureActionOk)"
   );
 }
 
 async function figureAction(handle, request) {
   const compactView = request?.compactView === true;
-  const code = `disp(['${FIGURE_ACTION_BEGIN}', __web_figure_action__(${Number(
+  const code = `disp(['${FIGURE_ACTION_BEGIN}', ${figureNames.figureAction}(${Number(
     handle
   )}, ${nelsonCharacterExpression(JSON.stringify(request))}, ${compactView ? "false" : "true"}), '${FIGURE_ACTION_END}']);`;
   const result = await evaluateRaw(code);
@@ -1079,7 +1141,7 @@ async function figureAction(handle, request) {
 
 async function panFigure(handle, dxFrac, dyFrac) {
   return evaluateFigureAction(
-    `nelsonWasmFigureActionOk = __web_figure_pan__(${Number(handle)}, ${Number(
+    `nelsonWasmFigureActionOk = ${figureNames.figurePan}(${Number(handle)}, ${Number(
       dxFrac
     )}, ${Number(dyFrac)});`,
     "struct('ok', nelsonWasmFigureActionOk)"
@@ -1088,7 +1150,7 @@ async function panFigure(handle, dxFrac, dyFrac) {
 
 async function closeFigure(handle) {
   return evaluateFigureAction(
-    `nelsonWasmFigureActionOk = __web_figure_close__(${Number(handle)});`,
+    `nelsonWasmFigureActionOk = ${figureNames.figureClose}(${Number(handle)});`,
     "struct('ok', nelsonWasmFigureActionOk)"
   );
 }
@@ -1106,27 +1168,35 @@ async function sendFigureKeyEvent(request) {
     logical(request.meta),
   ].join(", ");
   return evaluateFigureAction(
-    `nelsonWasmFigureActionOk = __web_figure_key_event__(${args}); __web_flush_callbacks__();`,
+    `nelsonWasmFigureActionOk = ${figureNames.figureKeyEvent}(${args}); ${figureNames.flushCallbacks}();`,
     "struct('ok', nelsonWasmFigureActionOk)"
   );
 }
 
 async function sendFigureMouseEvent(request) {
+  // the button, modifiers and click count arrive as the figure SelectionType, the wheel
+  // as notches
+  const gesture =
+    request.action === "scroll"
+      ? `struct('VerticalScrollCount', ${Number(
+          request.verticalScrollCount ?? 0
+        )}, 'HorizontalScrollCount', ${Number(request.horizontalScrollCount ?? 0)})`
+      : nelsonCharacterExpression(request.selectionType ?? "normal");
   return evaluateFigureAction(
-    `[nelsonWasmFigureActionOk, nelsonWasmFigureMotion] = __figure_mouse_event__(${Number(
+    `[nelsonWasmFigureActionOk, nelsonWasmFigureMotion] = ${figureNames.figureMouseEvent}(${Number(
       request.handle
     )}, ${nelsonCharacterExpression(request.action)}, [${Number(
       request.x
-    )} ${Number(request.y)}], 'web'); __web_flush_callbacks__();`,
+    )} ${Number(request.y)}], 'web', ${gesture}); ${figureNames.flushCallbacks}();`,
     "struct('ok', nelsonWasmFigureActionOk, 'motion', nelsonWasmFigureMotion)"
   );
 }
 
 async function sendUIControlAction(request) {
   return evaluateFigureAction(
-    `nelsonWasmFigureActionOk = __web_uicontrol_action__(${Number(
+    `nelsonWasmFigureActionOk = ${figureNames.uicontrolAction}(${Number(
       request.handle
-    )}, ${Number(request.value)}, ${nelsonCharacterExpression(request.text)}); __web_flush_callbacks__();`,
+    )}, ${Number(request.value)}, ${nelsonCharacterExpression(request.text)}); ${figureNames.flushCallbacks}();`,
     "struct('ok', nelsonWasmFigureActionOk)"
   );
 }
@@ -1176,6 +1246,7 @@ async function writeVirtualFile(path, data) {
       : new Uint8Array(data);
   virtualFiles.set(normalized, bytes);
   addParentDirectories(normalized);
+  writeDialogModuleFile(normalized, bytes);
   await persistVirtualFiles();
   return { path: normalized, bytes: bytes.byteLength };
 }
@@ -1193,6 +1264,7 @@ async function writeVirtualFiles(files) {
         : new Uint8Array(entry.data);
     virtualFiles.set(normalized, bytes);
     addParentDirectories(normalized);
+    writeDialogModuleFile(normalized, bytes);
     bytesWritten += bytes.byteLength;
     written.push({ path: normalized, bytes: bytes.byteLength });
   }
@@ -1362,6 +1434,13 @@ self.addEventListener("message", async (event) => {
         const resolve = pendingInputRequests.get(request.inputId);
         pendingInputRequests.delete(request.inputId);
         resolve?.(String(request.value ?? ""));
+        result = { ok: true };
+        break;
+      }
+      case "dialog.reply": {
+        const resolve = pendingDialogRequests.get(request.dialogId);
+        pendingDialogRequests.delete(request.dialogId);
+        resolve?.(request.reply ?? null);
         result = { ok: true };
         break;
       }

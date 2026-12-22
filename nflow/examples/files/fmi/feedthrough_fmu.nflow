@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "createdBy": "Allan CORNET",
@@ -35,31 +35,31 @@
     },
     {
       "id": "src1",
-      "type": "sine",
+      "type": "Sin",
       "x": 120,
       "y": 160,
       "rotation": 0,
       "params": {
         "Amplitude": 1,
-        "Frequency": 0.5,
+        "Frequency": "2*pi*0.5",
         "Phase": 0
       }
     },
     {
       "id": "src2",
-      "type": "sine",
+      "type": "Sin",
       "x": 120,
       "y": 280,
       "rotation": 0,
       "params": {
         "Amplitude": 1,
-        "Frequency": 0.5,
+        "Frequency": "2*pi*0.5",
         "Phase": 0
       }
     },
     {
       "id": "scope1",
-      "type": "scope",
+      "type": "Scope",
       "x": 540,
       "y": 120,
       "rotation": 0,
@@ -75,7 +75,7 @@
     },
     {
       "id": "scope2",
-      "type": "scope",
+      "type": "Scope",
       "x": 540,
       "y": 320,
       "rotation": 0,
@@ -189,7 +189,7 @@
     }
   ],
   "variables": "",
-  "runtime": "10",
+  "runtime": 10,
   "sampleTime": 0.05,
   "autoRoute": true,
   "locked": false,

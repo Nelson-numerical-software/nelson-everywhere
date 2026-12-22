@@ -668,7 +668,7 @@
         "interactive"
       ],
       "requirements": [
-        "gui"
+        "web_gui"
       ]
     },
     {
@@ -688,7 +688,7 @@
         "animation"
       ],
       "requirements": [
-        "gui"
+        "web_gui"
       ]
     },
     {

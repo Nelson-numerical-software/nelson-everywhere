@@ -5593,7 +5593,7 @@
             "runtime-resources/modules/graphics_io/tests/test_saveas_wordcloud_svg_matches_png.m",
             "runtime-resources/modules/graphics_io/tests/test_web_figure_export.m"
           ],
-          "bytes": 126881
+          "bytes": 127641
         },
         "examples": {
           "file": "runtime-resources/bundles/graphics_io-examples.nlpack",

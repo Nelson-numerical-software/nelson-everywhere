@@ -9148,6 +9148,20 @@
             "bytes": 95265
           },
           {
+            "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.gpu_engine.help.en_US.nhz.nlpack",
+            "files": [
+              "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.gpu_engine.help.en_US.nhz"
+            ],
+            "bytes": 65260
+          },
+          {
+            "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.gpu_engine.help.fr_FR.nhz.nlpack",
+            "files": [
+              "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.gpu_engine.help.fr_FR.nhz"
+            ],
+            "bytes": 66885
+          },
+          {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics_io.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.graphics_io.help.en_US.nhz"
@@ -9348,14 +9362,14 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.en_US.nhz"
             ],
-            "bytes": 938673
+            "bytes": 942642
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz"
             ],
-            "bytes": 970962
+            "bytes": 975270
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.matio.help.en_US.nhz.nlpack",
@@ -10459,6 +10473,131 @@
             "runtime-resources/modules/tests_manager/examples/run_unit_test.m"
           ],
           "bytes": 1321
+        }
+      }
+    },
+    {
+      "module": "gpu_engine",
+      "tests": true,
+      "examples": true,
+      "help": false,
+      "archives": false,
+      "bundles": {
+        "tests": {
+          "file": "runtime-resources/bundles/gpu_engine-tests.nlpack",
+          "files": [
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_arrayfun_capture.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_arrayfun_function.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_arrayfun.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_assign.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_conv2.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_device_kernels.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_domain.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_elementwise_chain.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_fft_sizes.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_fft.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_fusion_level2.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_fusion.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_latency.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_mandelbrot.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_math.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_mldivide.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_montecarlo.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_pagemtimes.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_pages.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_reductions.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_scan.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_sort.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_sparse.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_startup.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_stencil.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_times_mtimes.m",
+            "runtime-resources/modules/gpu_engine/tests/bench_gpuArray_transfer.m",
+            "runtime-resources/modules/gpu_engine/tests/test_canUseGPU.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gallery_examples.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpu_raymarching_shader.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpu_sparse_race.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpu_turing_patterns.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_api.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_arrayfun_functions.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_arrayfun.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_bessel.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_bit_double.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_bitops.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_complex.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_concat_assign.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_constants.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_constructors.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_cpu_fallback.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_data_tools.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_device_compare.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_dot_norm.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_double_policy.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_end_sets.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_expansion_cast.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_fft.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_fusion_level2.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_fusion.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_generic_functions.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_histogram.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_hsv2rgb.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_im2double.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_ind2rgb.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_integer.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_integer32.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_isapprox.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_kernel.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_large_lanes.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_linalg.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_mask_condition.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_math_native.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_math.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_moving.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_mtimes.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_operators.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_page_solvers.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_pages.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_precision.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_predicates.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_rearrange.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_reduction_options.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_reductions_nd.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_reductions.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_relational.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_reorg.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_rgb2hsv.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_rounding.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_scan_sort.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_sequence.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_shape.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_signal.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_sparse_algebra.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_sparse_solvers.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_sparse.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_special_inverse.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_stale_buffers.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_stats.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_structure.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray_times.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArray.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuArrayFunctions.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gpuDevice.m",
+            "runtime-resources/modules/gpu_engine/tests/test_gputimeit.m",
+            "runtime-resources/modules/gpu_engine/tests/test_mandelbrot_gpu.m"
+          ],
+          "bytes": 351103
+        },
+        "examples": {
+          "file": "runtime-resources/bundles/gpu_engine-examples.nlpack",
+          "files": [
+            "runtime-resources/modules/gpu_engine/examples/gpu_cellular_automaton.m",
+            "runtime-resources/modules/gpu_engine/examples/gpu_raymarching_shader.m",
+            "runtime-resources/modules/gpu_engine/examples/gpu_sparse_race.m",
+            "runtime-resources/modules/gpu_engine/examples/gpu_turing_patterns.m",
+            "runtime-resources/modules/gpu_engine/examples/index.json",
+            "runtime-resources/modules/gpu_engine/examples/mandelbrot_gpu.m"
+          ],
+          "bytes": 39208
         }
       }
     },

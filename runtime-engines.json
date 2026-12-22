@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "default": "auto",
+  "engines": {
+    "jspi": {
+      "module": "engine/jspi/nelson-portable.mjs",
+      "wasm": "engine/jspi/nelson-portable.wasm",
+      "data": "nelson-portable.data",
+      "capabilities": "capabilities.json",
+      "requires": [
+        "wasm-jspi"
+      ]
+    },
+    "classic": {
+      "module": "engine/classic/nelson-portable.mjs",
+      "wasm": "engine/classic/nelson-portable.wasm",
+      "data": "engine/classic/nelson-portable.data",
+      "capabilities": "engine/classic/capabilities.json",
+      "requires": []
+    }
+  }
+}

@@ -1,7 +1,7 @@
 // Copyright (c) 2016-present Allan CORNET (Nelson)
 // SPDX-License-Identifier: LGPL-3.0-or-later
-import { createPersistentNelsonRunner } from "./nelson-runtime.mjs?build=de029d634adf";
-import { createWorkspaceStore } from "./nelson-workspace-store.mjs?build=de029d634adf";
+import { createPersistentNelsonRunner } from "./nelson-runtime.mjs?build=47b87671f481";
+import { createWorkspaceStore } from "./nelson-workspace-store.mjs?build=47b87671f481";
 import {
   createTextOutputBatcher,
   createVisibleOutputFilter,
@@ -17,12 +17,12 @@ import {
   validateRuntimeCapabilityManifest,
   validateWorkerRequest,
   versionedSiblingUrl,
-} from "./nelson-worker-protocol.mjs?build=de029d634adf";
+} from "./nelson-worker-protocol.mjs?build=47b87671f481";
 
 const PROTOCOL_VERSION = 1;
-import { createFmuRegistry } from "./nflow-fmu-runtime.mjs?build=de029d634adf";
-import { performSyncWebRequest } from "./nelson-web-request.mjs?build=de029d634adf";
-import { simulateNFlow } from "./nflow-worker.mjs?build=de029d634adf";
+import { createFmuRegistry } from "./nflow-fmu-runtime.mjs?build=47b87671f481";
+import { performSyncWebRequest } from "./nelson-web-request.mjs?build=47b87671f481";
+import { simulateNFlow } from "./nflow-worker.mjs?build=47b87671f481";
 const fmuRegistry = createFmuRegistry();
 const WORKSPACE_BEGIN = "__WORKSPACE_RESULT_BEGIN__";
 const WORKSPACE_END = "__WORKSPACE_RESULT_END__";
@@ -302,6 +302,7 @@ function runtimeCapabilityNames(manifest) {
 
 async function initialize(
   moduleUrl,
+  dataUrl,
   wasmBinary,
   runtimeCapabilities,
   nflowCancelBuffer,
@@ -323,7 +324,10 @@ async function initialize(
     );
   }
   runner = createPersistentNelsonRunner(module.default, {
-    locateFile: (file) => versionedSiblingUrl(file, moduleUrl),
+    locateFile: (file) =>
+      file === "nelson-portable.data" && dataUrl
+        ? dataUrl
+        : versionedSiblingUrl(file, moduleUrl),
     clipboardImage: publishClipboardImage,
     moduleOptions: {
       // Hand the loader compiled code so it does not retain the download bytes.
@@ -1386,6 +1390,7 @@ self.addEventListener("message", async (event) => {
       case "init":
         result = await initialize(
           String(request.moduleUrl),
+          request.dataUrl,
           request.wasmBinary,
           request.runtimeCapabilities,
           request.nflowCancelBuffer,

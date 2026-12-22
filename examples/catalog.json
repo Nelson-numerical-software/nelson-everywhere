@@ -513,6 +513,92 @@
       ]
     },
     {
+      "name": "gpu_engine",
+      "title": "gpu engine",
+      "source": "nelson",
+      "examples": [
+        {
+          "title": "GPU cellular automaton",
+          "description": "Animate a cellular automaton whose state evolves on a gpuArray when a device is available.",
+          "kind": "script",
+          "tags": [
+            "gpu",
+            "gpuArray",
+            "animation",
+            "simulation"
+          ],
+          "requirements": [
+            "gui"
+          ],
+          "file": "/modules/gpu_engine/examples/gpu_cellular_automaton.m"
+        },
+        {
+          "title": "Mandelbrot zoom on the GPU",
+          "description": "Zoom into the Mandelbrot set with the escape-time iteration running on a gpuArray, which here computes each deep-zoom frame about sixty times faster than the CPU.",
+          "kind": "script",
+          "tags": [
+            "gpu",
+            "gpuArray",
+            "fractal",
+            "animation",
+            "audio"
+          ],
+          "requirements": [
+            "gui"
+          ],
+          "file": "/modules/gpu_engine/examples/mandelbrot_gpu.m"
+        },
+        {
+          "title": "3-D scene drawn by a WGSL kernel",
+          "description": "Render liquid-metal blobs above a mirror floor in real time: a hand-written WGSL kernel marches one ray per pixel, with soft shadows and reflections, and receives the time through setConstantMemory.",
+          "kind": "script",
+          "tags": [
+            "gpu",
+            "gpuArray",
+            "WGSL",
+            "shader",
+            "animation"
+          ],
+          "requirements": [
+            "gui"
+          ],
+          "file": "/modules/gpu_engine/examples/gpu_raymarching_shader.m"
+        },
+        {
+          "title": "Turing patterns on the GPU",
+          "description": "Grow spots, stripes, mazes and dividing cells with the Gray-Scott reaction-diffusion model on a gpuArray grid, about ten times faster than the CPU.",
+          "kind": "script",
+          "tags": [
+            "gpu",
+            "gpuArray",
+            "simulation",
+            "animation",
+            "fusion"
+          ],
+          "requirements": [
+            "gui"
+          ],
+          "file": "/modules/gpu_engine/examples/gpu_turing_patterns.m"
+        },
+        {
+          "title": "Sparse race: GPU versus CPU",
+          "description": "Solve the electric potential around charged disks, a sparse system of several hundred thousand unknowns, with the same conjugate gradient code on a sparse gpuArray and on the host, and watch both converge against their own computing time.",
+          "kind": "script",
+          "tags": [
+            "gpu",
+            "gpuArray",
+            "sparse",
+            "linear-algebra",
+            "benchmark"
+          ],
+          "requirements": [
+            "gui"
+          ],
+          "file": "/modules/gpu_engine/examples/gpu_sparse_race.m"
+        }
+      ]
+    },
+    {
       "name": "graphics",
       "title": "graphics",
       "source": "nelson",

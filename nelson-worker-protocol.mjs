@@ -182,6 +182,7 @@ export function validateWorkerRequest(request) {
     case "init": {
       if (
         typeof request.moduleUrl !== "string" ||
+        (request.dataUrl !== undefined && typeof request.dataUrl !== "string") ||
         !request.runtimeCapabilities
       ) {
         throw new Error("WebAssembly initialization payload is incomplete");

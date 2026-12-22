@@ -78,11 +78,13 @@ async function precacheStartup() {
   );
 
   const manifest = await manifestResponse.json();
-  const startupFiles = Array.isArray(manifest?.delivery?.startup)
-    ? manifest.delivery.startup.flatMap((group) =>
-        Array.isArray(group.files) ? group.files : []
-      )
-    : [];
+  const groups = Array.isArray(manifest?.delivery?.startup) ? manifest.delivery.startup : [];
+  const dualEngine = groups.some(({ id }) => id === "engine-classic");
+  // The page selects its engine. Cache those requests on first use rather than
+  // downloading both engines and data during service worker installation.
+  const startupFiles = groups
+    .filter(({ id }) => !dualEngine || (id !== "engine-classic" && id !== "engine-jspi" && id !== "resources"))
+    .flatMap(({ files }) => Array.isArray(files) ? files : []);
   await Promise.all(
     [...new Set(startupFiles)].map((file) => putIfAvailable(cache, file))
   );

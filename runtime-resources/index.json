@@ -5538,6 +5538,7 @@
             "runtime-resources/modules/graphics_io/tests/test_imformats.m",
             "runtime-resources/modules/graphics_io/tests/test_imread_imwrite_pcx_gray.m",
             "runtime-resources/modules/graphics_io/tests/test_imread_imwrite_pcx.m",
+            "runtime-resources/modules/graphics_io/tests/test_imread_imwrite_webp.m",
             "runtime-resources/modules/graphics_io/tests/test_imread_imwrite.m",
             "runtime-resources/modules/graphics_io/tests/test_imread_jpeg_gray.m",
             "runtime-resources/modules/graphics_io/tests/test_imread_jpeg.m",
@@ -5549,6 +5550,7 @@
             "runtime-resources/modules/graphics_io/tests/test_imread_tiff.m",
             "runtime-resources/modules/graphics_io/tests/test_imread.m",
             "runtime-resources/modules/graphics_io/tests/test_imwrite gif.m",
+            "runtime-resources/modules/graphics_io/tests/test_imwrite_gif_codec.m",
             "runtime-resources/modules/graphics_io/tests/test_imwrite_tiff.m",
             "runtime-resources/modules/graphics_io/tests/test_imwrite.m",
             "runtime-resources/modules/graphics_io/tests/test_raster_codec_registry.m",
@@ -5591,7 +5593,7 @@
             "runtime-resources/modules/graphics_io/tests/test_saveas_wordcloud_svg_matches_png.m",
             "runtime-resources/modules/graphics_io/tests/test_web_figure_export.m"
           ],
-          "bytes": 121742
+          "bytes": 125943
         },
         "examples": {
           "file": "runtime-resources/bundles/graphics_io-examples.nlpack",
@@ -9335,7 +9337,7 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz"
             ],
-            "bytes": 970961
+            "bytes": 970960
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.matio.help.en_US.nhz.nlpack",

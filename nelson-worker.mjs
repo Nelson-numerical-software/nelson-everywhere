@@ -1,7 +1,7 @@
 // Copyright (c) 2016-present Allan CORNET (Nelson)
 // SPDX-License-Identifier: LGPL-3.0-or-later
-import { createPersistentNelsonRunner } from "./nelson-runtime.mjs?build=7da890d03971";
-import { createWorkspaceStore } from "./nelson-workspace-store.mjs?build=7da890d03971";
+import { createPersistentNelsonRunner } from "./nelson-runtime.mjs?build=c8a1f7c442f4";
+import { createWorkspaceStore } from "./nelson-workspace-store.mjs?build=c8a1f7c442f4";
 import {
   createTextOutputBatcher,
   createVisibleOutputFilter,
@@ -17,12 +17,12 @@ import {
   validateRuntimeCapabilityManifest,
   validateWorkerRequest,
   versionedSiblingUrl,
-} from "./nelson-worker-protocol.mjs?build=7da890d03971";
+} from "./nelson-worker-protocol.mjs?build=c8a1f7c442f4";
 
 const PROTOCOL_VERSION = 1;
-import { createFmuRegistry } from "./nflow-fmu-runtime.mjs?build=7da890d03971";
-import { performSyncWebRequest } from "./nelson-web-request.mjs?build=7da890d03971";
-import { simulateNFlow } from "./nflow-worker.mjs?build=7da890d03971";
+import { createFmuRegistry } from "./nflow-fmu-runtime.mjs?build=c8a1f7c442f4";
+import { performSyncWebRequest } from "./nelson-web-request.mjs?build=c8a1f7c442f4";
+import { simulateNFlow } from "./nflow-worker.mjs?build=c8a1f7c442f4";
 const fmuRegistry = createFmuRegistry();
 const WORKSPACE_BEGIN = "__WORKSPACE_RESULT_BEGIN__";
 const WORKSPACE_END = "__WORKSPACE_RESULT_END__";

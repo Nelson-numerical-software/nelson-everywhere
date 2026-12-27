@@ -6,6 +6,7 @@
     const view = (_a = options.self) != null ? _a : window;
     const host = (_b = options.parent) != null ? _b : view.parent;
     const doc = view.document;
+    const isInlinePage = view.location.protocol === "about:" && view.location.pathname === "srcdoc";
     const listeners = {};
     let currentData = null;
     let revision = 0;
@@ -50,7 +51,7 @@
         try {
           handlers[i](args);
         } catch (err) {
-          console.error('uihtml: listener for "' + name + '" failed', err);
+          console.error('uihtml: listener for "%s" failed', name, err);
         }
       }
     }
@@ -87,6 +88,12 @@
     };
     function onMessage(event) {
       var _a2, _b2, _c;
+      if (event.source !== view.parent) {
+        return;
+      }
+      if (!isInlinePage && event.origin && event.origin !== "null" && event.origin !== view.location.origin) {
+        return;
+      }
       const message = event.data;
       if (!message || typeof message !== "object") {
         return;

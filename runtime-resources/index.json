@@ -418,6 +418,9 @@
             "runtime-resources/modules/stream_manager/tests/test_saveloadbin_string.m",
             "runtime-resources/modules/stream_manager/tests/test_saveloadbin_struct.m",
             "runtime-resources/modules/stream_manager/tests/test_scanf_fixes.m",
+            "runtime-resources/modules/stream_manager/tests/test_scanf_int32_overflow.m",
+            "runtime-resources/modules/stream_manager/tests/test_scanf_int64_eof.m",
+            "runtime-resources/modules/stream_manager/tests/test_scanf_int64_large.m",
             "runtime-resources/modules/stream_manager/tests/test_SEEK_CUR.m",
             "runtime-resources/modules/stream_manager/tests/test_SEEK_END.m",
             "runtime-resources/modules/stream_manager/tests/test_SEEK_SET.m",
@@ -430,7 +433,7 @@
             "runtime-resources/modules/stream_manager/tests/test_textscan.m",
             "runtime-resources/modules/stream_manager/tests/test_writelines.m"
           ],
-          "bytes": 6163942
+          "bytes": 6169714
         }
       }
     },
@@ -3907,7 +3910,7 @@
             "runtime-resources/modules/engine/tests/test_user_module_startup_variables.m",
             "runtime-resources/modules/engine/tests/test_windowed_evaluator_stack.m"
           ],
-          "bytes": 76611
+          "bytes": 76651
         }
       }
     },
@@ -5464,7 +5467,7 @@
             "runtime-resources/modules/graphics/tests/test_zticks.m",
             "runtime-resources/modules/graphics/tests/web_size_changed_fcn_scenario.m"
           ],
-          "bytes": 7751892
+          "bytes": 7751912
         },
         "examples": {
           "file": "runtime-resources/bundles/graphics-examples.nlpack",
@@ -5884,7 +5887,7 @@
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_waveform_sources.m",
             "runtime-resources/modules/nflow_blocks/tests/test_nflow_zdiode.m"
           ],
-          "bytes": 919664
+          "bytes": 920168
         },
         "examples": {
           "file": "runtime-resources/bundles/nflow_blocks-examples.nlpack",
@@ -6394,7 +6397,7 @@
             "runtime-resources/modules/nflow_engine/tests/trig_cos_ramp.csv",
             "runtime-resources/modules/nflow_engine/tests/trig_cos_ramp.nflow"
           ],
-          "bytes": 1690376
+          "bytes": 1690574
         }
       }
     },
@@ -6478,7 +6481,7 @@
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_ssp2_examples.m",
             "runtime-resources/modules/nflow_fmi/tests/test_nflow_wasm_module.m"
           ],
-          "bytes": 269502
+          "bytes": 269522
         },
         "examples": {
           "file": "runtime-resources/bundles/nflow_fmi-examples.nlpack",
@@ -6617,7 +6620,7 @@
             "runtime-resources/modules/nflow_ssp/tests/test_sspwrite_roundtrip.m",
             "runtime-resources/modules/nflow_ssp/tests/test_sspwrite_versions.m"
           ],
-          "bytes": 626094
+          "bytes": 626114
         }
       }
     },
@@ -8881,1092 +8884,1092 @@
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.ai.help.en_US.nhz"
             ],
-            "bytes": 64510
+            "bytes": 64583
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.ai.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.ai.help.fr_FR.nhz"
             ],
-            "bytes": 66109
+            "bytes": 66182
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.assert_functions.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.assert_functions.help.en_US.nhz"
             ],
-            "bytes": 146886
+            "bytes": 146959
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.assert_functions.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.assert_functions.help.fr_FR.nhz"
             ],
-            "bytes": 151162
+            "bytes": 151235
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.audio.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.audio.help.en_US.nhz"
             ],
-            "bytes": 98967
+            "bytes": 99040
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.audio.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.audio.help.fr_FR.nhz"
             ],
-            "bytes": 101350
+            "bytes": 101423
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.categorical.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.categorical.help.en_US.nhz"
             ],
-            "bytes": 61227
+            "bytes": 61300
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.categorical.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.categorical.help.fr_FR.nhz"
             ],
-            "bytes": 62405
+            "bytes": 62478
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.characters_encoding.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.characters_encoding.help.en_US.nhz"
             ],
-            "bytes": 34935
+            "bytes": 35008
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.characters_encoding.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.characters_encoding.help.fr_FR.nhz"
             ],
-            "bytes": 35105
+            "bytes": 35178
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.console.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.console.help.en_US.nhz"
             ],
-            "bytes": 38319
+            "bytes": 38392
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.console.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.console.help.fr_FR.nhz"
             ],
-            "bytes": 38579
+            "bytes": 38652
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.constructors_functions.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.constructors_functions.help.en_US.nhz"
             ],
-            "bytes": 50437
+            "bytes": 50510
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.constructors_functions.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.constructors_functions.help.fr_FR.nhz"
             ],
-            "bytes": 51087
+            "bytes": 51160
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.control_system.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.control_system.help.en_US.nhz"
             ],
-            "bytes": 340736
+            "bytes": 340809
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.control_system.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.control_system.help.fr_FR.nhz"
             ],
-            "bytes": 345500
+            "bytes": 345573
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.core.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.core.help.en_US.nhz"
             ],
-            "bytes": 126659
+            "bytes": 126732
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.core.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.core.help.fr_FR.nhz"
             ],
-            "bytes": 128620
+            "bytes": 128693
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.data_analysis.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.data_analysis.help.en_US.nhz"
             ],
-            "bytes": 150301
+            "bytes": 150374
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.data_analysis.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.data_analysis.help.fr_FR.nhz"
             ],
-            "bytes": 154358
+            "bytes": 154431
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.data_structures.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.data_structures.help.en_US.nhz"
             ],
-            "bytes": 73687
+            "bytes": 73760
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.data_structures.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.data_structures.help.fr_FR.nhz"
             ],
-            "bytes": 75179
+            "bytes": 75252
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.debugger.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.debugger.help.en_US.nhz"
             ],
-            "bytes": 52761
+            "bytes": 52834
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.debugger.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.debugger.help.fr_FR.nhz"
             ],
-            "bytes": 54140
+            "bytes": 54213
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.dictionary.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.dictionary.help.en_US.nhz"
             ],
-            "bytes": 69450
+            "bytes": 69523
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.dictionary.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.dictionary.help.fr_FR.nhz"
             ],
-            "bytes": 71014
+            "bytes": 71087
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.display_format.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.display_format.help.en_US.nhz"
             ],
-            "bytes": 40859
+            "bytes": 40932
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.display_format.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.display_format.help.fr_FR.nhz"
             ],
-            "bytes": 41440
+            "bytes": 41513
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.double.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.double.help.en_US.nhz"
             ],
-            "bytes": 36089
+            "bytes": 36162
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.double.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.double.help.fr_FR.nhz"
             ],
-            "bytes": 36208
+            "bytes": 36281
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.elementary_functions.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.elementary_functions.help.en_US.nhz"
             ],
-            "bytes": 280559
+            "bytes": 280632
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.elementary_functions.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.elementary_functions.help.fr_FR.nhz"
             ],
-            "bytes": 287795
+            "bytes": 287868
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.engine.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.engine.help.en_US.nhz"
             ],
-            "bytes": 49431
+            "bytes": 49504
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.engine.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.engine.help.fr_FR.nhz"
             ],
-            "bytes": 50298
+            "bytes": 50371
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.error_manager.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.error_manager.help.en_US.nhz"
             ],
-            "bytes": 64280
+            "bytes": 64353
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.error_manager.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.error_manager.help.fr_FR.nhz"
             ],
-            "bytes": 65625
+            "bytes": 65698
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.f2c.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.f2c.help.en_US.nhz"
             ],
-            "bytes": 30262
+            "bytes": 30335
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.f2c.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.f2c.help.fr_FR.nhz"
             ],
-            "bytes": 30427
+            "bytes": 30500
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.fftw.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.fftw.help.en_US.nhz"
             ],
-            "bytes": 49603
+            "bytes": 49676
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.fftw.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.fftw.help.fr_FR.nhz"
             ],
-            "bytes": 50329
+            "bytes": 50402
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.file_archiver.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.file_archiver.help.en_US.nhz"
             ],
-            "bytes": 69945
+            "bytes": 70018
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.file_archiver.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.file_archiver.help.fr_FR.nhz"
             ],
-            "bytes": 72120
+            "bytes": 72193
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.files_folders_functions.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.files_folders_functions.help.en_US.nhz"
             ],
-            "bytes": 72578
+            "bytes": 72651
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.files_folders_functions.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.files_folders_functions.help.fr_FR.nhz"
             ],
-            "bytes": 73839
+            "bytes": 73912
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.function_handle.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.function_handle.help.en_US.nhz"
             ],
-            "bytes": 37112
+            "bytes": 37185
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.function_handle.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.function_handle.help.fr_FR.nhz"
             ],
-            "bytes": 37408
+            "bytes": 37481
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.functions_manager.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.functions_manager.help.en_US.nhz"
             ],
-            "bytes": 70629
+            "bytes": 70702
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.functions_manager.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.functions_manager.help.fr_FR.nhz"
             ],
-            "bytes": 72183
+            "bytes": 72256
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.geometry.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.geometry.help.en_US.nhz"
             ],
-            "bytes": 93782
+            "bytes": 93855
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.geometry.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.geometry.help.fr_FR.nhz"
             ],
-            "bytes": 95265
+            "bytes": 95338
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.gpu_engine.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.gpu_engine.help.en_US.nhz"
             ],
-            "bytes": 65260
+            "bytes": 65333
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.gpu_engine.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.gpu_engine.help.fr_FR.nhz"
             ],
-            "bytes": 66885
+            "bytes": 66958
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics_io.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.graphics_io.help.en_US.nhz"
             ],
-            "bytes": 397097
+            "bytes": 397170
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics_io.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.graphics_io.help.fr_FR.nhz"
             ],
-            "bytes": 397853
+            "bytes": 397926
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.graphics.help.en_US.nhz"
             ],
-            "bytes": 26714645
+            "bytes": 26714718
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.graphics.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.graphics.help.fr_FR.nhz"
             ],
-            "bytes": 26749199
+            "bytes": 26749272
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.handle.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.handle.help.en_US.nhz"
             ],
-            "bytes": 105637
+            "bytes": 105710
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.handle.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.handle.help.fr_FR.nhz"
             ],
-            "bytes": 109037
+            "bytes": 109110
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.hdf5.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.hdf5.help.en_US.nhz"
             ],
-            "bytes": 56219
+            "bytes": 56292
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.hdf5.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.hdf5.help.fr_FR.nhz"
             ],
-            "bytes": 57318
+            "bytes": 57391
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.help_tools.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.help_tools.help.en_US.nhz"
             ],
-            "bytes": 106500
+            "bytes": 106573
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.help_tools.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.help_tools.help.fr_FR.nhz"
             ],
-            "bytes": 108802
+            "bytes": 108875
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.history_manager.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.history_manager.help.en_US.nhz"
             ],
-            "bytes": 31059
+            "bytes": 31132
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.history_manager.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.history_manager.help.fr_FR.nhz"
             ],
-            "bytes": 31387
+            "bytes": 31460
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.i18n.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.i18n.help.en_US.nhz"
             ],
-            "bytes": 35523
+            "bytes": 35596
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.i18n.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.i18n.help.fr_FR.nhz"
             ],
-            "bytes": 35951
+            "bytes": 36024
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.image_processing.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.image_processing.help.en_US.nhz"
             ],
-            "bytes": 2403767
+            "bytes": 2403840
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.image_processing.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.image_processing.help.fr_FR.nhz"
             ],
-            "bytes": 2408085
+            "bytes": 2408158
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.integer.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.integer.help.en_US.nhz"
             ],
-            "bytes": 48738
+            "bytes": 48811
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.integer.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.integer.help.fr_FR.nhz"
             ],
-            "bytes": 49517
+            "bytes": 49590
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.interpreter.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.interpreter.help.en_US.nhz"
             ],
-            "bytes": 108532
+            "bytes": 108605
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.interpreter.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.interpreter.help.fr_FR.nhz"
             ],
-            "bytes": 112673
+            "bytes": 112746
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.json.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.json.help.en_US.nhz"
             ],
-            "bytes": 34875
+            "bytes": 34948
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.json.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.json.help.fr_FR.nhz"
             ],
-            "bytes": 35138
+            "bytes": 35211
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.linear_algebra.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.linear_algebra.help.en_US.nhz"
             ],
-            "bytes": 193950
+            "bytes": 194023
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.linear_algebra.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.linear_algebra.help.fr_FR.nhz"
             ],
-            "bytes": 200173
+            "bytes": 200246
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.localization.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.localization.help.en_US.nhz"
             ],
-            "bytes": 35430
+            "bytes": 35503
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.localization.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.localization.help.fr_FR.nhz"
             ],
-            "bytes": 35793
+            "bytes": 35866
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.logical.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.logical.help.en_US.nhz"
             ],
-            "bytes": 36004
+            "bytes": 36077
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.logical.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.logical.help.fr_FR.nhz"
             ],
-            "bytes": 36292
+            "bytes": 36365
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.main.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.en_US.nhz"
             ],
-            "bytes": 949007
+            "bytes": 949143
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.main.help.fr_FR.nhz"
             ],
-            "bytes": 981824
+            "bytes": 981961
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.matio.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.matio.help.en_US.nhz"
             ],
-            "bytes": 42426
+            "bytes": 42499
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.matio.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.matio.help.fr_FR.nhz"
             ],
-            "bytes": 43195
+            "bytes": 43268
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.memory_manager.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.memory_manager.help.en_US.nhz"
             ],
-            "bytes": 56619
+            "bytes": 56692
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.memory_manager.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.memory_manager.help.fr_FR.nhz"
             ],
-            "bytes": 57643
+            "bytes": 57716
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.modules_manager.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.modules_manager.help.en_US.nhz"
             ],
-            "bytes": 93166
+            "bytes": 93239
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.modules_manager.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.modules_manager.help.fr_FR.nhz"
             ],
-            "bytes": 96286
+            "bytes": 96359
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.netcdf.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.netcdf.help.en_US.nhz"
             ],
-            "bytes": 159934
+            "bytes": 160007
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.netcdf.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.netcdf.help.fr_FR.nhz"
             ],
-            "bytes": 165035
+            "bytes": 165108
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_blocks.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_blocks.help.en_US.nhz"
             ],
-            "bytes": 1660329
+            "bytes": 1660402
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_blocks.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_blocks.help.fr_FR.nhz"
             ],
-            "bytes": 1700779
+            "bytes": 1700852
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_engine.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_engine.help.en_US.nhz"
             ],
-            "bytes": 132138
+            "bytes": 132211
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_engine.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_engine.help.fr_FR.nhz"
             ],
-            "bytes": 137055
+            "bytes": 137128
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_fmi.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_fmi.help.en_US.nhz"
             ],
-            "bytes": 54545
+            "bytes": 54618
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_fmi.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_fmi.help.fr_FR.nhz"
             ],
-            "bytes": 56245
+            "bytes": 56318
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_ssp.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_ssp.help.en_US.nhz"
             ],
-            "bytes": 59864
+            "bytes": 59937
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.nflow_ssp.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.nflow_ssp.help.fr_FR.nhz"
             ],
-            "bytes": 61612
+            "bytes": 61685
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.notebook.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.notebook.help.en_US.nhz"
             ],
-            "bytes": 188443
+            "bytes": 188516
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.notebook.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.notebook.help.fr_FR.nhz"
             ],
-            "bytes": 189512
+            "bytes": 189585
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.ode_solvers.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.ode_solvers.help.en_US.nhz"
             ],
-            "bytes": 165591
+            "bytes": 165664
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.ode_solvers.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.ode_solvers.help.fr_FR.nhz"
             ],
-            "bytes": 171114
+            "bytes": 171187
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.operators.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.operators.help.en_US.nhz"
             ],
-            "bytes": 113216
+            "bytes": 113289
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.operators.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.operators.help.fr_FR.nhz"
             ],
-            "bytes": 116048
+            "bytes": 116121
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.optimization.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.optimization.help.en_US.nhz"
             ],
-            "bytes": 98516
+            "bytes": 98589
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.optimization.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.optimization.help.fr_FR.nhz"
             ],
-            "bytes": 101056
+            "bytes": 101129
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.os_functions.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.os_functions.help.en_US.nhz"
             ],
-            "bytes": 70658
+            "bytes": 70731
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.os_functions.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.os_functions.help.fr_FR.nhz"
             ],
-            "bytes": 72236
+            "bytes": 72309
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.overload.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.overload.help.en_US.nhz"
             ],
-            "bytes": 31638
+            "bytes": 31711
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.overload.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.overload.help.fr_FR.nhz"
             ],
-            "bytes": 31819
+            "bytes": 31892
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.parquet.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.parquet.help.en_US.nhz"
             ],
-            "bytes": 47029
+            "bytes": 47102
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.parquet.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.parquet.help.fr_FR.nhz"
             ],
-            "bytes": 47713
+            "bytes": 47786
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.polynomial_functions.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.polynomial_functions.help.en_US.nhz"
             ],
-            "bytes": 52610
+            "bytes": 52683
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.polynomial_functions.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.polynomial_functions.help.fr_FR.nhz"
             ],
-            "bytes": 53474
+            "bytes": 53547
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.preferences.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.preferences.help.en_US.nhz"
             ],
-            "bytes": 48072
+            "bytes": 48145
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.preferences.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.preferences.help.fr_FR.nhz"
             ],
-            "bytes": 49230
+            "bytes": 49303
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.profiler.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.profiler.help.en_US.nhz"
             ],
-            "bytes": 32439
+            "bytes": 32512
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.profiler.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.profiler.help.fr_FR.nhz"
             ],
-            "bytes": 32684
+            "bytes": 32757
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.random.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.random.help.en_US.nhz"
             ],
-            "bytes": 45280
+            "bytes": 45353
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.random.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.random.help.fr_FR.nhz"
             ],
-            "bytes": 46185
+            "bytes": 46258
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.signal_processing.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.signal_processing.help.en_US.nhz"
             ],
-            "bytes": 217487
+            "bytes": 217560
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.signal_processing.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.signal_processing.help.fr_FR.nhz"
             ],
-            "bytes": 222464
+            "bytes": 222537
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.single.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.single.help.en_US.nhz"
             ],
-            "bytes": 30213
+            "bytes": 30286
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.single.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.single.help.fr_FR.nhz"
             ],
-            "bytes": 30296
+            "bytes": 30369
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.slicot.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.slicot.help.en_US.nhz"
             ],
-            "bytes": 94509
+            "bytes": 94582
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.slicot.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.slicot.help.fr_FR.nhz"
             ],
-            "bytes": 96721
+            "bytes": 96794
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.sparse.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.sparse.help.en_US.nhz"
             ],
-            "bytes": 69173
+            "bytes": 69246
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.sparse.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.sparse.help.fr_FR.nhz"
             ],
-            "bytes": 70449
+            "bytes": 70522
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.special_functions.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.special_functions.help.en_US.nhz"
             ],
-            "bytes": 188957
+            "bytes": 189030
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.special_functions.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.special_functions.help.fr_FR.nhz"
             ],
-            "bytes": 190259
+            "bytes": 190332
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.spreadsheet.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.spreadsheet.help.en_US.nhz"
             ],
-            "bytes": 85479
+            "bytes": 85552
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.spreadsheet.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.spreadsheet.help.fr_FR.nhz"
             ],
-            "bytes": 87850
+            "bytes": 87923
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.statistics.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.statistics.help.en_US.nhz"
             ],
-            "bytes": 621877
+            "bytes": 621950
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.statistics.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.statistics.help.fr_FR.nhz"
             ],
-            "bytes": 636848
+            "bytes": 636921
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.stream_manager.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.stream_manager.help.en_US.nhz"
             ],
-            "bytes": 95163
+            "bytes": 95236
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.stream_manager.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.stream_manager.help.fr_FR.nhz"
             ],
-            "bytes": 97670
+            "bytes": 97743
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.string.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.string.help.en_US.nhz"
             ],
-            "bytes": 209227
+            "bytes": 209300
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.string.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.string.help.fr_FR.nhz"
             ],
-            "bytes": 213797
+            "bytes": 213870
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.table.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.table.help.en_US.nhz"
             ],
-            "bytes": 150993
+            "bytes": 151066
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.table.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.table.help.fr_FR.nhz"
             ],
-            "bytes": 154784
+            "bytes": 154857
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.tests_manager.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.tests_manager.help.en_US.nhz"
             ],
-            "bytes": 65493
+            "bytes": 65566
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.tests_manager.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.tests_manager.help.fr_FR.nhz"
             ],
-            "bytes": 67139
+            "bytes": 67212
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.text_editor.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.text_editor.help.en_US.nhz"
             ],
-            "bytes": 187825
+            "bytes": 187898
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.text_editor.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.text_editor.help.fr_FR.nhz"
             ],
-            "bytes": 188535
+            "bytes": 188608
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.time.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.time.help.en_US.nhz"
             ],
-            "bytes": 369407
+            "bytes": 369480
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.time.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.time.help.fr_FR.nhz"
             ],
-            "bytes": 380024
+            "bytes": 380097
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.trigonometric_functions.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.trigonometric_functions.help.en_US.nhz"
             ],
-            "bytes": 130076
+            "bytes": 130149
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.trigonometric_functions.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.trigonometric_functions.help.fr_FR.nhz"
             ],
-            "bytes": 132292
+            "bytes": 132365
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.types.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.types.help.en_US.nhz"
             ],
-            "bytes": 115085
+            "bytes": 115158
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.types.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.types.help.fr_FR.nhz"
             ],
-            "bytes": 117596
+            "bytes": 117669
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.validators.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.validators.help.en_US.nhz"
             ],
-            "bytes": 118623
+            "bytes": 118696
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.validators.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.validators.help.fr_FR.nhz"
             ],
-            "bytes": 121638
+            "bytes": 121711
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.webtools.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.webtools.help.en_US.nhz"
             ],
-            "bytes": 47275
+            "bytes": 47348
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.webtools.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.webtools.help.fr_FR.nhz"
             ],
-            "bytes": 48173
+            "bytes": 48246
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.xml.help.en_US.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.xml.help.en_US.nhz"
             ],
-            "bytes": 52131
+            "bytes": 52204
           },
           {
             "file": "runtime-resources/bundles/help_tools-archive-io.github.nelson_lang.Nelson.modules.xml.help.fr_FR.nhz.nlpack",
             "files": [
               "runtime-resources/modules/help_tools/help/io.github.nelson_lang.Nelson.modules.xml.help.fr_FR.nhz"
             ],
-            "bytes": 53182
+            "bytes": 53255
           }
         ]
       }
@@ -10180,7 +10183,7 @@
             "runtime-resources/modules/audio/tests/test_synth_piano_gui.m",
             "runtime-resources/modules/audio/tests/test_synth_piano_i18n.m"
           ],
-          "bytes": 5195413
+          "bytes": 5195433
         },
         "examples": {
           "file": "runtime-resources/bundles/audio-examples.nlpack",
@@ -11028,7 +11031,7 @@
             "runtime-resources/modules/nflow_gui/tests/wasm/fmu.spec.ts",
             "runtime-resources/modules/nflow_gui/tests/wasm/playwright.config.ts"
           ],
-          "bytes": 681994
+          "bytes": 682230
         }
       }
     }

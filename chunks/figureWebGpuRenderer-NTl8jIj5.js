@@ -1,4 +1,4 @@
-import{S as e,at as t,x as n}from"../app.js?build=aa87e4b73e03";function r(){return globalThis.navigator?.gpu??null}var i=`
+import{S as e,at as t,x as n}from"../app.js?build=453369d1ee78";function r(){return globalThis.navigator?.gpu??null}var i=`
 struct Uniforms {
   model: mat4x4<f32>,
   projection: mat4x4<f32>,
